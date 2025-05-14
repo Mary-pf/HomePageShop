@@ -3,11 +3,12 @@
     margin: 0;
     box-sizing: border-box;
 }
+
 body{
     background: #fef8f6; 
     font-family: sans-serif; 
     text-align: center; 
-    
+    font-family: 'Vazir', sans-serif;    
 }
 
 
@@ -189,6 +190,18 @@ hr{
 
 }
 
+
+.plan{
+    text-align: justify;
+    /* width: 70%; */
+    margin-bottom: 10rem;
+}
+
+.plan-pic{
+    width: 24rem;
+    margin-right: 100px;
+    margin-top: 4rem;
+}
 
 footer{
     text-align: right;
