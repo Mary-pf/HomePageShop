@@ -185,6 +185,10 @@ text-align: center;
     margin-bottom: 200px;
 }
 
+.exam{
+    margin-bottom: 10rem;
+}
+
 hr{
     max-width: 80vw;
     text-align: center;
