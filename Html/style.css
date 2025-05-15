@@ -336,8 +336,15 @@ Timeline
     transform: translate(50%, -50%);
 }
 
-/*  */
+/* journal */
 
+.rounded-3{
+    text-align: justify;
+}
+
+.journal p{
+    font-size: 12.5px;
+}
 
 
 .plan{
