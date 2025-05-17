@@ -15,3 +15,4 @@ function moveSlide(direction) {
     const carouselItems = document.getElementById('carouseItems');
     carouselItems.style.transform = `translateX(-${currentIndex * 100}%)`;
 }
+

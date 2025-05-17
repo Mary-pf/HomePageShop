@@ -62,8 +62,9 @@
                                 <li><a class="dropdown-item" href="#"><i class="bi bi-book"></i> مدرسه</a></li>
                                 <li><a class="dropdown-item" href="#"><i class="bi bi-hospital"></i> کلینیک
                                         روانشناسی</a></li>
-                                <li><a class="dropdown-item" href="#"><i class="bi bi-emoji-smile"></i> روانشناس</a>
+                                <li><a class="dropdown-item" href="#"><i class="fas fa-user-md"></i> روانشناس</a>
                                 </li>
+
                                 <li><a class="dropdown-item" href="#"><i class="bi bi-activity"></i> روانپزشک</a></li>
                                 <li><a class="dropdown-item" href="#"><i class="bi bi-search"></i> پژوهشگر</a></li>
                                 <li><a class="dropdown-item" href="#"><i class="bi bi-people"></i> پدر و مادر</a></li>
@@ -102,12 +103,26 @@
 
 
                     <div class="center-container">
-
                         <form class="search-wrapper mt-4" action="/search" method="get">
-                            <input id="search-input" placeholder="دنبال چه آزمونی هستید که شما رو بهتر بشناسه؟" />
-                            <span class="search-icon"><i class="fas fa-search"></i></span>
+                          <input
+                            id="search-input"
+                            name="search"
+                            placeholder="دنبال چه آزمونی هستید که شما رو بهتر بشناسه؟"
+                            autocomplete="off"
+                          />
+                          <span class="search-icon"><i class="fas fa-search"></i></span>
+                      
+                          <ul class="dropdown-suggestions">
+                            <li> لورم ایپسوم</li>
+                            <li> لورم ایپسوم</li>
+                            <li> لورم ایپسوم</li>
+                            <li> لورم ایپسوم</li>
+                            <li> لورم ایپسوم</li>
+                            <li> لورم ایپسوم</li>
+                            <li> لورم ایپسوم</li>
+                          </ul>
                         </form>
-                    </div>
+                      </div>
         </section>
 
         <div class="custom-divider">
@@ -297,11 +312,10 @@
             </div>
         </section>
 
-
+        <h5 class="ms-4 text-center">نقشه‌های شناختی ذهنی</h5>
+<hr/>
         <section class="section timeline">
             <div class="section-title">
-                <h5 class="ms-4">نقشه‌های شناختی ذهنی</h5>
-                <div class="underline"></div>
             </div>
 
             <div class="section-center timeline-center">
@@ -316,25 +330,25 @@
                                 </button>
                             </h2>
 
-                            <div id="collapseOne" class="accordion-collapse collapse"
-                                data-bs-parent="#sectionsAccordion">
-                                <div class="accordion-body">
-                                    «مسیرشناس» با تحلیل‌های پیشرفته و هوش مصنوعی، ابزار حرفه‌ای شما برای شناسایی دقیق
-                                    توانمندی‌ها و
-                                    هدایت بهتر مراجعین است.
-                                    با «مسیرشناس»، مسیر تحصیلی و شغلی مناسب را بر اساس استعدادها و علایق واقعی‌تان کشف
-                                    کنید؛
-                                    آینده‌ای آگاهانه از همین‌جا آغاز می‌شود.
+                            <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body d-flex align-items-center">
+                                    <div class="ms-3">
+                                        <img src="/assets/Images/11.png" alt="مسیرشناس" class="rounded-circle" style="width: 100px; height: 100px; object-fit: cover;">
+                                    </div>
+                                    <p>
+                                        «مسیرشناس» با تحلیل‌های پیشرفته و هوش مصنوعی، ابزار حرفه‌ای شما برای شناسایی دقیق توانمندی‌ها و
+                                        هدایت بهتر مراجعین است.
+                                        با «مسیرشناس»، مسیر تحصیلی و شغلی مناسب را بر اساس استعدادها و علایق واقعی‌تان کشف
+                                        کنید؛ آینده‌ای آگاهانه از همین‌جا آغاز می‌شود.
+                                    </p>
                                 </div>
                             </div>
+                            
                         </div>
                     </div>
 
                     <span class="number"> 1 </span>
                 </article>
-
-
-
 
                 <article class="timeline-item">
                     <div class="accordion" id="sectionsAccordion">
@@ -686,6 +700,7 @@
             </div>
         </section>
 
+
         <section>
             <div class="container">
                 <div class="plan row align-items-center px-2">
@@ -710,70 +725,188 @@
 
         <section class="bg m-4 rounded-3">
             <div class="container">
-                <div class="row g-4 align-items-center pt-3 ps-4 pb-5">
-                    <div class="col-md-4" style="padding-left: 4rem;">
-                        <h4 class="fw-bold">مجله شناخت ذهن</h4>
-                        <p class="fw-bold">نوشتن کار جالبیه که از هزاران سال همراه ما بوده و کمک کرده تا همیشه به روز
+                <div class="row g-4 align-items-center pt-3 mb-4 pb-5">
+                    <div class="col-md-12" style="padding-left: 4rem;">
+                        <h4 class="fw-bold pb-4">مجله شناخت ذهن</h4>
+                        <!-- <p class="fw-bold">نوشتن کار جالبیه که از هزاران سال همراه ما بوده و کمک کرده تا همیشه به روز
                             باشیم،
                             در این مجله با دیدی روانشناختی، ساده و کاربردی به مسائل ذهن و روان می‌پردازیم</p>
-                        <button class="btn btn-primary mb-4">مشاهده همه مطالب</button>
+                        <button class="btn btn-primary mb-4">مشاهده همه مطالب</button> -->
                     </div>
-                    <div class="journal col-md-8">
-                        <div class="row" style="padding-right: 4rem;">
-                            <div class="col-md-6">
-                                <div class="card shadow mb-4">
+                    <div class="journal col-md-12 px-0 mx-0">
+                    <div class="row g-0 bottom m-0">
+                        <div class="col-md-9 mb-2">
+                            <div class="card card-p shadow d-flex flex-row-reverse p-0" style="height: 180px;">
+                                <!-- متن و دکمه سمت چپ -->
+                                <div class="p-3 d-flex flex-column justify-content-between w-100 text-end">
+                                    <div>
+                                        <h6 class="card-title mb-2">سبک‌های فرزندپروری و نقش آن‌ها در شکل‌گیری شخصیت و رفتار کودک</h6>
+                                        <p class="card-text small text-muted txt">
+                                            محققان اظهار کرده‌اند که بین سبک‌های فرزندپروری و تأثیراتی که این سبک‌ها بر کودکان می‌گذارد، پیوندهایی وجود دارد. و همچنین معتقدند که بر رفتار آنها در بزرگسالی نیز تاثیر می‌گذارد.                                        </p>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <!-- آیکون ساعت (Bootstrap Icons) -->
+                                        <span class="text-muted" style="font-size: 0.9rem;">
+                                          <i class="bi bi-clock"></i> ۴ دقیقه
+                                        </span>
+                                        <a href="#" class="btn btn-primary btn-sm">مشاهده مقاله</a>
+                                      </div>
+                              </div>
+                                  <!-- عکس سمت راست -->
+                                  <div class="d-flex align-items-center pe-2" style="width: 200px; justify-content: center;">
+                                  <img
+                                  src="/assets/Images/005.jpg"
+                                  alt="..."
+                                  style="width: 150px; height: 90%; object-fit: cover; border-radius: 10px;"
+                                />
+                                </div>
+
+                            </div>
+                          </div>
+                        <div class="col-md-3 mb-4">
+                            <div class="card card-p shadow d-flex flex-row-reverse p-0" style="height: 180px;">
+                                <!-- متن و دکمه سمت چپ -->
+                                <div class="p-3 d-flex flex-column justify-content-between w-100 text-end">
+                                    <div>
+                                        <h6 class="card-title mb-2">روان‌شناسی عشق؛ چرا عاشق می‌شویم و چگونه عاشق می‌مانیم؟</h6>
+                                        <p class="card-text small text-muted txt">
+                                            عشق فراتر از احساسات رمانتیک است؛ یک نیروی پیچیده روان‌شناختی که عمیقاً بر روح و روان فرد تاثیر می‌گذارد.                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <!-- آیکون ساعت (Bootstrap Icons) -->
+                                        <span class="text-muted" style="font-size: 0.9rem;">
+                                          <i class="bi bi-clock"></i> ۴ دقیقه
+                                        </span>
+                                        <a href="#" class="btn btn-primary btn-sm">مشاهده مقاله</a>
+                                      </div>
+                              </div>
+
+                            </div>
+                            </div>
+                          </div>
+                          
+                          <div class="row" style="padding-right: 1rem; padding-left: 1rem;">
+                            <div class="col-md-4 g-0">
+                                <div class="card card-p shadow mb-3 pb-1">
                                     <img src="/assets/Images/001.jpg" class="card-img-top p-2" style="height: 14rem;"
                                         alt="...">
                                     <div class="card-body">
                                         <h6 class="card-title">افسردگی چیست؟ علائم، نحوه تشخیص و روش‌های موثر درمان</h6>
-                                        <p class="card-text">اختلال افسردگی اساسی یک اختلال روانی شایع و جدی است که بر
+                                        <p class="card-text txt">اختلال افسردگی اساسی یک اختلال روانی شایع و جدی است که بر
                                             احساس، تفکر، عمل و درک شما از جهان تأثیر منفی می‌گذارد. طبق یک نظرسنجی جهاني
-                                            در سال 2023، تقریباً از هر ده بزرگسال، سه نفر (29٪) در مقطعی از زندگی خود
-                                            دچار افسردگی شده‌اند و حدود 18٪ در حال حاضر افسردگی را تجربه می‌کنند.</p>
-                                        <a href="#" class="btn btn-primary">مشاهده مقاله</a>
-                                    </div>
-                                </div>
-                                <div class="card">
-                                    <img src="/assets/Images/002.jpg" class="card-img-top p-2" style="height: 14rem;"
-                                        alt="...">
-                                    <div class="card-body">
-                                        <h6 class="card-title">افسردگی در نوجوانان</h6>
-                                        <p class="card-text">دو علامت شایع افسردگی در کودکان و نوجوانان: به نظر می‌رسد
-                                            غمگین‌تر و تحریک‌پذیرتر از حد معمول هستند، و در بیشتر روز خلق و خوی ضعیف
-                                            دارند، دیگر از فعالیت‌هایی که قبلا آنها را خوشحال می‌کرد لذت نمی‌برند...</p>
-                                        <a href="#" class="btn btn-primary">مشاهده مقاله</a>
-                                    </div>
-                                </div>
+                                            در سال 2023، تقریباً از هر ده بزرگسال، سه نفر (29٪) و
+                                            ...</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <!-- آیکون ساعت (Bootstrap Icons) -->
+                                                <span class="text-muted" style="font-size: 0.9rem;">
+                                                  <i class="bi bi-clock"></i> ۴ دقیقه
+                                                </span>
+                                                <a href="#" class="btn btn-primary btn-sm">مشاهده مقاله</a>
+                                              </div>                          
+                                                      </div>
                             </div>
-                            <div class="col-md-6 mt-5">
-                                <div class="card shadow mb-4">
-                                    <img src="/assets/Images/003.jpg" class="card-img-top p-2" style="height: 14rem;"
-                                        style="height: 14rem; width: 17rem;" alt="...">
-                                    <div class="card-body">
-                                        <h6 class="card-title">ADHD در کودکان: علائم، تشخیص و بهترین روش‌های درمان</h6>
-                                        <p class="card-text">اختلال نقص توجه/ بیش‌فعالی (ADHD) یک اختلال عصبی رشدی است
-                                            که با الگوهای مداوم بی‌توجهی، بیش‌فعالی و تکانش‌گری مشخص می‌شود. این بیماری
-                                            بر عملکرد روزانه و کیفیت زندگی کودکان و بزرگسالان تأثیر می‌گذارد. درک ADHD
-                                            برای تشخیص زودهنگام و مدیریت مؤثر آن بسیار مهم است.</p>
-                                        <a href="#" class="btn btn-primary">مشاهده مقاله</a>
-                                    </div>
-                                </div>
-                                <div class="card">
+                            
+                            </div>
+
+                            <div class="col-md-4 g-0">
+                                
+                                <div class="card card-p pb-2">
                                     <img src="/assets/Images/004.jpg" class="card-img-top p-2" style="height: 14rem;"
                                         alt="...">
                                     <div class="card-body">
                                         <h6 class="card-title">چگونه در زندگی روزمره احساس شادی و رضایت بیشتری کنیم؟
                                         </h6>
-                                        <p class="card-text">آیا تا به حال از خود پرسیده‌اید که چرا بعضی از افراد به‌طور
+                                        <p class="card-text txt">آیا تا به حال از خود پرسیده‌اید که چرا بعضی از افراد به‌طور
                                             مداوم احساس رضایت و شادی می‌کنند در حالی که دیگران به‌دنبال خوشبختی
                                             می‌گردند؟ پاسخ به این پرسش ممکن است در عمق نیازهای اساسی انسانی نهفته باشد.
-                                            در این مقاله، به بررسی عمیق‌تر تئوری نیازهای گلاسر خواهیم پرداخت.</p>
-                                        <a href="#" class="btn btn-primary">مشاهده مقاله</a>
-                                    </div>
+                                           </p>
+                                           <div class="d-flex justify-content-between align-items-center">
+                                            <!-- آیکون ساعت (Bootstrap Icons) -->
+                                            <span class="text-muted" style="font-size: 0.9rem;">
+                                              <i class="bi bi-clock"></i> ۴ دقیقه
+                                            </span>
+                                            <a href="#" class="btn btn-primary btn-sm">مشاهده مقاله</a>
+                                          </div>                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 g-0">
+                                <div class="card card-p shadow mb-4 pb-2">
+                                    <img src="/assets/Images/003.png" class="card-img-top p-2" style="height: 14rem;"
+                                        style="height: 14rem; width: 17rem;" alt="...">
+                                    <div class="card-body">
+                                        <h6 class="card-title">ADHD در کودکان: علائم، تشخیص و بهترین روش‌های درمان</h6>
+                                        <p class="card-text txt">اختلال نقص توجه/ بیش‌فعالی (ADHD) یک اختلال عصبی رشدی است
+                                            که با الگوهای مداوم بی‌توجهی، بیش‌فعالی و تکانش‌گری مشخص می‌شود. این بیماری
+                                            بر عملکرد روزانه و کیفیت زندگی کودکان و بزرگسالان تأثیر می‌گذارد.</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <!-- آیکون ساعت (Bootstrap Icons) -->
+                                                <span class="text-muted" style="font-size: 0.9rem;">
+                                                  <i class="bi bi-clock"></i> ۴ دقیقه
+                                                </span>
+                                                <a href="#" class="btn btn-primary btn-sm">مشاهده مقاله</a>
+                                              </div>                            
+                                                    </div>
                                 </div>
                             </div>
                         </div>
 
+                        <div class="row" style="padding-right: 1rem; padding-left: 1rem;">
+                            <div class="col-md-3 mb-4 g-0">
+                                <div class="card card-p shadow d-flex flex-row-reverse p-0" style="height: 180px;">
+                                    <!-- متن و دکمه سمت چپ -->
+                                    <div class="p-3 d-flex flex-column justify-content-between w-100 text-end">
+                                        <div>
+                                            <h6 class="card-title mb-2">ضرورت شناسایی اختلالات شخصیت در درمان‌های روانشناختی</h6>
+                                            <p class="card-text small text-muted txt">
+                                                تشخیص به‌موقع اختلالات شخصیت برای جلوگیری از تأثیرات منفی آن‌ها بر زندگی فردی و اجتماعی ضروری است.
+                                                </p>
+                                            </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <!-- آیکون ساعت (Bootstrap Icons) -->
+                                            <span class="text-muted" style="font-size: 0.9rem;">
+                                              <i class="bi bi-clock"></i> ۴ دقیقه
+                                            </span>
+                                            <a href="#" class="btn btn-primary btn-sm">مشاهده مقاله</a>
+                                          </div>
+                                  </div>
+    
+                                </div>
+                                </div>
+                                
+                                <div class="col-md-9 mb-4 g-0">
+                            <div class="card card-p shadow d-flex flex-row-reverse p-0" style="height: 180px;">
+                                <!-- متن و دکمه سمت چپ -->
+                                <div class="p-3 d-flex flex-column justify-content-between w-100 text-end">
+                                    <div>
+                                        <h6 class="card-title mb-2">اوتیسم چیست و چگونه درمان می‌شود؟</h6>
+                                        <p class="card-text small text-muted txt">
+                                            اختلال طیف اوتیسم (ASD) یک اختلال عصبی-رشدی است که با تغییرات چشمگیر در تعاملات اجتماعی، ارتباطات و رفتارهای تکراری و محدود مشخص می‌شود. این اختلال که به‌طور معمول در سال‌های ابتدایی زندگی تشخیص داده می‌شود ...</p>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <!-- آیکون ساعت (Bootstrap Icons) -->
+                                        <span class="text-muted" style="font-size: 0.9rem;">
+                                            <i class="bi bi-clock"></i> ۴ دقیقه
+                                        </span>
+                                        <a href="#" class="btn btn-primary btn-sm">مشاهده مقاله</a>
+                                    </div>
+                                </div>
+                                <!-- عکس سمت راست -->
+                                  <div class="d-flex align-items-center pe-2" style="width: 200px; justify-content: center;">
+                                  <img
+                                  src="/assets/Images/006.jpg"
+                                  alt="..."
+                                  style="width: 150px; height: 90%; object-fit: cover; border-radius: 10px;"
+                                />
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                        
+
+  
+          </div>
+        </div>
+      </section>
                     </div>
                 </div>
             </div>

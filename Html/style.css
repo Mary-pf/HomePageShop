@@ -31,7 +31,8 @@ body{
     background: #fef8f6; 
     font-family: sans-serif; 
     text-align: center; 
-    font-family: 'Vazir', sans-serif;  }
+    font-family: 'Vazir', sans-serif; 
+}
 
 
 .navbar{
@@ -175,6 +176,61 @@ color: var(--clr-grey);
     justify-content: center;
     /* height: 100vh; */
 }
+
+.search-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+  }
+
+  #search-input {
+    width: 100%;
+    /* padding: 12px 40px 12px 12px; */
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+  }
+
+  .search-icon {
+    position: absolute;
+    /* top: 50%; */
+    /* right: 12px; */
+    transform: translateY(-50%);
+    color: #777;
+  }
+
+  .dropdown-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-top: none;
+    z-index: 10;
+    display: none;
+    max-height: 200px;
+    overflow-y: auto;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  }
+
+  .dropdown-suggestions li {
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: right;
+  }
+
+  .dropdown-suggestions li:hover {
+    background-color: #f0f0f0;
+  }
+
+  /* Show dropdown when input is focused */
+  .search-wrapper:focus-within .dropdown-suggestions {
+    display: block;
+  }
 
 
 
@@ -355,14 +411,21 @@ Timeline
 */
 
 .timeline{
-    background-color: var(--clr-white);
-    /* background-color: #fef8f6; */
-    padding: 40px 0;
+    /* background-color: var(--clr-white); */
+    background-color: #fef8f6;
+    padding: 20px 0;
     display: flex;
     justify-content: center;
     gap: 10px;
     font-size: small;
 
+}
+
+hr{
+    border: 1.6px solid var(--clr-primary-2);
+    /* columns: var(--clr-primary-2); */
+    width: 20%; margin-left: auto;
+    margin-right: auto;
 }
 
 .accordion{
@@ -438,9 +501,6 @@ Timeline
   border: none !important;
 }
 
-.accordion-header{
-}
-
 .accordion-button {
     font-size: 15px;
   border: none !important;
@@ -451,11 +511,13 @@ Timeline
 
 /* transition */
 
+
+
 .card-side {
     position: absolute;
     transition: all 1.5s linear;
     -webkit-backface-visibility: hidden;
-            backface-visibility: hidden;
+    backface-visibility: hidden;
    }
 
 .card-front {
@@ -486,6 +548,16 @@ Timeline
 .bg{
 background-color: #E2E0C8;
 color: var(--clr-grey);
+}
+
+.bg h4, .bg p{
+    text-align: center;
+}
+
+.journal{
+    gap: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
 }
 
 .journal p{
@@ -571,8 +643,15 @@ footer .row{
       border: none;
       border-radius: 15px;
       transition: transform 0.3s ease;
-      margin-right: 45px;
+      margin-right: 40px;
     }
+
+    .card-p{
+        margin-right: 16px !important;
+        margin-left: 10px !important;
+    }
+
+
     .card:hover {
       transform: translateY(-5px);
     }
@@ -617,3 +696,42 @@ footer .row{
         transform: translateY(0);
       }
     }
+
+
+
+    /*  */
+
+.collapsed{
+    color: var(--clr-primary-2);
+    background-color: #fef8f6;
+
+}
+
+    .accordion-button:not(.collapsed) {
+        color: var(--clr-primary-2);
+        background-color: #fef8f6;
+    }
+ 
+    .accordion-button:not(.collapsed)::after {
+        background-image: var(--bs-accordion-btn-active-icon);
+    }
+
+    .accordion-body{
+        color: var(--clr-primary-2);
+        background-color: #fef8f6;
+
+    }
+    
+
+    
+/* Home Articles */
+ .txt{
+    text-align: start !important;
+}
+
+
+/*  */
+
+.bottom{
+
+}
