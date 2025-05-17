@@ -713,8 +713,8 @@ footer .row{
     }
  
     .accordion-button:not(.collapsed)::after {
-        background-image: var(--bs-accordion-btn-active-icon);
-    }
+        filter: brightness(0) saturate(100%) invert(18%) sepia(52%) saturate(512%) hue-rotate(136deg) brightness(94%) contrast(91%);
+      }
 
     .accordion-body{
         color: var(--clr-primary-2);
