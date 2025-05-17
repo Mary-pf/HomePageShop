@@ -1,20 +1,25 @@
 <!DOCTYPE html>
 <html lang="fa">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Vazir&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <title>Document</title>
 </head>
+
 <body dir="rtl">
     <header>
         <nav class="navbar navbar-expand-lg fixed-top">
             <div class="container-fluid">
-                <img class="navbar-brand text-light ms-4" src="/assets/Images/logo.png" alt="Logo" href="#" />
+                <img class="navbar-brand ms-4" src="/assets/Images/logo.png" alt="Logo" href="#" />
 
                 <!-- فرم ورود سمت چپ -->
                 <div class="btn-login">
@@ -26,49 +31,53 @@
                     </Button>
                 </div>
                 <button class="btn border-0">
-                    <i class="fas fa-adjust" style="font-size: 18px; color: #f6f2ed;"></i>
+                    <i class="fas fa-adjust"></i>
                 </button>
             </div>
             </div>
         </nav>
-        <nav class="navbar-bottom navbar-expand-lg">
-            <!-- دکمه برای موبایل -->
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
 
-            <!-- محتوا -->
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <!-- آیتم‌های منو سمت راست -->
-                <ul class="navbar-nav mb-2 mb-lg-0 justify-content-center">
-                    <li class="nav-item">
-                        <a class="nav-link text-dark" aria-current="page" href="#">خانه</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link text-dark" href="#">نقشه شناخت</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-dark" href="#" role="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            آزمون‌ها
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">مدرسه</a></li>
-                            <li><a class="dropdown-item" href="#">کلینیک روانشناسی</a></li>
-                            <li><a class="dropdown-item" href="#">روانشناس</a></li>
-                            <li><a class="dropdown-item" href="#">روانپزشک</a></li>
-                            <li><a class="dropdown-item" href="#">پژوهشگر</a></li>
-                            <li><a class="dropdown-item" href="#">پدر و مادر</a></li>
-                            <li><a class="dropdown-item" href="#">آزمون دهنده</a></li>
-                            <li><a class="dropdown-item" href="#">پایگاه سنجش</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link text-dark" href="#">وبلاگ</a>
-                    </li>
-                </ul>
+        <nav class="navbar-bottom navbar-expand-lg">
+            <div class="container">
+                <!-- دکمه همبرگری -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="تغییر منو">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- محتوای منو -->
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 justify-content-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">خانه</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">نقشه شناخت</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">دسته‌بندی‌ها</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#"><i class="bi bi-book"></i> مدرسه</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="bi bi-hospital"></i> کلینیک
+                                        روانشناسی</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="bi bi-emoji-smile"></i> روانشناس</a>
+                                </li>
+                                <li><a class="dropdown-item" href="#"><i class="bi bi-activity"></i> روانپزشک</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="bi bi-search"></i> پژوهشگر</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="bi bi-people"></i> پدر و مادر</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="bi bi-person-check"></i> آزمون‌دهنده</a>
+                                </li>
+                                <li><a class="dropdown-item" href="#"><i class="bi bi-graph-up-arrow"></i> پایگاه
+                                        سنجش</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">وبلاگ</a>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </nav>
     </header>
@@ -78,16 +87,20 @@
         <section class="top">
             <div class="describtion">
                 <div class="align-items-center pt-5 px-4 pb-5">
-                    <div class="text-light">
+                    <div>
                         <h4 class="fw-bold mb-2 mt-4">آینده را از امروز آغاز کنید</h4>
                         <p class="">مجموعه ما یه بستر آنلاین ساده و کارآمده که هم آزمون‌ها و نقشه‌های شناختی رو برگزار
                             می‌کنه و هم با کمک هوش مصنوعی گزارش‌ها رو دقیقاً برای خود شما شخصی‌سازی می‌کنه. اینجا
                             متخصص‌ها، مدارس، والدین و آزمون‌دهنده‌ها می‌تونن با هم در ارتباط باشن تا شناخت بهتری از
                             وضعیت فعلی و راهکارهای رشد و بهبود داشته باشن. هرجا که باشید همه چی کاملاً آنلاین و راحت در
                             دسترسه!</p>
-                        <button class="btn btn-primary mt-2">از کجا شروع کنم</button>
+                        <button class="etc btn mt-2">از کجا شروع کنم</button>
                     </div>
+
                     <!-- <hr style="width: 70%; margin-left: auto; margin-right: auto;" /> -->
+
+
+
                     <div class="center-container">
 
                         <form class="search-wrapper mt-4" action="/search" method="get">
@@ -97,8 +110,11 @@
                     </div>
         </section>
 
+        <div class="custom-divider">
+            <span class="icon"><i class="fas fa-brain"></i></span>
+        </div>
 
-        <section class="carousel mb-4">
+        <section class="carousel">
             <div id="carouselExampleIndicators" class="carousel slide">
                 <div class="carousel-indicators">
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
@@ -108,7 +124,7 @@
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
                         aria-label="Slide 3"></button>
                 </div>
-                <div class="carousel-inner">
+                <div class="carousel-inner rounded-3">
                     <div class="carousel-item active">
                         <img src="/assets/Images/bnr1.png" class="d-block w-100" alt="...">
                     </div>
@@ -132,128 +148,116 @@
             </div>
         </section>
 
+        <div class="custom-divider">
+            <span style=" font-weight: 600; font-size: 18px;">
+                BrainTest
+            </span>
+        </div>
+
 
         <section class="exam">
-            <div class="container" style="margin-right: 0;">
-                <div>
-                    <div class="d-flex justify-content-between mb-4 ms-3">
-                        <div class="d-flex items-center align-self-start">
-                            <svg class="text-dark-550 dark:text-white ml-4" width="40" height="34" viewBox="0 0 37 34"
-                                fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <circle cx="10" cy="24" r="10" fill="currentColor"></circle>
-                                <circle cx="30" cy="13" r="7" fill="currentColor" fill-opacity="0.4"></circle>
-                                <circle cx="15" cy="4" r="4" fill="currentColor" fill-opacity="0.7"></circle>
-                            </svg>
-                            <h3>آزمون‌های خودشناسی و رشد فردی</h3>
+            <div class="container py-5" style="margin-right: 0;">
+                <div class="d-flex justify-content-between mb-4 ms-3">
+                    <div class="d-flex items-center align-self-start">
+                        <svg class="text-dark-550 dark:text-white ml-4" width="40" height="34" viewBox="0 0 37 34"
+                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="10" cy="24" r="10" fill="currentColor"></circle>
+                            <circle cx="30" cy="13" r="7" fill="currentColor" fill-opacity="0.4"></circle>
+                            <circle cx="15" cy="4" r="4" fill="currentColor" fill-opacity="0.7"></circle>
+                        </svg>
+                        <h5 class="tmb-5 fw-bold">آزمون‌های خودشناسی و رشد فردی</h5>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <!-- مدرسه -->
+                    <div class="col-12 col-sm-6 col-md-3 col-xl-3 mb-4 wow animate__animated animate__fadeInUp"
+                        data-wow-delay="0.1s">
+                        <div class="card shadow-sm text-center p-4">
+                            <i class="bi bi-book icon-style"></i>
+                            <h5 class="mt-3">مدرسه</h5>
+                            <p class="text-muted">آزمون‌هایی برای دانش‌آموزان</p>
+                            <a href="#" class="btn btn-outline btn-sm">شروع آزمون</a>
                         </div>
                     </div>
-    
-                    <div class="container text-center ms-2 mb-5">
-                        <div class="row row-cols-2 row-cols-lg-5 g-2 g-lg-3 d-flex justify-content-between">
-                            <div class="col">
-                                <div class="p-3">
-                                    <div class="card">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make
-                                                up the bulk of the card's content.</p>
-                                            <a href="#" class="btn btn-primary">Go somewhere</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="p-3">
-                                    <div class="card">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make
-                                                up the bulk of the card's content.</p>
-                                            <a href="#" class="btn btn-primary">Go somewhere</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="p-3">
-                                    <div class="card">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make
-                                                up the bulk of the card's content.</p>
-                                            <a href="#" class="btn btn-primary">Go somewhere</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="p-3">
-                                    <div class="card">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make
-                                                up the bulk of the card's content.</p>
-                                            <a href="#" class="btn btn-primary">Go somewhere</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+
+                    <!-- روانشناس -->
+                    <div class="col-12 col-sm-6 col-md-3 col-xl-3 mb-4 wow animate__animated animate__fadeInUp"
+                        data-wow-delay="0.2s">
+                        <div class="card shadow-sm text-center p-4">
+                            <i class="fas fa-user-md icon-style"></i>          
+                             <h5 class="mt-3">روانشناس</h5>
+                            <p class="text-muted">آزمون‌های تشخیصی حرفه‌ای</p>
+                            <a href="#" class="btn btn-outline btn-sm">شروع آزمون</a>
                         </div>
-                        <div class="row row-cols-2 row-cols-lg-5 g-2 g-lg-3 d-flex justify-content-between">
-                            <div class="col">
-                                <div class="p-3">
-                                    <div class="card">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make
-                                                up the bulk of the card's content.</p>
-                                            <a href="#" class="btn btn-primary">Go somewhere</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="p-3">
-                                    <div class="card">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make
-                                                up the bulk of the card's content.</p>
-                                            <a href="#" class="btn btn-primary">Go somewhere</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="p-3">
-                                    <div class="card">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make
-                                                up the bulk of the card's content.</p>
-                                            <a href="#" class="btn btn-primary">Go somewhere</a>
-                                        </div>
-                                        <!-- <div class="card-footer"><hr class="dropdown-divider"></div> -->
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="p-3">
-                                    <div class="card">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make
-                                                up the bulk of the card's content.</p>
-                                            <a href="#" class="btn btn-primary">Go somewhere</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+                    </div>
+
+                    <!-- پژوهشگر -->
+                    <div class="col-12 col-sm-6 col-md-3 col-xl-3 mb-4 wow animate__animated animate__fadeInUp"
+                        data-wow-delay="0.3s">
+                        <div class="card shadow-sm text-center p-4">
+                            <i class="bi bi-search icon-style"></i>
+                            <h5 class="mt-3">پژوهشگر</h5>
+                            <p class="text-muted">آزمون‌های آماری و پژوهشی</p>
+                            <a href="#" class="btn btn-outline btn-sm">شروع آزمون</a>
+                        </div>
+                    </div>
+
+                    <!-- کلینیک روانشناسی -->
+                    <div class="col-12 col-sm-6 col-md-3 col-xl-3 mb-4 wow animate__animated animate__fadeInUp"
+                        data-wow-delay="0.4s">
+                        <div class="card shadow-sm text-center p-4">
+                            <i class="bi bi-hospital icon-style"></i>
+                            <h5 class="mt-3">کلینیک روانشناسی</h5>
+                            <p class="text-muted">آزمون‌های درمانی و روان‌درمانی</p>
+                            <a href="#" class="btn btn-outline btn-sm">شروع آزمون</a>
+                        </div>
+                    </div>
+
+                    <!-- آزمون‌دهنده -->
+                    <div class="col-12 col-sm-6 col-md-3 col-xl-3 mb-4 wow animate__animated animate__fadeInUp"
+                        data-wow-delay="0.5s">
+                        <div class="card shadow-sm text-center p-4">
+                            <i class="bi bi-person-check icon-style"></i>
+                            <h5 class="mt-3">آزمون‌دهنده</h5>
+                            <p class="text-muted">آزمون‌های عمومی برای رشد فردی</p>
+                            <a href="#" class="btn btn-outline btn-sm">شروع آزمون</a>
+                        </div>
+                    </div>
+
+                    <!-- پدر و مادر -->
+                    <div class="col-12 col-sm-6 col-md-3 col-xl-3 mb-4 wow animate__animated animate__fadeInUp"
+                        data-wow-delay="0.6s">
+                        <div class="card shadow-sm text-center p-4">
+                            <i class="bi bi-people icon-style"></i>
+                            <h5 class="mt-3">پدر و مادر</h5>
+                            <p class="text-muted">آزمون‌هایی برای درک بهتر فرزندان</p>
+                            <a href="#" class="btn btn-outline btn-sm">شروع آزمون</a>
+                        </div>
+                    </div>
+
+                    <!-- روانپزشک -->
+                    <div class="col-12 col-sm-6 col-md-3 col-xl-3 mb-4 wow animate__animated animate__fadeInUp"
+                        data-wow-delay="0.7s">
+                        <div class="card shadow-sm text-center p-4">
+                            <i class="bi bi-capsule icon-style"></i>
+                            <h5 class="mt-3">روانپزشک</h5>
+                            <p class="text-muted">آزمون‌هایی برای ارزیابی دارویی و بالینی</p>
+                            <a href="#" class="btn btn-outline btn-sm">شروع آزمون</a>
+                        </div>
+                    </div>
+
+                    <!-- پایگاه سنجش -->
+                    <div class="col-12 col-sm-6 col-md-3 col-xl-3 mb-4 wow animate__animated animate__fadeInUp"
+                        data-wow-delay="0.8s">
+                        <div class="card shadow-sm text-center p-4">
+                            <i class="bi bi-bar-chart-line icon-style"></i>
+                            <h5 class="mt-3">پایگاه سنجش</h5>
+                            <p class="text-muted">آزمون‌های پایه برای ارزیابی ملی</p>
+                            <a href="#" class="btn btn-outline btn-sm">شروع آزمون</a>
                         </div>
                     </div>
                 </div>
-            </div>
-    
+
         </section>
 
         <section class="test">
@@ -302,127 +306,382 @@
 
             <div class="section-center timeline-center">
                 <article class="timeline-item">
-                    <h6>نقشه مسیرشناس (استعدادیابی)</h6>
-                    <p>
-                        «مسیرشناس» با تحلیل‌های پیشرفته و هوش مصنوعی، ابزار حرفه‌ای شما برای شناسایی دقیق توانمندی‌ها و
-                        هدایت بهتر مراجعین است.
-                        با «مسیرشناس»، مسیر تحصیلی و شغلی مناسب را بر اساس استعدادها و علایق واقعی‌تان کشف کنید؛
-                        آینده‌ای آگاهانه از همین‌جا آغاز می‌شود.
-                    </p>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه مسیرشناس (استعدادیابی)
+
+                                </button>
+                            </h2>
+
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    «مسیرشناس» با تحلیل‌های پیشرفته و هوش مصنوعی، ابزار حرفه‌ای شما برای شناسایی دقیق
+                                    توانمندی‌ها و
+                                    هدایت بهتر مراجعین است.
+                                    با «مسیرشناس»، مسیر تحصیلی و شغلی مناسب را بر اساس استعدادها و علایق واقعی‌تان کشف
+                                    کنید؛
+                                    آینده‌ای آگاهانه از همین‌جا آغاز می‌شود.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
                     <span class="number"> 1 </span>
                 </article>
 
+
+
+
                 <article class="timeline-item">
-                    <h5>مسیر طلایی انتخاب رشته با شناخت دقیق استعدادها</h5>
-                    <p>
-                        با «مسیر شناخت - مسیر طلایی کنکور»، آینده‌ات را هوشمند انتخاب کن.
-                        برای اولین‌بار در ایران، انتخاب رشته‌ای مبتنی بر هوش مصنوعی بومی‌سازی‌شده و تحلیل علمی ۲۵۰ ساله
-                        جهانی، به شما کمک می‌کند تا استعدادها و علایق واقعی‌تان را شناسایی و بهترین مسیر تحصیلی را
-                        انتخاب کنید.
-                    </p>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    مسیر طلایی انتخاب رشته با شناخت دقیق استعدادها
+                                </button>
+                            </h2>
+
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    با «مسیر شناخت - مسیر طلایی کنکور»، آینده‌ات را هوشمند انتخاب کن.
+                                    برای اولین‌بار در ایران، انتخاب رشته‌ای مبتنی بر هوش مصنوعی بومی‌سازی‌شده و تحلیل
+                                    علمی ۲۵۰ ساله
+                                    جهانی، به شما کمک می‌کند تا استعدادها و علایق واقعی‌تان را شناسایی و بهترین مسیر
+                                    تحصیلی را
+                                    انتخاب کنید.
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
                     <span class="number"> 2 </span>
                 </article>
 
                 <article class="timeline-item">
-                    <h6>نقشه ستاره‌ها: گزینش برترین استعدادها</h6>
-                    <p>
-                        آیا به دنبال شناسایی بهترین استعدادها برای سازمان‌تان هستید؟
-                        با "مسیر شناخت: نیروی انسانی برتر"، به کمک هوش مصنوعی و روش‌های یادگیری عمیق، استعدادها و
-                        توانایی‌های واقعی افراد را کشف کنید. این پکیج، اولین در ایران، با استفاده از علم ۲۵۰ ساله جهانی،
-                        به شما کمک می‌کند تا بهترین افراد را برای نقش‌های کلیدی شناسایی و سازمان‌تان را به موفقیت
-                        برسانید.
-                    </p>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه ستاره‌ها: گزینش برترین استعدادها
+                                </button>
+                            </h2>
+
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    آیا به دنبال شناسایی بهترین استعدادها برای سازمان‌تان هستید؟
+                                    با "مسیر شناخت: نیروی انسانی برتر"، به کمک هوش مصنوعی و روش‌های یادگیری عمیق،
+                                    استعدادها و
+                                    توانایی‌های واقعی افراد را کشف کنید. این پکیج، اولین در ایران، با استفاده از علم ۲۵۰
+                                    ساله جهانی،
+                                    به شما کمک می‌کند تا بهترین افراد را برای نقش‌های کلیدی شناسایی و سازمان‌تان را به
+                                    موفقیت
+                                    برسانید.
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                     <span class="number"> 3 </span>
                 </article>
 
                 <article class="timeline-item">
-                    <h6>نقشه همسفر زندگی: مشاوره پیش از ازدواج</h6>
-                    <p>
-                        "همسفر زندگی" به شما کمک می‌کند تا با استفاده از هوش مصنوعی و آزمون‌های معتبر روانشناختی، نقاط
-                        قوت و ضعف خود را شناسایی و به یک زندگی مشترک موفق‌تر گام بردارید.
-                    </p>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه همسفر زندگی: مشاوره پیش از ازدواج </button>
+                            </h2>
+
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    "همسفر زندگی" به شما کمک می‌کند تا با استفاده از هوش مصنوعی و آزمون‌های معتبر
+                                    روانشناختی، نقاط
+                                    قوت و ضعف خود را شناسایی و به یک زندگی مشترک موفق‌تر گام بردارید.
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                     <span class="number"> 4 </span>
                 </article>
 
                 <article class="timeline-item">
-                    <h6>نقشه نخبگان فردا (گزینش مدارس - متوسطه اول)</h6>
-                    <p>
-                        گزینش مدرسه برای دوره متوسطه اول چالشی برای والدین و مدارس است. ابزار «نخبگان فردا» با استفاده از تست‌های روانشناسی و خودارزیابی، توانمندی‌های ذهنی، اجتماعی و عاطفی نوجوانان را شناسایی کرده و فرآیند انتخاب مدرسه را تسهیل می‌کند.
-                    </p>
+
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه نخبگان فردا (گزینش مدارس - متوسطه اول)
+                            </h2>
+
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    گزینش مدرسه برای دوره متوسطه اول چالشی برای والدین و مدارس است. ابزار «نخبگان فردا»
+                                    با استفاده
+                                    از تست‌های روانشناسی و خودارزیابی، توانمندی‌های ذهنی، اجتماعی و عاطفی نوجوانان را
+                                    شناسایی کرده و
+                                    فرآیند انتخاب مدرسه را تسهیل می‌کند.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                     <span class="number"> 5 </span>
                 </article>
 
                 <article class="timeline-item">
-                    <h6>نقشه نخبگان فردا (گزینش مدارس - متوسطه دوم)</h6>
-                    <p>
-                        گزینش مدرسه برای متوسطه دوم چالشی بزرگ برای والدین و مدارس است. ابزار «نخبگان فردا» با استفاده از تست‌های روانشناسی و خودارزیابی، به شناسایی استعدادها و توانمندی‌های نوجوانان در ابعاد ذهنی، اجتماعی و عاطفی کمک می‌کند و فرآیند انتخاب مدرسه را ساده‌تر و دقیق‌تر می‌کند.
-                    </p>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه نخبگان فردا (گزینش مدارس - متوسطه دوم)
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    گزینش مدرسه برای متوسطه دوم چالشی بزرگ برای والدین و مدارس است. ابزار «نخبگان فردا»
+                                    با استفاده
+                                    از تست‌های روانشناسی و خودارزیابی، به شناسایی استعدادها و توانمندی‌های نوجوانان در
+                                    ابعاد ذهنی،
+                                    اجتماعی و عاطفی کمک می‌کند و فرآیند انتخاب مدرسه را ساده‌تر و دقیق‌تر می‌کند. </div>
+                            </div>
+                        </div>
+                    </div>
                     <span class="number"> 6 </span>
                 </article>
 
                 <article class="timeline-item">
-                    <h6>نقشه نخبگان فردا (گزینش مدارس - دبستان)</h6>
-                    <p>
-                        گزینش مدرسه ابتدایی برای والدین و مدارس یک چالش بزرگ است. ابزار «نخبگان فردا» با استفاده از تست‌های روانشناسی و خودارزیابی، به شناسایی استعدادها و ویژگی‌های ذهنی، اجتماعی و عاطفی کودکان کمک می‌کند و فرآیند انتخاب مدرسه را دقیق‌تر و آسان‌تر می‌سازد.                    </p>
-                    <span class="number"> 7 </span>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه نخبگان فردا (گزینش مدارس - دبستان)
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    گزینش مدرسه ابتدایی برای والدین و مدارس یک چالش بزرگ است. ابزار «نخبگان فردا» با
+                                    استفاده از
+                                    تست‌های روانشناسی و خودارزیابی، به شناسایی استعدادها و ویژگی‌های ذهنی، اجتماعی و
+                                    عاطفی کودکان
+                                    کمک می‌کند و فرآیند انتخاب مدرسه را دقیق‌تر و آسان‌تر می‌سازد. </div>
+                            </div>
+                        </div>
+                        <span class="number"> 7 </span>
                 </article>
 
                 <article class="timeline-item">
-                    <h6>نقشه آینه خانواده (شناخت و پرورش روابط خانوادگی)</h6>
-                    <p>
-                        آیا می‌خواهید روابط خانوادگی‌تان را بهبود دهید؟ «آینه خانواده» با استفاده از هوش مصنوعی و روان‌شناسی ۲۵۰ ساله، به شما کمک می‌کند تا ویژگی‌های منحصر‌به‌فرد خانواده‌تان را شناسایی کرده و الگوهای فرزندپروری و ارتباطات عاطفی را تقویت کنید، تا به یک خانواده همدل و موفق برسید.                    </p>
-                    <span class="number"> 8 </span>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه آینه خانواده (شناخت و پرورش روابط خانوادگی)
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    آیا می‌خواهید روابط خانوادگی‌تان را بهبود دهید؟ «آینه خانواده» با استفاده از هوش
+                                    مصنوعی و
+                                    روان‌شناسی ۲۵۰ ساله، به شما کمک می‌کند تا ویژگی‌های منحصر‌به‌فرد خانواده‌تان را
+                                    شناسایی کرده
+                                    و
+                                    الگوهای فرزندپروری و ارتباطات عاطفی را تقویت کنید، تا به یک خانواده همدل و موفق
+                                    برسید. </div>
+                            </div>
+                        </div>
+                        <span class="number"> 8 </span>
                 </article>
 
                 <article class="timeline-item">
-                    <h6>نقشه مسیز "آینده‌ساز: کشف استعدادها برای انتخاب رشته" (پکیج انتخاب رشته دهم تا دوازدهم)
-                    </h6>
-                    <p>
-                        آیا به دنبال بهترین مسیر تحصیلی برای آینده‌ خود هستید؟ با «آینده‌ساز»، می‌توانید استعدادها و علایق واقعی‌تان را شناسایی کرده و از طریق آزمون‌های روانشناسی معتبر، شناخت دقیقی از توانایی‌هایتان پیدا کنید. این پلتفرم با استفاده از هوش مصنوعی و روش‌های یادگیری عمیق، شما را فراتر از انتخاب رشته هدایت کرده و به سمت آینده‌ای روشن و موفق می‌برد.                    </p>
-                    <span class="number"> 9 </span>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه "آینده‌ساز: کشف استعدادها در انتخاب رشته" (پکیج دهم تا
+                                    دوازدهم)
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    آیا به دنبال بهترین مسیر تحصیلی برای آینده‌ خود هستید؟ با «آینده‌ساز»، می‌توانید
+                                    استعدادها و
+                                    علایق واقعی‌تان را شناسایی کرده و از طریق آزمون‌های روانشناسی معتبر، شناخت دقیقی از
+                                    توانایی‌هایتان پیدا کنید. این پلتفرم با استفاده از هوش مصنوعی و روش‌های یادگیری
+                                    عمیق، شما را
+                                    فراتر از انتخاب رشته هدایت کرده و به سمت آینده‌ای روشن و موفق می‌برد.
+
+                                </div>
+                            </div>
+                        </div>
+                        <span class="number"> 9 </span>
                 </article>
 
                 <article class="timeline-item">
-                    <h6>نقشه سفر به دنیای عشق: کشف رازهای روابط عاطفی</h6>
-                    <p>
-                        «سفر به دنیای عشق» نخستین تجربه آموزشی و عاطفی در ایران است که با استفاده از هوش مصنوعی و روش‌های یادگیری عمیق طراحی شده است. این پکیج با آزمون‌ها و فعالیت‌های روانشناختی معتبر به شما کمک می‌کند تا روابط عاطفی خود را بهتر درک کرده و مهارت‌های ارتباطی‌تان را تقویت کنید، گامی مؤثر به سوی روابط سالم‌تر و موفق‌تر.
-                    </p>
-                    <span class="number"> 10 </span>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه سفر به دنیای عشق: کشف رازهای روابط عاطفی
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    «سفر به دنیای عشق» نخستین تجربه آموزشی و عاطفی در ایران است که با استفاده از هوش
+                                    مصنوعی و
+                                    روش‌های یادگیری عمیق طراحی شده است. این پکیج با آزمون‌ها و فعالیت‌های روانشناختی
+                                    معتبر به
+                                    شما
+                                    کمک می‌کند تا روابط عاطفی خود را بهتر درک کرده و مهارت‌های ارتباطی‌تان را تقویت
+                                    کنید، گامی
+                                    مؤثر
+                                    به سوی روابط سالم‌تر و موفق‌تر.
+
+                                </div>
+                            </div>
+                        </div>
+                        <span class="number"> 10 </span>
                 </article>
                 <article class="timeline-item">
-                    <h6>نقشه سفر به دنیای والدین : شناخت فرزندان</h6>
-                    <p>
-                        آیا می‌خواهید روابط خانوادگی‌تان را تقویت کنید؟ «شناخت والدین» نخستین پکیج در ایران است که با استفاده از هوش مصنوعی و آزمون‌های روانشناختی علمی، به بررسی دیدگاه‌ها، ارزش‌ها و سبک‌های ارتباطی فرزندان و والدین می‌پردازد. این مسیر شناخت، به شما کمک می‌کند تا با درک عمیق‌تری از والدین، روابط خانوادگی مستحکم‌تر و موثرتری بسازید.
-                    </p>
-                    <span class="number"> 11 </span>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه سفر به دنیای والدین : شناخت فرزندان
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    آیا می‌خواهید روابط خانوادگی‌تان را تقویت کنید؟ «شناخت والدین» نخستین پکیج در ایران
+                                    است که
+                                    با
+                                    استفاده از هوش مصنوعی و آزمون‌های روانشناختی علمی، به بررسی دیدگاه‌ها، ارزش‌ها و
+                                    سبک‌های
+                                    ارتباطی
+                                    فرزندان و والدین می‌پردازد. این مسیر شناخت، به شما کمک می‌کند تا با درک عمیق‌تری از
+                                    والدین،
+                                    روابط خانوادگی مستحکم‌تر و موثرتری بسازید.
+                                </div>
+                            </div>
+                        </div>
+                        <span class="number"> 11 </span>
                 </article>
                 <article class="timeline-item">
-                    <h6>نقشه شروع آگاهانه : آمادگی برای فرزندآوری</h6>
-                    <p>
-                        آیا آماده ورود به دنیای فرزندآوری هستید؟ «شروع آگاهانه» با استفاده از هوش مصنوعی و ۲۵۰ سال علم روان‌شناسی، به والدین کمک می‌کند تا توانایی‌ها و مهارت‌های خود را شناسایی کرده و برای چالش‌های آینده آماده شوند. این پکیج با آزمون‌های روان‌شناختی و تربیتی، بینش عمیقی از نیازها و مسئولیت‌های والدین ارائه می‌دهد و گامی مطمئن به سوی والدینی آگاه و موفق است.
-                    </p>
-                    <span class="number"> 12 </span>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه شروع آگاهانه : آمادگی برای فرزندآوری
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    آیا آماده ورود به دنیای فرزندآوری هستید؟ «شروع آگاهانه» با استفاده از هوش مصنوعی و
+                                    ۲۵۰ سال
+                                    علم
+                                    روان‌شناسی، به والدین کمک می‌کند تا توانایی‌ها و مهارت‌های خود را شناسایی کرده و
+                                    برای
+                                    چالش‌های
+                                    آینده آماده شوند. این پکیج با آزمون‌های روان‌شناختی و تربیتی، بینش عمیقی از نیازها و
+                                    مسئولیت‌های
+                                    والدین ارائه می‌دهد و گامی مطمئن به سوی والدینی آگاه و موفق است.
+
+                                </div>
+                            </div>
+                        </div>
+                        <span class="number"> 12 </span>
                 </article>
                 <article class="timeline-item">
-                    <h6>نقشه راز فرزندان (تعامل والدین و فرزند) - بیش از 16 سال</h6>
-                    <p>
-                        «راز فرزندان» با بهره‌گیری از هوش مصنوعی، به والدین کمک می‌کند تا از طریق آزمون‌های روانشناختی، شناختی عمیق از شخصیت و هیجانات فرزند خود پیدا کنند. این پکیج بومی‌شده و دقیق، راهکارهایی برای تقویت ارتباط والدین و رشد سالم فرزند ارائه می‌دهد و مخصوص نوجوانان 16 سال به بالا طراحی شده است.
-                    </p>
-                    <span class="number"> 13 </span>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه راز فرزندان (تعامل والدین و فرزند) - بیش از 16 سال
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    «راز فرزندان» با بهره‌گیری از هوش مصنوعی، به والدین کمک می‌کند تا از طریق آزمون‌های
+                                    روانشناختی،
+                                    شناختی عمیق از شخصیت و هیجانات فرزند خود پیدا کنند. این پکیج بومی‌شده و دقیق،
+                                    راهکارهایی
+                                    برای
+                                    تقویت ارتباط والدین و رشد سالم فرزند ارائه می‌دهد و مخصوص نوجوانان 16 سال به بالا
+                                    طراحی شده
+                                    است.
+
+                                </div>
+                            </div>
+                        </div>
+                        <span class="number"> 13 </span>
                 </article>
                 <article class="timeline-item">
-                    <h6>نقشه گام‌های مشترک (تعامل معلم و دانش‌آموز) - کوچکتر از ۱۳ سال</h6>
-                    <p>
-                        این نقشه شناختی با استفاده از آزمون‌های شخصیت و پرسشنامه‌های اختصاصی، راهکارهایی برای بهبود تعامل معلم با دانش‌آموز ارائه می‌دهد و به تقویت رابطه و رشد تحصیلی او کمک می‌کند. این پکیج برای دانش‌آموزان زیر ۱۳ سال طراحی شده و برای دانش‌آموزان ۱۳ سال و بزرگ‌تر نقشه شناخت مناسب آنان قابل استفاده است
-                    </p>
-                    <span class="number"> 14 </span>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه گام‌های مشترک (تعامل معلم و دانش‌آموز) - کوچکتر از ۱۳ سال
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    این نقشه شناختی با استفاده از آزمون‌های شخصیت و پرسشنامه‌های اختصاصی، راهکارهایی
+                                    برای بهبود
+                                    تعامل معلم با دانش‌آموز ارائه می‌دهد و به تقویت رابطه و رشد تحصیلی او کمک می‌کند.
+                                    این پکیج
+                                    برای
+                                    دانش‌آموزان زیر ۱۳ سال طراحی شده و برای دانش‌آموزان ۱۳ سال و بزرگ‌تر نقشه شناخت
+                                    مناسب آنان
+                                    قابل
+                                    استفاده است
+                                </div>
+                            </div>
+                        </div>
+                        <p>
+                        </p>
+                        <span class="number"> 14 </span>
                 </article>
                 <article class="timeline-item">
-                    <h6>نقشه گام‌های مشترک (تعامل معلم و دانش‌آموز) - بزرگتر از ۱۳ سال</h6>
-                    <p>
-                        این نقشه شناختی با استفاده از آزمون‌های شخصیت و پرسشنامه‌های اختصاصی، راهکارهایی برای بهبود تعامل معلم با دانش‌آموز و تقویت رابطه و رشد تحصیلی او ارائه می‌دهد. این پکیج برای دانش‌آموزان ۱۳ سال و بزرگ‌تر طراحی شده و برای دانش‌آموزان زیر ۱۳ سال نقشه شناخت متناسب با سن آنان موجود است.
-                    </p>
-                    <span class="number"> 15 </span>
+                    <div class="accordion" id="sectionsAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    نقشه گام‌های مشترک (تعامل معلم و دانش‌آموز) - بزرگتر از ۱۳ سال
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#sectionsAccordion">
+                                <div class="accordion-body">
+                                    این نقشه شناختی با استفاده از آزمون‌های شخصیت و پرسشنامه‌های اختصاصی، راهکارهایی
+                                    برای بهبود
+                                    تعامل معلم با دانش‌آموز و تقویت رابطه و رشد تحصیلی او ارائه می‌دهد. این پکیج برای
+                                    دانش‌آموزان ۱۳
+                                    سال و بزرگ‌تر طراحی شده و برای دانش‌آموزان زیر ۱۳ سال نقشه شناخت متناسب با سن آنان
+                                    موجود
+                                    است.
+                                </div>
+                            </div>
+                            <span class="number"> 15 </span>
                 </article>
             </div>
         </section>
@@ -449,60 +708,77 @@
             </div>
         </section>
 
-        <section class="bg-dark m-4 rounded-3">
+        <section class="bg m-4 rounded-3">
             <div class="container">
                 <div class="row g-4 align-items-center pt-3 ps-4 pb-5">
-                    <div class="col-md-4 text-white" style="padding-left: 4rem;">
+                    <div class="col-md-4" style="padding-left: 4rem;">
                         <h4 class="fw-bold">مجله شناخت ذهن</h4>
-                        <p class="fw-bold">نوشتن کار جالبیه که از هزاران سال همراه ما بوده و کمک کرده تا همیشه به روز باشیم،
-                        در این مجله با دیدی روانشناختی، ساده و کاربردی به مسائل ذهن و روان می‌پردازیم</p>
+                        <p class="fw-bold">نوشتن کار جالبیه که از هزاران سال همراه ما بوده و کمک کرده تا همیشه به روز
+                            باشیم،
+                            در این مجله با دیدی روانشناختی، ساده و کاربردی به مسائل ذهن و روان می‌پردازیم</p>
                         <button class="btn btn-primary mb-4">مشاهده همه مطالب</button>
                     </div>
                     <div class="journal col-md-8">
                         <div class="row" style="padding-right: 4rem;">
                             <div class="col-md-6">
                                 <div class="card shadow mb-4">
-                                    <img src="/assets/Images/001.jpg" class="card-img-top p-2" style="height: 14rem;" alt="...">
+                                    <img src="/assets/Images/001.jpg" class="card-img-top p-2" style="height: 14rem;"
+                                        alt="...">
                                     <div class="card-body">
                                         <h6 class="card-title">افسردگی چیست؟ علائم، نحوه تشخیص و روش‌های موثر درمان</h6>
-                                        <p class="card-text">اختلال افسردگی اساسی یک اختلال روانی شایع و جدی است که بر احساس، تفکر، عمل و درک شما از جهان تأثیر منفی می‌گذارد. طبق یک نظرسنجی جهاني در سال 2023، تقریباً از هر ده بزرگسال، سه نفر (29٪) در مقطعی از زندگی خود دچار افسردگی شده‌اند و حدود 18٪ در حال حاضر افسردگی را تجربه می‌کنند.</p>
+                                        <p class="card-text">اختلال افسردگی اساسی یک اختلال روانی شایع و جدی است که بر
+                                            احساس، تفکر، عمل و درک شما از جهان تأثیر منفی می‌گذارد. طبق یک نظرسنجی جهاني
+                                            در سال 2023، تقریباً از هر ده بزرگسال، سه نفر (29٪) در مقطعی از زندگی خود
+                                            دچار افسردگی شده‌اند و حدود 18٪ در حال حاضر افسردگی را تجربه می‌کنند.</p>
                                         <a href="#" class="btn btn-primary">مشاهده مقاله</a>
                                     </div>
                                 </div>
                                 <div class="card">
-                                    <img src="/assets/Images/002.jpg" class="card-img-top p-2" style="height: 14rem;" alt="...">
+                                    <img src="/assets/Images/002.jpg" class="card-img-top p-2" style="height: 14rem;"
+                                        alt="...">
                                     <div class="card-body">
                                         <h6 class="card-title">افسردگی در نوجوانان</h6>
-                                        <p class="card-text">دو علامت شایع افسردگی در کودکان و نوجوانان: به نظر می‌رسد غمگین‌تر و تحریک‌پذیرتر از حد معمول هستند، و در بیشتر روز خلق و خوی ضعیف دارند، دیگر از فعالیت‌هایی که قبلا آنها را خوشحال می‌کرد لذت نمی‌برند...</p>
+                                        <p class="card-text">دو علامت شایع افسردگی در کودکان و نوجوانان: به نظر می‌رسد
+                                            غمگین‌تر و تحریک‌پذیرتر از حد معمول هستند، و در بیشتر روز خلق و خوی ضعیف
+                                            دارند، دیگر از فعالیت‌هایی که قبلا آنها را خوشحال می‌کرد لذت نمی‌برند...</p>
                                         <a href="#" class="btn btn-primary">مشاهده مقاله</a>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-md-6 mt-5">
                                 <div class="card shadow mb-4">
-                                    <img src="/assets/Images/003.jpg" class="card-img-top p-2" style="height: 14rem; width: 19.6rem;" alt="...">
+                                    <img src="/assets/Images/003.jpg" class="card-img-top p-2" style="height: 14rem;"
+                                        style="height: 14rem; width: 17rem;" alt="...">
                                     <div class="card-body">
                                         <h6 class="card-title">ADHD در کودکان: علائم، تشخیص و بهترین روش‌های درمان</h6>
-                                        <p class="card-text">اختلال نقص توجه/ بیش‌فعالی (ADHD) یک اختلال عصبی رشدی است که با الگوهای مداوم بی‌توجهی، بیش‌فعالی و تکانش‌گری مشخص می‌شود. این بیماری بر عملکرد روزانه و کیفیت زندگی کودکان و  بزرگسالان تأثیر می‌گذارد. درک ADHD برای تشخیص زودهنگام و مدیریت مؤثر آن بسیار مهم است.</p>
-                                            <a href="#" class="btn btn-primary">مشاهده مقاله</a>
-                                        </div>
+                                        <p class="card-text">اختلال نقص توجه/ بیش‌فعالی (ADHD) یک اختلال عصبی رشدی است
+                                            که با الگوهای مداوم بی‌توجهی، بیش‌فعالی و تکانش‌گری مشخص می‌شود. این بیماری
+                                            بر عملکرد روزانه و کیفیت زندگی کودکان و بزرگسالان تأثیر می‌گذارد. درک ADHD
+                                            برای تشخیص زودهنگام و مدیریت مؤثر آن بسیار مهم است.</p>
+                                        <a href="#" class="btn btn-primary">مشاهده مقاله</a>
+                                    </div>
                                 </div>
                                 <div class="card">
-                                    <img src="/assets/Images/004.jpg" class="card-img-top p-2" style="height: 14rem;" alt="...">
+                                    <img src="/assets/Images/004.jpg" class="card-img-top p-2" style="height: 14rem;"
+                                        alt="...">
                                     <div class="card-body">
-                                        <h6 class="card-title">چگونه در زندگی روزمره احساس شادی و رضایت بیشتری کنیم؟</h6>
-                                        <p class="card-text">آیا تا به حال از خود پرسیده‌اید که چرا بعضی از افراد به‌طور مداوم احساس رضایت و شادی می‌کنند در حالی که دیگران به‌دنبال خوشبختی می‌گردند؟ پاسخ به این پرسش ممکن است در عمق نیازهای اساسی انسانی نهفته باشد. در این مقاله، به بررسی عمیق‌تر تئوری نیازهای گلاسر خواهیم پرداخت.</p>
-                                            <a href="#" class="btn btn-primary">مشاهده مقاله</a>
-                                        </div>
+                                        <h6 class="card-title">چگونه در زندگی روزمره احساس شادی و رضایت بیشتری کنیم؟
+                                        </h6>
+                                        <p class="card-text">آیا تا به حال از خود پرسیده‌اید که چرا بعضی از افراد به‌طور
+                                            مداوم احساس رضایت و شادی می‌کنند در حالی که دیگران به‌دنبال خوشبختی
+                                            می‌گردند؟ پاسخ به این پرسش ممکن است در عمق نیازهای اساسی انسانی نهفته باشد.
+                                            در این مقاله، به بررسی عمیق‌تر تئوری نیازهای گلاسر خواهیم پرداخت.</p>
+                                        <a href="#" class="btn btn-primary">مشاهده مقاله</a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-    
+
                     </div>
                 </div>
             </div>
         </section>
-    
+
 
 
     </main>
@@ -510,7 +786,7 @@
     <!-- <hr style="width: 70%; margin-left: auto; margin-right: auto;" /> -->
 
     <footer>
-        <div class="pt-4" style="background-color: #2c3e50;">
+        <div class="pt-4">
             <div class="row">
                 <div class="about col-md-4 text-light">
                     <h4 class="mb-2">درباره ما</h4>
@@ -595,14 +871,16 @@
 
 
 
-<script src="/script.js"></script>
-
+    <script src="/script.js"></script>
+    <script>
+        new WOW().init();
+    </script>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    
 
 
-  </body>
-  
+
+</body>
+
 </html>
