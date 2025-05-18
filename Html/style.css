@@ -279,9 +279,11 @@ color: var(--clr-grey);
 }
 
 .btn-primary{
-    background-color: var(--clr-primary-4);
     border-color: var(--clr-primary-4);
+    background-color: var(--clr-primary-4);
 }
+
+
 
 /* Service */
 
@@ -710,6 +712,8 @@ footer .row{
     .accordion-button:not(.collapsed) {
         color: var(--clr-primary-2);
         background-color: #fef8f6;
+        /* color: var(--clr-white); */
+        /* background-color: var(--clr-primary-4); */
     }
  
     .accordion-button:not(.collapsed)::after {
