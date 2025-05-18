@@ -278,12 +278,11 @@ color: var(--clr-grey);
   background-color: var(--clr-primary-4);
 }
 
+
 .btn-primary{
     border-color: var(--clr-primary-4);
     background-color: var(--clr-primary-4);
 }
-
-
 
 /* Service */
 
@@ -731,11 +730,4 @@ footer .row{
 /* Home Articles */
  .txt{
     text-align: start !important;
-}
-
-
-/*  */
-
-.bottom{
-
 }
