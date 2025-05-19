@@ -1,7 +1,7 @@
 import React from "react";
-import "../public/assets/css/style.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
+import "./assets/css/style.css";
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 // import Journal from "./components/Journal";
 import Footer from "./components/Footer";

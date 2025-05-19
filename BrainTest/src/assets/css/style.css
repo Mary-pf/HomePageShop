@@ -278,9 +278,10 @@ color: var(--clr-grey);
   background-color: var(--clr-primary-4);
 }
 
+
 .btn-primary{
-    background-color: var(--clr-primary-4);
     border-color: var(--clr-primary-4);
+    background-color: var(--clr-primary-4);
 }
 
 /* Service */
@@ -381,6 +382,12 @@ color: var(--clr-grey);
 
 .test{
     margin-bottom: 100px;
+    display: "flex";
+    justify-content: "center";
+    align-items: "center";
+    /* height: "30px";
+    padding-top: "100px";
+    padding-bottom: "200px"; */
 }
 
 .btn-arrow { 
@@ -583,11 +590,6 @@ footer{
     background-color: #4C585B;
 }
 
-.footer-link{
-    color: inherit;
-  text-decoration: none;
-}
-
 
 footer .row{
     --bs-gutter-x: 0 !important;
@@ -600,7 +602,6 @@ footer .row{
 
 .logo{
     width: 20px;
-    margin-left: 10px;
 }
 
 .work li{
@@ -716,6 +717,8 @@ footer .row{
     .accordion-button:not(.collapsed) {
         color: var(--clr-primary-2);
         background-color: #fef8f6;
+        /* color: var(--clr-white); */
+        /* background-color: var(--clr-primary-4); */
     }
  
     .accordion-button:not(.collapsed)::after {
@@ -734,3 +737,11 @@ footer .row{
  .txt{
     text-align: start !important;
 }
+
+/* Swiper */
+
+.mySwiper img {
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  }
+  
