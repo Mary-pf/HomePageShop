@@ -1,8 +1,10 @@
-import React from "react";
+import { useState } from "react";
 
 const TopMain = () => {
+    const [isDark, setIsDark] = useState(false);
+  
     return (
-      <section className="top">
+      <section className={`top ${isDark ? "dark-mode" : ""}`}>
         <div className="describtion">
           <div className="align-items-center pt-5 px-4 pb-5">
             <div>

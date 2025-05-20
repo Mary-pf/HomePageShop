@@ -745,3 +745,48 @@ footer .row{
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
   }
   
+
+  Link{
+    text-decoration: none;
+    color: inherit; 
+  }
+
+  .navbar {
+    /* background-color: white; */
+    transition: background-color 0.3s ease;
+  }
+  
+
+  /* دارک مود */
+  .navbar.dark-mode, .top.dark-mode {
+    background-color: #2c3e50 !important;
+  }
+  
+  .navbar.dark-mode .btn,
+  .navbar.dark-mode .navbar-brand {
+    color: white;
+  }
+  
+  .navbar.dark-mode .btn-login button {
+    color: var(--clr-primary-1);
+    border: 1px solid #ddd;
+  }
+
+  .navbar.dark-mode .fa-adjust{
+    color: var(--clr-white);
+  }
+
+  .describtion.dark-mode{
+    background-color: var(--clr-primary);
+  }
+  
+  /* برای انیمیشن بهتر */
+  /* .btn-login button {
+    background: transparent;
+    border: 1px solid #444;
+    border-radius: 4px;
+    padding: 5px 10px;
+    margin-left: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  } */

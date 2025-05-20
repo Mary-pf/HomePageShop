@@ -49,7 +49,7 @@ const Journal = () => {
                            style={{ width: "200px", justifyContent: "center" }}
                          >
                            <img
-                             src="./assets/Images/005.jpg"
+                             src="./assets/Images/006.jpeg"
                              alt="..."
                              style={{
                                width: "150px",
@@ -107,7 +107,7 @@ const Journal = () => {
                      <div className="col-md-4 g-0">
                        <div className="card card-p shadow mb-3 pb-1">
                          <img
-                           src="./assets/Images/001.jpg"
+                           src="./assets/Images/005.jpeg"
                            className="card-img-top p-2"
                            style={{ fontSize: "14rem" }}
                            alt="..."
@@ -141,7 +141,7 @@ const Journal = () => {
                      <div className="col-md-4 g-0">
                        <div className="card card-p pb-2">
                          <img
-                           src="./assets/Images/004.jpg"
+                           src="./assets/Images/part-6.jpeg"
                            className="card-img-top p-2"
                            style={{ fontSize: "14rem" }}
                            alt="..."

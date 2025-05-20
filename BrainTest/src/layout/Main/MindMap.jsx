@@ -22,8 +22,8 @@ const MindMap = () => {
             <div className="col-md-6 mt-5">
               <div>
                 <img
-                  src="./assets/Images/plan.png"
-                  className="plan-pic"
+                  src="./assets/Images/plan-3.jpeg"
+                  className="plan-pic rounded-4"
                   alt="..."
                 />
               </div>

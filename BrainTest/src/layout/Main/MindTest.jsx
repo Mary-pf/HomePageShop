@@ -6,8 +6,8 @@ const MindTest = () => {
             <div className="col-md-6 mt-5">
               <div>
                 <img
-                  src="./assets/Images/plan-2.png"
-                  className="plan-pic"
+                  src="./assets/Images/plan-2.jpeg"
+                  className="plan-pic rounded-4"
                   alt="..."
                 />
               </div>
