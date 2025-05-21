@@ -4,7 +4,7 @@ const TopMain = () => {
     const [isDark, setIsDark] = useState(false);
   
     return (
-      <section className={`top ${isDark ? "dark-mode" : ""}`}>
+      <section className="top">
         <div className="describtion">
           <div className="align-items-center pt-5 px-4 pb-5">
             <div>

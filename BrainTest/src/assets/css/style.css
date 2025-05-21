@@ -751,42 +751,117 @@ footer .row{
     color: inherit; 
   }
 
-  .navbar {
-    /* background-color: white; */
-    transition: background-color 0.3s ease;
-  }
-  
+/* darkMod */
 
-  /* دارک مود */
-  .navbar.dark-mode, .top.dark-mode {
-    background-color: #2c3e50 !important;
+.theme-icon {
+    color: black;
+    transition: color 0.3s ease;
   }
   
-  .navbar.dark-mode .btn,
-  .navbar.dark-mode .navbar-brand {
+  body.dark .theme-icon {
     color: white;
   }
   
-  .navbar.dark-mode .btn-login button {
-    color: var(--clr-primary-1);
-    border: 1px solid #ddd;
+  body.light {
+    background-color: white;
+    color: black;
   }
-
-  .navbar.dark-mode .fa-adjust{
-    color: var(--clr-white);
+  
+  /* حالت تاریک */
+  body.dark {
+    background-color: #121212;
+    color: white;
   }
-
-  .describtion.dark-mode{
+  
+  /* برای نوار ناوبری */
+  
+  body.dark .navbar {
     background-color: var(--clr-primary);
   }
   
-  /* برای انیمیشن بهتر */
-  /* .btn-login button {
-    background: transparent;
-    border: 1px solid #444;
-    border-radius: 4px;
-    padding: 5px 10px;
-    margin-left: 8px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-  } */
+  body.dark .btn-login button {
+    background-color: aliceblue;
+    color: #2c3e50;
+  }
+  
+  body.dark .navbar-bottom {
+    background-color: var(--clr-primary);
+    color: var(--clr-white) !important;
+  }
+  
+  body.dark .nav-link {
+    color: var(--clr-white) !important;
+  }
+  
+  body.dark .describtion {
+    background-color: var(--clr-primary);
+    color: aliceblue;
+  }
+  
+  body.dark .icon-style {
+    color: var(--clr-primary) !important;
+  }
+  
+  body.dark .btn-outline {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    color: #fff;
+  }
+  
+  body.dark footer {
+    background-color: var(--clr-primary);
+  }
+  
+  body.dark .bg {
+    background-color: var(--clr-grey);
+  }
+  
+  body.dark .timeline {
+    background-color: #121212;
+  }
+  
+  body.dark .carousel {
+    color: var(--clr-white) !important;
+  }
+  
+  body.dark .btn-primary {
+    background-color: #3c6382 !important;
+    border-color: #3c6382 !important;
+    color: #fff !important;
+  }
+  
+  body.dark .etc {
+    background-color: var(--clr-white);
+    color: var(--clr-primary);
+  }
+  
+  body.dark .card.card-p .card-white {
+    background-color: #3c6382;
+    border-radius: 10px;
+  }
+  
+  body.dark .card.card-p .card-white .btn-white {
+    background-color: var(--clr-white) !important;
+    color: var(--clr-primary) !important;
+    border-radius: 10px !important;
+  }
+  
+  body.dark .accordion-body {
+    background-color: #121212 !important;
+    color: var(--clr-white) !important;
+  }
+  
+  body.dark .accordion-button:not(.collapsed) {
+    background-color: #121212 !important;
+    color: var(--clr-white) !important;
+  }
+  
+  body.dark .collapsed {
+    background-color: #121212 !important;
+    color: var(--clr-white) !important;
+  }
+  
+  body.dark .custom-text {
+    color: var(--clr-white); /* رنگ در حالت دارک مد */
+  }
+  
