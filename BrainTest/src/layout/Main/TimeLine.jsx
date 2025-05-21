@@ -43,7 +43,7 @@ const timelineItems = [
   },
   {
     number: 7,
-    id: "collapseFour",
+    id: "collapseSeven",
     title: "نقشه نخبگان فردا (گزینش مدارس - دبستان)",
     image: "/assets/Images/88.png",
     text: `                                        گزینش مدرسه ابتدایی برای والدین و مدارس یک چالش بزرگ است. ابزار «نخبگان فردا» با
@@ -55,21 +55,21 @@ const timelineItems = [
   },
   {
     number: 8,
-    id: "collapseFive",
+    id: "collapseEight",
     title: "نقشه آینه خانواده (شناخت و پرورش روابط خانوادگی)",
     image: "/assets/Images/part-7.jpeg",
     text: `آیا می‌خواهید روابط خانوادگی‌تان را بهبود دهید؟ «آینه خانواده» با استفاده از هوش مصنوعی و روان‌شناسی ۲۵۰ ساله، به شما کمک می‌کند تا ویژگی‌های منحصر‌به‌فرد خانواده‌تان را شناسایی کرده و الگوهای فرزندپروری و ارتباطات عاطفی را تقویت کنید، تا به یک خانواده همدل و موفق برسید.`,
   },
   {
     number: 9,
-    id: "collapseSix",
+    id: "collapseNine",
     title: "  رشته (پکیج دهم تا دوازدهم)نقشه آیندهساز: کشف استعدادها در انتخاب",
     image: "/assets/Images/55.png",
     text: "آیا به دنبال بهترین مسیر تحصیلی برای آینده‌ خود هستید؟ با «آینده‌ساز»، می‌توانید استعدادها و علایق واقعی‌تان را شناسایی کرده و از طریق آزمون‌های روانشناسی معتبر، شناخت دقیقی از توانایی‌هایتان پیدا کنید. این پلتفرم با استفاده از هوش مصنوعی و روش‌های یادگیری عمیق، شما را فراتر از انتخاب رشته هدایت کرده و به سمت آینده‌ای روشن و موفق می‌برد.",
   },
   {
     number: 10,
-    id: "collapseFour",
+    id: "collapseTen",
     title: "نقشه سفر به دنیای عشق: کشف رازهای روابط عاطفی",
     image: "/assets/Images/part-2.jpeg",
     text: `                                        «سفر به دنیای عشق» نخستین تجربه آموزشی و عاطفی در ایران است که با استفاده از هوش
@@ -85,7 +85,7 @@ const timelineItems = [
   },
   {
     number: 11,
-    id: "collapseFive",
+    id: "collapseEleven",
     title: "نقشه سفر به دنیای والدین: شناخت فرزندان",
     image: "/assets/Images/33.png",
     text: `                                        آیا می‌خواهید روابط خانوادگی‌تان را تقویت کنید؟ «شناخت والدین» نخستین پکیج در ایران
@@ -100,7 +100,7 @@ const timelineItems = [
   },
   {
     number: 12,
-    id: "collapseSix",
+    id: "collapseTwelve",
     title: "نقشه شروع آگاهانه: آمادگی برای فرزندآوری",
     image: "/assets/Images/44.png",
     text: `                                        آیا آماده ورود به دنیای فرزندآوری هستید؟ «شروع آگاهانه» با استفاده از هوش مصنوعی و
@@ -116,7 +116,7 @@ const timelineItems = [
   },
   {
     number: 13,
-    id: "collapseFour",
+    id: "collapseThirteen",
     title: "نقشه راز فرزندان (تعامل والدین و فرزند) - بیش از 16 سال",
     image: "/assets/Images/part-4.jpeg",
     text: `                                        «راز فرزندان» با بهره‌گیری از هوش مصنوعی، به والدین کمک می‌کند تا از طریق آزمون‌های
@@ -130,7 +130,7 @@ const timelineItems = [
   },
   {
     number: 14,
-    id: "collapseFive",
+    id: "collapseFourteen",
     title: `                                    نقشه گام‌های مشترک (تعامل معلم و دانش‌آموز) - کوچکتر از ۱۳ سال`,
     image: "/assets/Images/part-1.jpeg",
     text: `                                        این نقشه شناختی با استفاده از آزمون‌های شخصیت و پرسشنامه‌های اختصاصی، راهکارهایی
@@ -145,7 +145,7 @@ const timelineItems = [
   },
   {
     number: 15,
-    id: "collapseSix",
+    id: "collapseFifteen",
     title: `                                    نقشه گام‌های مشترک (تعامل معلم و دانش‌آموز) - بزرگتر از ۱۳ سال
 `,
     image: "/assets/Images/part-5.jpeg",
@@ -168,53 +168,86 @@ const TimeLine = () => {
       <section className="section timeline">
         <div className="section-title"></div>
         <div className="section-center timeline-center">
-          {timelineItems.map((item) => (
-            <article className="timeline-item" key={item.id}>
-              <div className="accordion" id="sectionsAccordion">
+          <div className="accordion">
+            {timelineItems.map((item) => (
+              <article className="timeline-item" key={item.number}>
                 <div className="accordion-item">
-                  <h2 className="accordion-header" id={`heading-${item.id}`}>
+                  <h2
+                    className="accordion-header"
+                    id={`heading-${item.number}`}
+                  >
                     <button
                       className="accordion-button collapsed"
                       type="button"
                       data-bs-toggle="collapse"
-                      data-bs-target={`#${item.id}`}
+                      data-bs-target={`#collapse-${item.number}`}
                       aria-expanded="false"
-                      aria-controls={item.id}
+                      aria-controls={`collapse-${item.number}`}
                     >
                       {item.title}
                     </button>
                   </h2>
+
                   <div
-                    id={item.id}
+                    id={`collapse-${item.number}`}
                     className="accordion-collapse collapse"
-                    aria-labelledby={`heading-${item.id}`}
-                    data-bs-parent="#sectionsAccordion"
+                    aria-labelledby={`heading-${item.number}`}
                   >
-                    <div className="accordion-body d-flex align-items-start gap-3">
-                      <div>
-                        <img
-                          src={item.image}
-                          alt=""
-                          className="rounded-circle"
-                          style={{
-                            width: "100px",
-                            height: "100px",
-                            objectFit: "cover",
-                          }}
-                        />
-                      </div>
-                      <p>{item.text}</p>
+                    <div className="accordion-body d-flex align-items-start justify-content-between gap-3 flex-nowrap">
+                      {item.number % 2 !== 0 ? (
+                        <>
+                          {/* فرد - عکس سمت راست */}
+                          <div>
+                            <img
+                              src={item.image}
+                              alt=""
+                              className="rounded-circle"
+                              style={{
+                                width: "100px",
+                                height: "100px",
+                                objectFit: "cover",
+                                flexShrink: 0,
+                              }}
+                            />
+                          </div>
+                          <p className="mb-0">{item.text}</p>
+                        </>
+                      ) : (
+                        <>
+                          {/* زوج - عکس سمت چپ */}
+                          <p className="mb-0">{item.text}</p>
+                          <div>
+                            <img
+                              src={item.image}
+                              alt=""
+                              className="rounded-circle"
+                              style={{
+                                width: "100px",
+                                height: "100px",
+                                objectFit: "cover",
+                                flexShrink: 0,
+                              }}
+                            />
+                          </div>
+                        </>
+                      )}
                     </div>
                   </div>
                 </div>
-              </div>
-              <span className="number"> {item.number} </span>
-            </article>
-          ))}
+                <span className="number">{item.number}</span>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
     </>
   );
 };
+
+
+
+
+
+
 
 export default TimeLine;

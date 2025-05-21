@@ -747,8 +747,8 @@ footer .row{
   
 
   Link{
-    text-decoration: none;
-    color: inherit; 
+    text-decoration: none !important;
+    color: inherit !important; 
   }
 
 /* darkMod */
@@ -865,3 +865,18 @@ footer .row{
     color: var(--clr-white); /* رنگ در حالت دارک مد */
   }
   
+
+  .light-img {
+    display: block;
+  }
+  .dark-img {
+    display: none;
+  }
+  
+  /* وقتی دارک مود فعاله (مثلاً کلاس dark روی body هست) */
+  body.dark .light-img {
+    display: none;
+  }
+  body.dark .dark-img {
+    display: block;
+  }

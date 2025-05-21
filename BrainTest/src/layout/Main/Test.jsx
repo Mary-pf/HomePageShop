@@ -1,7 +1,33 @@
-import React, { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 
 const Test = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
+  const carouselRef = useRef(null);
+
+  useEffect(() => {
+    const handleWheel = (e) => {
+      if (currentIndex < images.length - 1 && currentIndex > 0) {
+        e.preventDefault();
+      }
+
+      if (e.deltaY > 0) {
+        moveSlide(1);
+      } else if (e.deltaY < 0) {
+        moveSlide(-1);
+      }
+    };
+
+    const carousel = carouselRef.current;
+    if (carousel) {
+      carousel.addEventListener("wheel", handleWheel, { passive: false });
+    }
+
+    return () => {
+      if (carousel) {
+        carousel.removeEventListener("wheel", handleWheel);
+      }
+    };
+  }, [currentIndex]);
 
   const images = [
     "./assets/Images/2.png",
@@ -66,9 +92,9 @@ const Test = () => {
       >
         &#10094;
       </button>
-
       <div
         className="carousel-wrapper"
+        ref={carouselRef}
         style={{
           position: "relative",
           width: radius * 2 + itemSize,
@@ -97,14 +123,21 @@ const Test = () => {
             const x = radius * Math.sin(rad);
             const z = radius * Math.cos(rad);
 
-            const size = dist === 0 ? itemSize : sideItemSize;
+            // سایز بر اساس فاصله
+            const size =
+              dist === 0
+                ? itemSize
+                : Math.abs(dist) === 1
+                  ? sideItemSize
+                  : sideItemSize - 20;
 
             let rotationY = 0;
             if (dist === 1) rotationY = 50;
             else if (dist === -1) rotationY = -50;
 
-            const opacity = Math.abs(dist) > 1 ? 0 : 1;
-            const pointerEvents = Math.abs(dist) > 1 ? "none" : "auto";
+            // فقط ۵ آیتم نمایش داده شود
+            const opacity = Math.abs(dist) > 2 ? 0 : 1;
+            const pointerEvents = Math.abs(dist) > 2 ? "none" : "auto";
 
             const offsetX = x + dist * 80;
 
@@ -131,12 +164,6 @@ const Test = () => {
                     width: "100%",
                     height: "100%",
                     borderRadius: "50%",
-                    // background: `radial-gradient(circle,
-                    // #fdfcf7 0%,
-                    // #e6efe6 25%,
-                    // #a9cbb7 50%,
-                    // #a9cbb7 75%,
-                    // #ffffff 100%)`,
                     display: "flex",
                     justifyContent: "center",
                     alignItems: "center",
