@@ -14,6 +14,10 @@ const NavbarTop = () => {
           alt="Logo"
         />
 
+        <div className="centered-text">
+          <p className="nav-txt">مجموعه تست مغز: آغاز فصل نوینی در مسیر تخصص روانشناسی</p>
+        </div>
+
         <div className="btn-login">
           <button className="ms-2">ورود</button>
           <button className="ps-4">عضویت</button>

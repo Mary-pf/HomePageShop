@@ -9,18 +9,18 @@ import MindTest from "../layout/Main/MindTest.jsx";
 import Journal from "./Journal";
 
 const Home = () => {
-    return (
-      <main>
-        <TopMain />
-       <Carousel />
-        <ExamSection />
-        <Test />
-        <MindMap />
-        <TimeLine />
-       <MindTest />
-       <Journal />
-      </main>
-    );
-}
+  return (
+    <main>
+      <TopMain />
+      <Carousel />
+      <ExamSection />
+      <Test />
+      <MindMap />
+      <TimeLine />
+      <MindTest />
+      <Journal />
+    </main>
+  );
+};
 
 export default Home;

@@ -50,20 +50,112 @@ body{
 }
 
 .top::before {
-    content: "";
-    position: absolute;
-    top: 12rem;
-    right: 12rem;
-    bottom: 0;
-    left: 0;
-    width: 70vw;
-    background-image: url('/assets/Images/Artboard\ 1.png');
-    background-size: cover;
-    background-position: center;
-    opacity: 0.5;
-    z-index: 0;
+  content: "";
+  position: absolute;
+  top: 6rem;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/assets/Images/Artboard 1.png');
+  /* background-image: url('/assets/Images/1747900356423.png'); */
+  background-size: 60% auto;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.5;
+  z-index: 0;
   }
 
+
+  /* .centered-text {
+    text-align: center;
+    padding-top: 10px;
+    font-weight: 200;
+    font-size: 1rem;
+    background: var(--clr-grey);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.6);
+    display: inline-block;
+    text-align: center;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    animation: float 6s ease-in-out infinite;
+  } */
+
+/* انیمیشن شناور بودن سه‌بعدی */
+/* @keyframes float {
+  0% {
+    transform: rotateX(0deg) rotateY(0deg) translateY(0px);
+  }
+  50% {
+    transform: rotateX(4deg) rotateY(2deg) translateY(-5px);
+  }
+  100% {
+    transform: rotateX(0deg) rotateY(0deg) translateY(0px);
+  }
+} */
+
+.centered-text {
+
+  text-align: center;
+  padding-top: 10px;
+  font-weight: 200;
+  font-size: 1rem;
+  background: var(--clr-grey);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.6);
+  display: inline-block;
+  text-align: center;
+  transform-style: preserve-3d;
+  perspective: 1000px;
+  position: relative;
+  animation: shimmerRotate 10s infinite ease-in-out;
+}
+
+/* افکت نور گذرا */
+.centered-text::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -80%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(255,255,255,0.4), rgba(255,255,255,0));
+  transform: skewX(-20deg);
+  animation: shine 4s infinite;
+  pointer-events: none;
+}
+
+/* چرخش سه‌بعدی نرم */
+@keyframes shimmerRotate {
+  0% {
+    transform: rotateX(0deg) rotateY(0deg);
+  }
+  50% {
+    transform: rotateX(3deg) rotateY(-3deg);
+  }
+  100% {
+    transform: rotateX(0deg) rotateY(0deg);
+  }
+}
+
+/* نور متحرک */
+@keyframes shine {
+  0% {
+    left: -80%;
+  }
+  50% {
+    left: 120%;
+  }
+  100% {
+    left: 120%;
+  }
+}
+
+  
+
+  
 .navbar-brand{
     color: var(--clr-primary-2);
     width: 40px;
@@ -880,3 +972,10 @@ footer .row{
   body.dark .dark-img {
     display: block;
   }
+
+  body.dark .navbar .nav-txt{
+    color: white !important;
+    text-shadow: 1px 1px 0px rgb(255, 255, 255);
+    font-weight: bold;
+  }
+  

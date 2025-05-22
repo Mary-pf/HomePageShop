@@ -16,8 +16,8 @@ const App = () => {
           path="/"
           element={
             <>
-            <Header />
-            <Home />
+              <Header />
+              <Home />
               <Footer />
             </>
           }
@@ -25,6 +25,6 @@ const App = () => {
       </Routes>
     </Router>
   );
-}
+};
 
 export default App;
