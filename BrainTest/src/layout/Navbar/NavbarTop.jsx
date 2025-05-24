@@ -70,31 +70,32 @@ const NavbarTop = () => {
             مجموعه تست مغز: آغاز فصل نوینی در مسیر تخصص روانشناسی
           </p>
         </div>
-        {/* دکمه تغییر تم */}
-        <button
-          className="theme-toggle-btn"
-          onClick={() => dispatch(toggleTheme())}
-        >
-          <span
-            className={`toggle-circle ${theme === "dark" ? "move-right" : ""}`}
-            key={theme}
-          >
-            {theme === "dark" ? <MoonIcon /> : <SunIcon />}
-          </span>
-        </button>
-
-        <div className="btn-login">
-          <button className="ms-2">
+        <div className="btn-container">
+          <div className="btn-login">
+            <button className="ms-2">
+              <Link className="txt2" to={"/login"}>
+                ثبت نام / ورود
+              </Link>
+            </button>
+            {/* <button className="ps-4">
             <Link className="txt2" to={"/login"}>
-              ثبت نام / ورود
-            </Link>
-          </button>
-          {/* <button className="ps-4">
-            <Link className="txt2" to={"/login"}>
-              عضویت
+            عضویت
             </Link>
             عضویت
-          </button> */}
+            </button> */}
+          </div>
+          {/* دکمه تغییر تم */}
+          <button
+            className="theme-toggle-btn"
+            onClick={() => dispatch(toggleTheme())}
+          >
+            <span
+              className={`toggle-circle ${theme === "dark" ? "move-right" : ""}`}
+              key={theme}
+            >
+              {theme === "dark" ? <MoonIcon /> : <SunIcon />}
+            </span>
+          </button>
         </div>
       </div>
     </nav>

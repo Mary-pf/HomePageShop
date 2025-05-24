@@ -17,7 +17,7 @@ const Journal = () => {
                   style={{ height: "180px" }}
                 >
                   {/* <!-- متن و دکمه سمت چپ --> */}
-                  <div className="p-3 d-flex flex-column justify-content-between w-100 text-end">
+                  <div className="p-3 d-flex flex-column has-image justify-content-between w-100 text-end">
                     <div>
                       <h6 className="card-title mb-2">
                         سبک‌های فرزندپروری و نقش آن‌ها در شکل‌گیری شخصیت و رفتار
@@ -27,22 +27,30 @@ const Journal = () => {
                         محققان اظهار کرده‌اند که بین سبک‌های فرزندپروری و
                         تأثیراتی که این سبک‌ها بر کودکان می‌گذارد، پیوندهایی
                         وجود دارد. و همچنین معتقدند که بر رفتار آنها در بزرگسالی
-                        نیز تاثیر می‌گذارد.{" "}
+                        نیز تاثیر می‌گذارد.
                       </p>
                     </div>
-                    <div className="d-flex justify-content-between align-items-center">
-                      {/* <!-- آیکون ساعت (Bootstrap Icons) --> */}
+
+                    <div className="d-flex justify-content-between align-items-center flex-wrap">
+                      {/* زمان خواندن */}
                       <span
-                        className="text-muted"
-                        style={{ fontSize: "0.9rem" }}
+                        className="d-flex align-items-center text-muted"
+                        style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
                       >
-                        <i className="bi bi-clock"></i> ۴ دقیقه
+                        <i className="bi bi-clock me-1"></i>۴ دقیقه
                       </span>
-                      <Link href="#" className="btn btn-primary btn-sm">
+
+                      {/* دکمه مشاهده مقاله */}
+                      <Link
+                        to="#"
+                        className="btn btn-primary btn-sm text-nowrap"
+                        style={{ whiteSpace: "nowrap" }}
+                      >
                         مشاهده مقاله
                       </Link>
                     </div>
                   </div>
+
                   {/* <!-- عکس سمت راست --> */}
                   <div
                     className="d-flex align-items-center pe-2"
@@ -86,7 +94,7 @@ const Journal = () => {
                         <i className="card-i bi bi-clock"></i> ۴ دقیقه
                       </span>
                       <Link
-                        href="#"
+                        to="#"
                         className="btn btn-primary bg-light btn-sm btn-white"
                         style={{ color: "#84a98c" }}
                       >
@@ -102,7 +110,7 @@ const Journal = () => {
               className="row"
               style={{ paddingRight: "1rem", paddingLeft: "1rem" }}
             >
-              <div className="col-md-4 g-0">
+              <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-3 pb-1">
                   <img
                     src="./assets/Images/005.jpeg"
@@ -128,7 +136,7 @@ const Journal = () => {
                       >
                         <i className="bi bi-clock"></i> ۴ دقیقه
                       </span>
-                      <Link href="#" className="btn btn-primary btn-sm">
+                      <Link to="#" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -136,7 +144,7 @@ const Journal = () => {
                 </div>
               </div>
 
-              <div className="col-md-4 g-0">
+              <div className="col-md-4  has-image g-0">
                 <div className="card card-p pb-2">
                   <img
                     src="./assets/Images/part-6.jpeg"
@@ -162,14 +170,14 @@ const Journal = () => {
                       >
                         <i className="bi bi-clock"></i> ۴ دقیقه
                       </span>
-                      <Link href="#" className="btn btn-primary btn-sm">
+                      <Link to="#" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
                   </div>
                 </div>
               </div>
-              <div className="col-md-4 g-0">
+              <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
                   <img
                     src="./assets/Images/003.png"
@@ -195,7 +203,7 @@ const Journal = () => {
                       >
                         <i className="bi bi-clock"></i> ۴ دقیقه
                       </span>
-                      <Link href="#" className="btn btn-primary btn-sm">
+                      <Link to="#" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -233,7 +241,7 @@ const Journal = () => {
                         <i className="card-i bi bi-clock"></i> ۴ دقیقه
                       </span>
                       <Link
-                        href="#"
+                        to="#"
                         className="btn btn-primary bg-light btn-sm btn-white"
                         style={{ color: "#84a98c" }}
                       >
@@ -250,7 +258,7 @@ const Journal = () => {
                   style={{ height: "180px" }}
                 >
                   {/* <!-- متن و دکمه سمت چپ --> */}
-                  <div className="p-3 d-flex flex-column justify-content-between w-100 text-end">
+                  <div className="p-3 d-flex flex-column has-image justify-content-between w-100 text-end">
                     <div>
                       <h6 className="card-title mb-2">
                         اوتیسم چیست و چگونه درمان می‌شود؟
@@ -262,19 +270,30 @@ const Journal = () => {
                         در سال‌های ابتدایی زندگی تشخیص داده می‌شود ...
                       </p>
                     </div>
-                    <div className="d-flex justify-content-between align-items-center">
-                      {/* <!-- آیکون ساعت (Bootstrap Icons) --> */}
+
+                    <div className="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                      {/* زمان خواندن */}
                       <span
-                        className="text-muted"
+                        className="d-flex align-items-center text-muted text-nowrap"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="bi bi-clock"></i> ۴ دقیقه
+                        <i className="bi bi-clock me-1"></i>۴ دقیقه
                       </span>
-                      <Link href="#" className="btn btn-primary btn-sm">
+
+                      {/* دکمه مشاهده مقاله */}
+                      <Link
+                        to="#"
+                        className="btn btn-primary btn-sm text-nowrap"
+                        style={{
+                          fontSize: "0.85rem",
+                          padding: "0.3rem 0.75rem",
+                        }}
+                      >
                         مشاهده مقاله
                       </Link>
                     </div>
                   </div>
+
                   {/* <!-- عکس سمت راست --> */}
                   <div
                     className="d-flex align-items-center pe-2"

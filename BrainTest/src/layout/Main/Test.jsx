@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 
 const Test = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [windowWidth, setWindowWidth] = useState(window.innerWidth);
   const carouselRef = useRef(null);
   const scrollDeltaRef = useRef(0);
   const scrollThreshold = 200;
@@ -33,6 +34,15 @@ const Test = () => {
     };
   }, [currentIndex]);
 
+  useEffect(() => {
+    const handleResize = () => {
+      setWindowWidth(window.innerWidth);
+    };
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
   const images = [
     "./assets/Images/2.png",
     "./assets/Images/3.png",
@@ -60,6 +70,11 @@ const Test = () => {
   const itemSize = 340;
   const sideItemSize = 100;
 
+  // اندازه ها برای موبایل کوچکتر
+  const mobileWrapperSize = 300;
+  const mobileItemSize = 150;
+  const mobileSideItemSize = 50;
+
   const anglePerSlide = 460 / slideCount;
 
   const moveSlide = (direction) => {
@@ -77,10 +92,16 @@ const Test = () => {
     return diff;
   };
 
+  // محاسبه عرض و ارتفاع بسته به سایز صفحه
+  const wrapperWidth =
+    windowWidth <= 600 ? mobileWrapperSize : radius * 2 + itemSize;
+  const wrapperHeight =
+    windowWidth <= 600 ? mobileWrapperSize : radius * 2 + itemSize + 60;
+
   return (
     <div>
       <h4 style={{ marginBottom: "2rem" }}>از کجا شروع کنم؟ </h4>
-      <hr className="hr"/>
+      <hr className="hr" />
 
       <section
         className="test"
@@ -88,7 +109,7 @@ const Test = () => {
           display: "flex",
           justifyContent: "center",
           alignItems: "center",
-          height: "360px",
+          height: windowWidth <= 600 ? "auto" : "360px",
           paddingTop: "10px",
           paddingBottom: "10px",
         }}
@@ -98,7 +119,7 @@ const Test = () => {
           onClick={() => moveSlide(-1)}
           style={{
             fontSize: "2.2rem",
-            marginRight: "60px",
+            marginRight: windowWidth <= 600 ? "20px" : "60px",
             paddingLeft: "20px",
           }}
         >
@@ -109,11 +130,12 @@ const Test = () => {
           ref={carouselRef}
           style={{
             position: "relative",
-            width: radius * 2 + itemSize,
-            height: radius * 2 + itemSize + 60,
+            width: wrapperWidth,
+            height: wrapperHeight,
             borderRadius: "50%",
             perspective: "1000px",
-            overflow: "visible",
+            overflowX: "hidden",
+            overflowY: "visible",
           }}
         >
           <div
@@ -132,16 +154,26 @@ const Test = () => {
               const angle = dist * anglePerSlide;
               const rad = (angle * Math.PI) / 180;
 
-              const x = radius * Math.sin(rad);
-              const z = radius * Math.cos(rad);
+              const radiusUsed =
+                windowWidth <= 600
+                  ? mobileWrapperSize / 2 - mobileItemSize / 2
+                  : radius;
+              const x = radiusUsed * Math.sin(rad);
+              const z = radiusUsed * Math.cos(rad);
 
               // سایز بر اساس فاصله
               const size =
                 dist === 0
-                  ? itemSize
+                  ? windowWidth <= 600
+                    ? mobileItemSize
+                    : itemSize
                   : Math.abs(dist) === 1
-                    ? sideItemSize
-                    : sideItemSize - 20;
+                    ? windowWidth <= 600
+                      ? mobileSideItemSize
+                      : sideItemSize
+                    : windowWidth <= 600
+                      ? mobileSideItemSize - 10
+                      : sideItemSize - 20;
 
               let rotationY = 0;
               if (dist === 1) rotationY = 50;
@@ -151,7 +183,7 @@ const Test = () => {
               const opacity = Math.abs(dist) > 2 ? 0 : 1;
               const pointerEvents = Math.abs(dist) > 2 ? "none" : "auto";
 
-              const offsetX = x + dist * 80;
+              const offsetX = x + dist * (windowWidth <= 600 ? 40 : 80);
 
               return (
                 <div
@@ -181,10 +213,6 @@ const Test = () => {
                       display: "flex",
                       justifyContent: "center",
                       alignItems: "center",
-                      // boxShadow:
-                      //   dist === 0
-                      //     ? "2px 20px 10px rgba(0,0,0,0.3)"
-                      //     : "0 4px 8px rgba(0,0,0,0.1)",
                     }}
                   >
                     {dist === 0 && (
@@ -236,7 +264,7 @@ const Test = () => {
           onClick={() => moveSlide(1)}
           style={{
             fontSize: "2.2rem",
-            marginLeft: "60px",
+            marginLeft: windowWidth <= 600 ? "20px" : "60px",
             paddingRight: "20px",
           }}
         >
