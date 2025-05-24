@@ -1,29 +1,16 @@
 import React from "react";
-import "bootstrap/dist/css/bootstrap.min.css";
-import "bootstrap/dist/js/bootstrap.bundle.min.js";
-import "./assets/css/style.css";
-import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
-// import Journal from "./components/Journal";
-import Footer from "./components/Footer";
-import Home from "./components/Home";
-import Header from "./components/Header";
+import SignUp from "./pages/sign-Up/SignUp";
+import Index from ".";
+import { Routes, Route } from "react-router-dom";
+import Login from "./pages/auth/Login";
 
 const App = () => {
   return (
-    <Router>
-      <Routes>
-        <Route
-          path="/"
-          element={
-            <>
-              <Header />
-              <Home />
-              <Footer />
-            </>
-          }
-        />
-      </Routes>
-    </Router>
+    <Routes>
+      <Route path="/" element={<Index />} />
+      <Route path="/login" element={<Login />} />
+      <Route path="/signUp" element={<SignUp />} />
+    </Routes>
   );
 };
 

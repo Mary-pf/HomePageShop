@@ -24,14 +24,9 @@ const MindTest = () => {
       <div className="container pt-4 mt-4">
         <div className="plan row align-items-center px-2">
           <div className="col-md-6 mt-5">
-            <img
-              src={
-                isDarkMode
-                  ? "./assets/Images/dark-plane4.jpeg"
-                  : "./assets/Images/plan-4.jpeg"
-              }
-              className="plan-pic rounded-4"
-              alt="تصویر آزمون شناختی"
+            <div
+              className="plan-pic1 rounded-4"
+              aria-label="تصویر آزمون شناختی"
             />
           </div>
           <div className="col-md-6">
@@ -39,7 +34,11 @@ const MindTest = () => {
             <p>
               ما آزمون‌های شناختی و روانشناسی شخصی‌سازی‌شده و بومی‌سازی‌شده‌ای
               ارائه می‌دهیم که وضعیت روانی و شناختی هر فرد را به‌دقت ارزیابی
-              می‌کنند...
+              می‌کنند. این تست‌ها با استفاده از هوش مصنوعی تحلیل شده و گزارشی
+              جامع از نقاط قوت و چالش‌های فردی ارائه می‌دهند. این اطلاعات به
+              متخصصان کمک می‌کند تا تصمیمات بهتری بگیرند و راهکارهای مؤثری برای
+              بهبود وضعیت روانی و شناختی افراد ارائه دهند. هدف ما ارتقای کیفیت
+              زندگی افراد از طریق شناخت عمیق‌تر از خود و رشد فردی است.
             </p>
             <button className="btn btn-primary mt-2">شروع سفر ذهنی من</button>
           </div>

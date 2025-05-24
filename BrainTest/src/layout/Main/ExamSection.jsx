@@ -35,13 +35,13 @@ const exams = [
   {
     icon: "bi bi-people",
     title: "پدر و مادر",
-    desc: "آزمون‌هایی برای درک بهتر فرزندان",
+    desc: "آزمون‌های درک فرزندان",
     delay: "0.6s",
   },
   {
     icon: "bi bi-capsule",
     title: "روانپزشک",
-    desc: "آزمون‌هایی برای ارزیابی دارویی و بالینی",
+    desc: "آزمون‌های دارویی و بالینی",
     delay: "0.7s",
   },
   {
@@ -56,10 +56,10 @@ const ExamSection = () => {
   return (
     <section className="exam">
       <div className="container py-5" style={{ marginRight: 0 }}>
-        <div className="d-flex justify-content-between mb-4 ms-3">
+        <div className="d-flex justify-content-between mb-1 ms-3">
           <div className="d-flex items-center align-self-start">
             <svg
-              className="text-dark-550 dark:text-white ml-4"
+              className="text-dark-550 dark:text-white ml-4 rotating-svg"
               width="40"
               height="34"
               viewBox="0 0 37 34"
@@ -82,7 +82,7 @@ const ExamSection = () => {
                 fillOpacity="0.7"
               />
             </svg>
-            <h5 className="tmb-5 fw-bold">آزمون‌های خودشناسی و رشد فردی</h5>
+            <h5 className="mb-5 mx-4 ps-5 fw-bold">آزمون‌های خودشناسی و رشد فردی</h5>
           </div>
         </div>
 
