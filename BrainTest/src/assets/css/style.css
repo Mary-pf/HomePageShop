@@ -32,10 +32,10 @@ body {
 }
 
 
-html, body {
+/* html, body {
   max-width: 100vw;
   overflow-x: hidden;
-}
+} */
 
 .navbar {
   background: var(--clr-primary-5);

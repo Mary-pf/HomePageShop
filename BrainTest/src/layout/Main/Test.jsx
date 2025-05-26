@@ -4,35 +4,6 @@ const Test = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [windowWidth, setWindowWidth] = useState(window.innerWidth);
   const carouselRef = useRef(null);
-  const scrollDeltaRef = useRef(0);
-  const scrollThreshold = 200;
-
-  useEffect(() => {
-    const handleWheel = (e) => {
-      e.preventDefault();
-
-      scrollDeltaRef.current += e.deltaY;
-
-      if (scrollDeltaRef.current >= scrollThreshold) {
-        moveSlide(1);
-        scrollDeltaRef.current = 0;
-      } else if (scrollDeltaRef.current <= -scrollThreshold) {
-        moveSlide(-1);
-        scrollDeltaRef.current = 0;
-      }
-    };
-
-    const carousel = carouselRef.current;
-    if (carousel) {
-      carousel.addEventListener("wheel", handleWheel, { passive: false });
-    }
-
-    return () => {
-      if (carousel) {
-        carousel.removeEventListener("wheel", handleWheel);
-      }
-    };
-  }, [currentIndex]);
 
   useEffect(() => {
     const handleResize = () => {
@@ -70,7 +41,6 @@ const Test = () => {
   const itemSize = 340;
   const sideItemSize = 100;
 
-  // اندازه ها برای موبایل کوچکتر
   const mobileWrapperSize = 300;
   const mobileItemSize = 150;
   const mobileSideItemSize = 50;
@@ -92,7 +62,6 @@ const Test = () => {
     return diff;
   };
 
-  // محاسبه عرض و ارتفاع بسته به سایز صفحه
   const wrapperWidth =
     windowWidth <= 600 ? mobileWrapperSize : radius * 2 + itemSize;
   const wrapperHeight =
@@ -161,7 +130,6 @@ const Test = () => {
               const x = radiusUsed * Math.sin(rad);
               const z = radiusUsed * Math.cos(rad);
 
-              // سایز بر اساس فاصله
               const size =
                 dist === 0
                   ? windowWidth <= 600
@@ -179,7 +147,6 @@ const Test = () => {
               if (dist === 1) rotationY = 50;
               else if (dist === -1) rotationY = -50;
 
-              // فقط ۵ آیتم نمایش داده شود
               const opacity = Math.abs(dist) > 2 ? 0 : 1;
               const pointerEvents = Math.abs(dist) > 2 ? "none" : "auto";
 
@@ -219,9 +186,7 @@ const Test = () => {
                       <div
                         className="image-ring"
                         style={
-                          idx === 4
-                            ? { width: "90%", height: "110%" } // بزرگتر کردن حلقه فقط برای عکس a2.png
-                            : {}
+                          idx === 4 ? { width: "90%", height: "110%" } : {}
                         }
                       />
                     )}
