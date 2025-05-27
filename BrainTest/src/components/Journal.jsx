@@ -304,7 +304,7 @@ const Journal = () => {
                     }}
                   >
                     <img
-                      src="./assets/Images/006.jpg"
+                      src="./assets/Images/0006.jpeg"
                       alt="..."
                       style={{
                         width: "150px",
