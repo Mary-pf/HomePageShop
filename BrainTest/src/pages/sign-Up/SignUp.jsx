@@ -145,27 +145,28 @@ const SignUp = () => {
                     </Link>
                   </div>
                 </Form>
-                <div
-                  className="login100-pic js-tilt"
-                  data-tilt
-                  style={{
-                    display: "flex",
-                    flexDirection: "column",
-                    alignItems: "center",
-                  }}
-                >
-                  <img src="/assets/Images/logo (2).png" alt="IMG" />
-                  <p
-                    style={{
-                      marginTop: "10px",
-                      fontWeight: "bold",
-                      color: "#333",
-                    }}
-                  >
-                    BrainTest
-                  </p>
-                </div>
-              </div>
+                 <div
+    className="login100-pic js-tilt"
+    data-tilt
+    style={{
+      display: "flex",
+      flexDirection: "column",
+      alignItems: "center",
+    }}
+  >
+    <img src="/assets/Images/logo (2).png" alt="IMG" />
+    <p
+      style={{
+        marginTop: "10px",
+        fontWeight: "bold",
+        color: "#333",
+      }}
+    >
+      BrainTest
+    </p>
+  </div>
+</div>
+            
             );
           }}
         </Formik>

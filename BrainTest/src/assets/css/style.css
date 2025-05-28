@@ -1319,6 +1319,40 @@ body.dark .image-ring {
 }
 
 
+
+@media (max-width: 768px) {
+  .wrap-login100 {
+    display: flex;
+    flex-direction: column-reverse !important;
+    align-items: center;
+  }
+
+  .login100-form {
+    width: 100%;
+  }
+
+  .login100-pic {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .login100-pic img {
+    max-width: 150px;
+  }
+
+  .login100-pic p {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+  }
+}
+
+
 /*  */
 
 .plan-pic {
