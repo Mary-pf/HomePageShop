@@ -8,109 +8,107 @@ const initialExams = [
     title: "مسیرشناس (استعدادیابی)",
     description: "مناسب تمامی گروه‌های سنی",
     price: 500000,
-    image: "/images/TALENT.png",
+    image: "/dashboard/images/TALENT.png",
   },
   {
     id: 2,
     title: "گام‌های مشترک (تعامل معلم و دانش‌آموز)",
-    description: " ۱۳ سال و بزرگتر",
+    description: "۱۳ سال و بزرگتر",
     price: 210000,
-    image: "/images/TEACHER_STUDENT_T.png",
+    image: "/dashboard/images/TEACHER_STUDENT_T.png",
   },
   {
     id: 3,
     title: "گام‌های مشترک (تعامل معلم و دانش‌آموز)",
     description: "کوچکتر از ۱۳ سال",
     price: 210000,
-    image: "/images/TEACHER_STUDENT_K.png",
+    image: "/dashboard/images/TEACHER_STUDENT_K.png",
   },
   {
     id: 4,
     title: "راز فرزندان (تعامل والدین و فرزند)",
     description: "16 سال و بزرگتر",
     price: 210000,
-    image: "/images/PARENT_CHILD_16.png",
+    image: "/dashboard/images/PARENT_CHILD_16.png",
   },
   {
     id: 5,
     title: "نخبگان فردا ",
     description: "(گزینش مدارس - متوسطه اول)",
     price: 210000,
-    image: "/images/SCHOOL_ENTRANCE_EXAM_6_TO_7.png",
+    image: "/dashboard/images/SCHOOL_ENTRANCE_EXAM_6_TO_7.png",
   },
   {
     id: 6,
     title: "نخبگان فردا ",
     description: "(گزینش مدارس - دبستان)",
     price: 210000,
-    image: "/images/SCHOOL_ENTRANCE_EXAM_0_TO_1.png",
+    image: "/dashboard/images/SCHOOL_ENTRANCE_EXAM_0_TO_1.png",
   },
   {
     id: 7,
     title: "نخبگان فردا ",
     description: "(گزینش مدارس - متوسطه دوم)",
     price: 210000,
-    image: "/images/SCHOOL_ENTRANCE_EXAM_9_TO_10.png",
+    image: "/dashboard/images/SCHOOL_ENTRANCE_EXAM_9_TO_10.png",
   },
   {
     id: 8,
     title: "مسیر شناخت",
-    description:
-      "آینده‌ساز: کشف استعدادها برای انتخاب رشته- (پکیج انتخاب رشته دهم تا دوازدهم)",
+    description: "آینده‌ساز: کشف استعدادها برای انتخاب رشته",
     price: 210000,
-    image: "/images/1.png",
+    image: "/dashboard/images/1.png",
   },
   {
     id: 9,
     title: "آینه خانواده ",
     description: "(شناخت و پرورش روابط خانوادگی)",
     price: 80000,
-    image: "/images/a7.png",
+    image: "/dashboard/images/a7.png",
   },
   {
     id: 10,
     title: "شروع آگاهانه ",
-    description: " آمادگی برای فرزندآوری",
+    description: "آمادگی برای فرزندآوری",
     price: 80000,
-    image: "/images/part-7.jpeg",
+    image: "/dashboard/images/part-7.jpeg",
   },
   {
     id: 11,
     title: "مسیر شناخت",
-    description: "مسیر طلایی کنکور: انتخاب رشته هوشمند - (انتخاب رشته کنکور)",
+    description: "مسیر طلایی کنکور",
     price: 80000,
-    image: "/images/part-3.jpeg",
+    image: "/dashboard/images/part-3.jpeg",
   },
   {
     id: 12,
     title: "ستاره‌های سازمان",
     description: "گزینش نیروی انسانی برتر",
     price: 30000,
-    image: "/images/EPT.png",
+    image: "/dashboard/images/EPT.png",
   },
   {
     id: 13,
     title: "همسفر زندگی",
     description: "مشاوره پیش از ازدواج",
     price: 30000,
-    image: "/images/APM.png",
+    image: "/dashboard/images/APM.png",
   },
   {
     id: 14,
     title: "سفر به دنیای والدین",
     description: "شناخت فرزندان از والدین",
     price: 80000,
-    image: "/images/part-4.jpeg",
+    image: "/dashboard/images/part-4.jpeg",
   },
   {
     id: 15,
     title: "سفر به دنیای عشق:",
     description: "کشف رازهای روابط عاطفی",
     price: 80000,
-    image: "/images/part-2.jpeg",
+    image: "/dashboard/images/part-2.jpeg",
   },
 ];
-
 
 const toPersianDigits = (num) =>
   num.toString().replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]);
@@ -118,14 +116,17 @@ const toPersianDigits = (num) =>
 const CognitiveMap = () => {
   const { cartItems, addToCart, removeFromCart, updateQuantity } = useCart();
   const [showControls, setShowControls] = useState({});
+  const [customAmounts, setCustomAmounts] = useState({});
+
   const getQuantity = (id) => {
     const item = cartItems.find((i) => i.id === id);
     return item ? item.quantity : 0;
   };
 
   const handleAddClick = (id, exam) => {
-    setShowControls((prev) => ({ ...prev, [id]: true }));
     addToCart(exam);
+    setShowControls((prev) => ({ ...prev, [id]: true }));
+    setCustomAmounts((prev) => ({ ...prev, [id]: getQuantity(id) + 1 }));
   };
 
   const handleRemoveClick = (id) => {
@@ -137,35 +138,35 @@ const CognitiveMap = () => {
         delete newState[id];
         return newState;
       });
+      setCustomAmounts((prev) => {
+        const newState = { ...prev };
+        delete newState[id];
+        return newState;
+      });
+    } else {
+      setCustomAmounts((prev) => ({ ...prev, [id]: quantityAfterRemove }));
     }
   };
 
-  const handleQuantityChange = (id, value) => {
-    if (value === "") {
-      // اگر ورودی خالی بود، مقدار را صفر قرار می‌دهیم و کنترل‌ها را مخفی می‌کنیم
-      updateQuantity(id, 0);
+  const handleCustomAmountChange = (e, id) => {
+    const val = e.target.value.replace(/\D/g, "");
+    const quantity = val === "" ? 0 : Number(val);
+    updateQuantity(id, quantity);
+
+    if (quantity === 0) {
       setShowControls((prev) => {
         const newState = { ...prev };
         delete newState[id];
         return newState;
       });
-      return;
-    }
-
-    const quantity = Number(value);
-
-    if (!isNaN(quantity) && quantity >= 0) {
-      updateQuantity(id, quantity);
-
-      if (quantity === 0) {
-        setShowControls((prev) => {
-          const newState = { ...prev };
-          delete newState[id];
-          return newState;
-        });
-      } else {
-        setShowControls((prev) => ({ ...prev, [id]: true }));
-      }
+      setCustomAmounts((prev) => {
+        const newState = { ...prev };
+        delete newState[id];
+        return newState;
+      });
+    } else {
+      setShowControls((prev) => ({ ...prev, [id]: true }));
+      setCustomAmounts((prev) => ({ ...prev, [id]: quantity }));
     }
   };
 
@@ -180,8 +181,8 @@ const CognitiveMap = () => {
           return (
             <div key={exam.id} className="col-12 col-md-6 col-lg-4">
               <div
-                className="card h-100 shadow-sm d-flex flex-row"
-                style={{ minHeight: "180px"}}
+                className="card card-e h-100 shadow-sm d-flex flex-row"
+                style={{ minHeight: "180px" }}
               >
                 {exam.image && (
                   <img
@@ -219,6 +220,7 @@ const CognitiveMap = () => {
                     >
                       سبد خرید
                     </button>
+
                     <button
                       className="btn btn-outline-danger btn-sm d-flex align-items-center justify-content-center"
                       onClick={() => handleRemoveClick(exam.id)}
@@ -234,12 +236,11 @@ const CognitiveMap = () => {
                     </button>
 
                     <input
-                      type="number"
+                      type="text"
                       min={0}
-                      value={quantity}
-                      onChange={(e) =>
-                        handleQuantityChange(exam.id, e.target.value)
-                      }
+                      value={customAmounts[exam.id] ?? 0}
+                      onChange={(e) => handleCustomAmountChange(e, exam.id)}
+                      className="form-control"
                       style={{
                         width: "40px",
                         height: "25px",

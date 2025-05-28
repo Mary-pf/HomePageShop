@@ -1,4 +1,5 @@
 import { useState } from "react";
+import SearchBox from "./SearchBox";
 
 const TopMain = () => {
   const [isDark, setIsDark] = useState(false);
@@ -21,36 +22,7 @@ const TopMain = () => {
           </div>
 
           <div className="center-container">
-            <form className="search-wrapper mt-5">
-              <input
-                id="search-input"
-                name="search"
-                placeholder="دنبال چه آزمونی هستید که شما رو بهتر بشناسه؟"
-                autoComplete="off"
-              />
-              <span className="search-icon">
-                <i className="fas fa-search"></i>
-              </span>
-
-              <ul className="dropdown-suggestions shadow-sm rounded-3 mt-2">
-                <li>
-                  <i className="fas fa-children me-2 text-muted"></i> آزمون‌های
-                  کودک و نوجوان
-                </li>
-                <li>
-                  <i className="fas fa-user-group me-2 text-muted"></i>{" "}
-                  آزمون‌های بزرگسال
-                </li>
-                <li>
-                  <i className="fas fa-brain me-2 text-muted"></i> آزمون‌های
-                  تخصصی
-                </li>
-                <li>
-                  <i className="fas fa-award me-2 text-muted"></i> آزمون‌های
-                  ویژه مدارک
-                </li>
-              </ul>
-            </form>
+          <SearchBox />
           </div>
         </div>
       </div>

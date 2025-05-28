@@ -165,6 +165,7 @@ const TimeLine = () => {
       <h5 className="ms-4 text-center">نقشه‌های شناختی ذهنی</h5>
       <hr />
 
+      
       <section className="section timeline">
         <div className="section-title"></div>
         <div className="section-center timeline-center">
@@ -193,11 +194,11 @@ const TimeLine = () => {
                     className="accordion-collapse collapse"
                     aria-labelledby={`heading-${item.number}`}
                   >
-                    <div className="accordion-body d-flex align-items-start justify-content-between gap-3 flex-nowrap">
+                    <div className="accordion-body d-flex align-items-start justify-content-between gap-3 flex-nowrap timeline-content">
                       {item.number % 2 !== 0 ? (
                         <>
                           {/* فرد - عکس سمت راست */}
-                          <div>
+                          <div className="timeline-image">
                             <img
                               src={item.image}
                               alt=""
@@ -210,13 +211,13 @@ const TimeLine = () => {
                               }}
                             />
                           </div>
-                          <p className="mb-0">{item.text}</p>
+                          <p className="mb-0 timeline-text">{item.text}</p>
                         </>
                       ) : (
                         <>
                           {/* زوج - عکس سمت چپ */}
-                          <p className="mb-0">{item.text}</p>
-                          <div>
+                          <p className="mb-0 timeline-text">{item.text}</p>
+                          <div className="timeline-image">
                             <img
                               src={item.image}
                               alt=""
@@ -240,6 +241,7 @@ const TimeLine = () => {
           </div>
         </div>
       </section>
+
     </>
   );
 };

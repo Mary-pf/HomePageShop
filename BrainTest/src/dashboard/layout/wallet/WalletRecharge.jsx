@@ -5,14 +5,14 @@ import "./WalletRecharge.css";
 const amounts = [50000, 100000, 200000, 500000];
 
 const paymentMethods = [
-  { id: 1, name: "درگاه بانک", logo: "/images/bank.svg", color: "#1E90FF" },
+  { id: 1, name: "درگاه بانک", logo: "/dashboard/images/bank.svg", color: "#1E90FF" },
   {
     id: 2,
     name: "کیف پول داخلی",
-    logo: "/images/wallet.svg",
+    logo: "/dashboard/images/wallet.svg",
     color: "#27AE60",
   },
-  { id: 3, name: "زرین‌پال", logo: "/images/zarinpal.svg", color: "#E74C3C" },
+  { id: 3, name: "زرین‌پال", logo: "/dashboard/images/zarinpal.svg", color: "#E74C3C" },
 ];
 
 const toPersianNumber = (num) => {

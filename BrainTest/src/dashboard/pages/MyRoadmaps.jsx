@@ -15,7 +15,7 @@ const MyRoadmaps = () => {
         confirmButtonText: "خرید نقشه شناخت",
         showCancelButton: true,
         cancelButtonText: "برگشت",
-        reverseButtons: true,
+        reverseButtons: false,
         width: "390px",
         customClass: {
           title: "swal-title",

@@ -8,126 +8,126 @@ const initialExams = [
     title: "IVA2",
     description: "ارزیابی دامنه توجه دیداری و شنیداری",
     price: 500000,
-    image: "/images/IVA2.png",
+    image: "/dashboard/images/IVA2.png",
   },
   {
     id: 2,
     title: "YEMSQ",
     description: "طرحواره ناسازگار",
     price: 210000,
-    image: "/images/YEMSQ.png",
+    image: "/dashboard/images/YEMSQ.png",
   },
   {
     id: 3,
     title: "NEO",
     description: "شخصیت نئو",
     price: 210000,
-    image: "/images/NEO.png",
+    image: "/dashboard/images/NEO.png",
   },
   {
     id: 4,
     title: "GARDNER",
     description: "هوش چندگانه گاردنر",
     price: 210000,
-    image: "/images/GARDNER.png",
+    image: "/dashboard/images/GARDNER.png",
   },
   {
     id: 5,
     title: "MMPI",
     description: "شخصیت مینه سوتا",
     price: 210000,
-    image: "/images/MMPI.png",
+    image: "/dashboard/images/MMPI.png",
   },
   {
     id: 6,
     title: "SII",
     description: "رغبت سنج شغلی و تحصیلی استرانگ",
     price: 210000,
-    image: "/images/SII.png",
+    image: "/dashboard/images/SII.png",
   },
   {
     id: 7,
     title: "MCMI",
     description: "چند محوری میلون ۴",
     price: 210000,
-    image: "/images/MCMI.png",
+    image: "/dashboard/images/MCMI.png",
   },
   {
     id: 8,
     title: "HOLLAND",
     description: "هالند",
     price: 210000,
-    image: "/images/HOLLAND.png",
+    image: "/dashboard/images/HOLLAND.png",
   },
   {
     id: 9,
     title: "MBTI",
     description: "سنخ‌نمای شخصیتی مایرز-بریگز",
     price: 80000,
-    image: "/images/MBTI.png",
+    image: "/dashboard/images/MBTI.png",
   },
   {
     id: 10,
     title: "BNQ",
     description: "نیازهای اساسی گلاسر",
     price: 80000,
-    image: "/images/BNQ.png",
+    image: "/dashboard/images/BNQ.png",
   },
   {
     id: 11,
     title: "CAQ",
     description: "اضطراب کتل",
     price: 80000,
-    image: "/images/CAQ.png",
+    image: "/dashboard/images/CAQ.png",
   },
   {
     id: 12,
     title: "RCPM",
     description: "هوش ریون کودکان",
     price: 30000,
-    image: "/images/RCPM.png",
+    image: "/dashboard/images/RCPM.png",
   },
   {
     id: 13,
     title: "APM",
     description: "هوش ریون پیشرفته",
     price: 30000,
-    image: "/images/APM.png",
+    image: "/dashboard/images/APM.png",
   },
   {
     id: 14,
     title: "EPT",
     description: "شخصیت کارآفرین",
     price: 80000,
-    image: "/images/EPT.png",
+    image: "/dashboard/images/EPT.png",
   },
   {
     id: 15,
     title: "BARON",
     description: "هوش هیجانی بار-آن",
     price: 80000,
-    image: "/images/BARON.png",
+    image: "/dashboard/images/BARON.png",
   },
   {
     id: 16,
     title: "CDI",
     description: "افسردگی کودکان و نوجوانان ماریاکواس",
     price: 80000,
-    image: "/images/CDI.png",
+    image: "/dashboard/images/CDI.png",
   },
   {
     id: 17,
     title: "BDI",
     description: "افسردگی بک ۲",
     price: 80000,
-    image: "/images/BDI.png",
+    image: "/dashboard/images/BDI.png",
   },
   {
     id: 18,
     title: "MOCI",
     description: "وسواس فکری-عملی مادزلی",
     price: 80000,
-    image: "/images/MOCI.png",
+    image: "/dashboard/images/MOCI.png",
   },
 ];
 
@@ -137,58 +137,61 @@ const toPersianDigits = (num) =>
 
 const Courses = () => {
   const { cartItems, addToCart, removeFromCart, updateQuantity } = useCart();
-  const [showControls, setShowControls] = useState({});
-  const getQuantity = (id) => {
-    const item = cartItems.find((i) => i.id === id);
-    return item ? item.quantity : 0;
-  };
-
-  const handleAddClick = (id, exam) => {
-    setShowControls((prev) => ({ ...prev, [id]: true }));
-    addToCart(exam);
-  };
-
-  const handleRemoveClick = (id) => {
-    removeFromCart(id);
-    const quantityAfterRemove = getQuantity(id) - 1;
-    if (quantityAfterRemove <= 0) {
-      setShowControls((prev) => {
-        const newState = { ...prev };
-        delete newState[id];
-        return newState;
-      });
-    }
-  };
-
-  const handleQuantityChange = (id, value) => {
-    if (value === "") {
-      // اگر ورودی خالی بود، مقدار را صفر قرار می‌دهیم و کنترل‌ها را مخفی می‌کنیم
-      updateQuantity(id, 0);
-      setShowControls((prev) => {
-        const newState = { ...prev };
-        delete newState[id];
-        return newState;
-      });
-      return;
-    }
-
-    const quantity = Number(value);
-
-    if (!isNaN(quantity) && quantity >= 0) {
-      updateQuantity(id, quantity);
-
-      if (quantity === 0) {
-        setShowControls((prev) => {
-          const newState = { ...prev };
-          delete newState[id];
-          return newState;
-        });
-      } else {
-        setShowControls((prev) => ({ ...prev, [id]: true }));
-      }
-    }
-  };
-
+   const [showControls, setShowControls] = useState({});
+   const [customAmounts, setCustomAmounts] = useState({});
+ 
+   const getQuantity = (id) => {
+     const item = cartItems.find((i) => i.id === id);
+     return item ? item.quantity : 0;
+   };
+ 
+   const handleAddClick = (id, exam) => {
+     addToCart(exam);
+     setShowControls((prev) => ({ ...prev, [id]: true }));
+     setCustomAmounts((prev) => ({ ...prev, [id]: getQuantity(id) + 1 }));
+   };
+ 
+   const handleRemoveClick = (id) => {
+     removeFromCart(id);
+     const quantityAfterRemove = getQuantity(id) - 1;
+     if (quantityAfterRemove <= 0) {
+       setShowControls((prev) => {
+         const newState = { ...prev };
+         delete newState[id];
+         return newState;
+       });
+       setCustomAmounts((prev) => {
+         const newState = { ...prev };
+         delete newState[id];
+         return newState;
+       });
+     } else {
+       setCustomAmounts((prev) => ({ ...prev, [id]: quantityAfterRemove }));
+     }
+   };
+ 
+   const handleCustomAmountChange = (e, id) => {
+     const val = e.target.value.replace(/\D/g, "");
+     const quantity = val === "" ? 0 : Number(val);
+     updateQuantity(id, quantity);
+ 
+     if (quantity === 0) {
+       setShowControls((prev) => {
+         const newState = { ...prev };
+         delete newState[id];
+         return newState;
+       });
+       setCustomAmounts((prev) => {
+         const newState = { ...prev };
+         delete newState[id];
+         return newState;
+       });
+     } else {
+       setShowControls((prev) => ({ ...prev, [id]: true }));
+       setCustomAmounts((prev) => ({ ...prev, [id]: quantity }));
+     }
+   };
+ 
   return (
     <div className="container my-4" dir="rtl">
       <h2 className="mb-4">آزمون‌های روانشناسی</h2>
@@ -200,7 +203,7 @@ const Courses = () => {
           return (
             <div key={exam.id} className="col-12 col-md-6 col-lg-4">
               <div
-                className="card h-100 shadow-sm d-flex flex-row"
+                className="card card-e h-100 shadow-sm d-flex flex-row"
                 style={{ minHeight: "180px" }}
               >
                 {exam.image && (
@@ -254,14 +257,13 @@ const Courses = () => {
                     </button>
 
                     <input
-                      type="number"
+                      type="text"
                       min={0}
-                      value={quantity}
-                      onChange={(e) =>
-                        handleQuantityChange(exam.id, e.target.value)
-                      }
+                      value={customAmounts[exam.id] ?? 0}
+                      onChange={(e) => handleCustomAmountChange(e, exam.id)}
+                      className="form-control"
                       style={{
-                        width: "40px",
+                        width: "44px",
                         height: "25px",
                         textAlign: "center",
                         fontSize: "1rem",

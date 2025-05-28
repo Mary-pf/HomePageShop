@@ -12,10 +12,10 @@ const Mycourses = () => {
         icon: "warning",
         title: "!هیچ آزمونی خریداری نشده",
         text: "برای مشاهده آزمون‌ها خرید آزمون  را کلیک کنید",
-        confirmButtonText: "خرید آزمون",
+        confirmButtonText: "خرید آزمون", // جای خرید و برگشت جابه‌جا شد
         showCancelButton: true,
-        cancelButtonText: "برگشت",
-        reverseButtons: true,
+        cancelButtonText: "برگشت", // جای خرید و برگشت جابه‌جا شد
+        reverseButtons: false, // غیرفعال شد تا دکمه‌ها طبق ترتیب بالا نمایش داده شوند
         width: "390px",
         customClass: {
           title: "swal-title",

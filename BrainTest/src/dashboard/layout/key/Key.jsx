@@ -6,12 +6,32 @@ const Key = () => {
       id: 1,
       name: "بسته (۰, ۱۰) تایی",
       price: 40000,
-      image: "/images/Key-1.png",
+      image: "/dashboard/images/Key-1.png",
     },
-    { id: 2, name: "بسته ۵۰ تایی", price: 187000, image: "/images/Key-2.png" },
-    { id: 3, name: "بسته 100 تایی", price: 350000, image: "/images/Key-3.png" },
-    { id: 4, name: "بسته 200 تایی", price: 650000, image: "/images/Key-4.png" },
-    { id: 5, name: "بسته 500 تایی", price: 1500000, image: "/images/Key-5.png" },
+    {
+      id: 2,
+      name: "بسته ۵۰ تایی",
+      price: 187000,
+      image: "/dashboard/images/Key-2.png",
+    },
+    {
+      id: 3,
+      name: "بسته 100 تایی",
+      price: 350000,
+      image: "/dashboard/images/Key-3.png",
+    },
+    {
+      id: 4,
+      name: "بسته 200 تایی",
+      price: 650000,
+      image: "/dashboard/images/Key-4.png",
+    },
+    {
+      id: 5,
+      name: "بسته 500 تایی",
+      price: 1500000,
+      image: "/dashboard/images/Key-5.png",
+    },
   ];
 
   const toPersianNumber = (num) => {

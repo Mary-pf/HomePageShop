@@ -135,7 +135,7 @@ body {
 }
 
 .navbar-bottom {
-  margin-top: 60px;
+  margin-top: 56px;
   background: var(--clr-primary-5);
   display: flex;
   justify-content: space-between;
@@ -169,7 +169,8 @@ body {
 
 .btn-login {
   position: absolute;
-  left: 4rem;
+  left: 5rem;
+  
 }
 
 .btn-login button {
@@ -243,6 +244,10 @@ body {
   align-items: center;
   justify-content: center;
 }
+
+
+/* search */
+
 
 .search-wrapper {
   position: relative;
@@ -434,9 +439,10 @@ body.dark .dropdown-suggestions li {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 8px; /* فاصله بین آیتم‌ها */
-    padding: 0 10px; /* حاشیه کمتر */
-    flex-wrap: nowrap; /* جلوگیری از خط بعدی */
+    gap: 8px;
+    padding: 0 10px;
+    flex-wrap: nowrap;
+    margin-top: 30px;
   }
 
   .navbar-nav {
@@ -498,7 +504,7 @@ body.dark .dropdown-suggestions li {
 }
 
 .btn-outline {
-  color: var(--clr-white);
+  /* color: var(--clr-white); */
   /* border-color: var(--clr-primary-4); */
   background-color: var(--clr-primary-4);
 }
@@ -649,6 +655,43 @@ Timeline
   gap: 10px;
   font-size: small;
 }
+
+
+
+
+/* فقط در حالت موبایل flex-direction: column و تصویر بالاتر از متن */
+@media (max-width: 768px) {
+  .timeline-content {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .accordion-button {
+    font-size: 0.9rem; /* اندازه فونت کوچکتر */
+    text-align: right; /* راست‌چین */
+    padding-right: 1rem; /* فاصله داخلی سمت راست */
+  }
+
+  /* تصویر بالاتر از متن: */
+  /* چون تو موبایل ترتیب تصویر و متن در JSX حفظ میشه، فقط باید ترتیب رو تغییر بدیم */
+  /* زوج و فرد رو جداگونه هدف می‌گیریم: */
+
+  /* برای آیتم‌های فرد: تصویر بعد متن است ولی باید تصویر بالا بیاد */
+  .timeline-content > .timeline-image {
+    order: -1;
+    margin-bottom: 0.5rem;
+  }
+  .timeline-content > .timeline-text {
+    text-align: center;
+  }
+
+  /* برای آیتم‌های زوج: تصویر بعد متن است، پس نیاز به تغییر order نیست */
+  /* ولی متن رو وسط چین می‌کنیم */
+  .timeline-content > .timeline-text {
+    text-align: center;
+  }
+}
+
 
 hr {
   border: 1.6px solid var(--clr-primary-2);

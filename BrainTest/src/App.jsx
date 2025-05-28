@@ -4,7 +4,6 @@ import Index from ".";
 import { Routes, Route } from "react-router-dom";
 import Login from "./pages/auth/Login";
 import CognitiveMap from "./dashboard/pages/CognitiveMap";
-import Shop from "./dashboard/components/Shop";
 import Key from "./dashboard/layout/key/Key";
 import VIP from "./dashboard/layout/vip/Vip";
 import Mycourses from "./dashboard/pages/MyCourses";
@@ -14,6 +13,8 @@ import WalletRecharge from "./dashboard/layout/wallet/WalletRecharge";
 import SmartChat from "./dashboard/pages/SmartChat";
 import Dashboard from "./dashboard/components/Dashboard";
 import WhatsAppButton from "./dashboard/layout/Support";
+import Shop from "./dashboard/components/Shop";
+import './assets/css/style.css'
 
 const App = () => {
   return (

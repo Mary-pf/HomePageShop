@@ -41,7 +41,7 @@ const Test = () => {
   const itemSize = 340;
   const sideItemSize = 100;
 
-  const mobileWrapperSize = 300;
+  const mobileWrapperSize = 340;
   const mobileItemSize = 150;
   const mobileSideItemSize = 50;
 

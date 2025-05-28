@@ -6,7 +6,7 @@ const plans = [
   {
     title: "رایگان (بدون اشتراک)",
     price: "مدت بسته: نامحدود",
-    image: "/images/free.jpg",
+    image: "/dashboard/images/free.jpg",
     features: [
       "مدل زئوس: بله",
       "مدل افلاطون: -",
@@ -21,7 +21,7 @@ const plans = [
   {
     title: "بسته خاکی",
     price: "90 روز",
-    image: "/images/soil-logo.png",
+    image: "/dashboard/images/soil-logo.png",
     features: [
       "مدل زئوس: بله",
       "مدل افلاطون: -",
@@ -36,7 +36,7 @@ const plans = [
   {
     title: "بسته آبی",
     price: "90 روز",
-    image: "/images/water-logo.png",
+    image: "/dashboard/images/water-logo.png",
     features: [
       "مدل زئوس: -",
       "مدل افلاطون: بله",
@@ -51,7 +51,7 @@ const plans = [
   {
     title: "بسته فیروزه‌ای",
     price: "180 روز",
-    image: "/images/turquoise-logo.png",
+    image: "/dashboard/images/turquoise-logo.png",
     features: [
       "مدل زئوس: بله",
       "مدل افلاطون: بله",
@@ -66,7 +66,7 @@ const plans = [
   {
     title: "بسته یشمی",
     price: "180 روز",
-    image: "/images/jade-logo.png",
+    image: "/dashboard/images/jade-logo.png",
     features: [
       "مدل زئوس: بله",
       "مدل افلاطون: بله",
@@ -81,7 +81,7 @@ const plans = [
   {
     title: "بسته یاقوتی",
     price: "180 روز",
-    image: "/images/ruby-logo.png",
+    image: "/dashboard/images/ruby-logo.png",
     features: [
       "مدل زئوس: بله",
       "مدل افلاطون: بله",
@@ -96,7 +96,7 @@ const plans = [
   {
     title: "بسته کربنی",
     price: "365 روز",
-    image: "/images/carbon-logo.png",
+    image: "/dashboard/images/carbon-logo.png",
     features: [
       "مدل زئوس: بله",
       "مدل افلاطون: بله",
@@ -111,7 +111,7 @@ const plans = [
   {
     title: "بسته چرمی",
     price: "365 روز",
-    image: "/images/leather-logo.png",
+    image: "/dashboard/images/leather-logo.png",
     features: [
       "مدل زئوس: بله",
       "مدل افلاطون: بله",
@@ -126,7 +126,7 @@ const plans = [
   {
     title: "بسته برنزی",
     price: "365 روز",
-    image: "/images/bronze-logo.png",
+    image: "/dashboard/images/bronze-logo.png",
     features: [
       "مدل زئوس: بله",
       "مدل افلاطون: بله",
@@ -141,7 +141,7 @@ const plans = [
   {
     title: "بسته نقره‌ای",
     price: "365 روز",
-    image: "/images/silver-logo.png",
+    image: "/dashboard/images/silver-logo.png",
     features: [
       "مدل زئوس: بله",
       "مدل افلاطون: بله",
@@ -156,7 +156,7 @@ const plans = [
   {
     title: "بسته طلایی",
     price: "365 روز",
-    image: "/images/gold-logo.png",
+    image: "/dashboard/images/gold-logo.png",
     features: [
       "مدل زئوس: بله",
       "مدل افلاطون: بله",
@@ -203,7 +203,7 @@ const VIP = () => {
         {plans.map((plan, index) => (
           <div className="col-md-4 mb-4" key={index}>
             <div
-              className={`card h-100 shadow-sm ${
+              className={`card card-e h-100 shadow-sm ${
                 plan.highlight ? "border-custom border-2" : "bg-custom"
               }`}
             >
@@ -232,7 +232,7 @@ const VIP = () => {
                   ))}
                 </ul>
                 <Link to="/wallet">
-                  <button className="btn btn-outline">خرید</button>
+                  <button className="btn btn-outline-1">خرید</button>
                 </Link>
               </div>
             </div>

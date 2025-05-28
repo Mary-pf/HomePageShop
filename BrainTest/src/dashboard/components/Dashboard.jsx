@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import "../assets/css/styleDash.css";
 import {
   BsGridFill,
   BsFileEarmarkText,
@@ -27,6 +28,7 @@ import StatusWallet from '../layout/wallet/StatusWallet';
 import Cart from '../layout/Cart';
 // import UserMenuMobile from '../layout/UserMenuMobile';
 import Notifications from '../layout/Notification';
+import ThemeToggle from '../layout/ThemeToggle';
 
 const Dashboard = () => {
   const [userName, setUserName] = useState("");
@@ -36,6 +38,8 @@ const Dashboard = () => {
   const toggleSidebar = () => setSidebarOpen(!sidebarOpen);
 
   const [darkMode, setDarkMode] = useState(false);
+  const toggleTheme = () => setDarkMode(!darkMode);
+
   const [cartItems, setCartItems] = useState([]);
   const navigate = useNavigate();
 
@@ -111,7 +115,6 @@ useEffect(() => {
 
 
 
-  const toggleTheme = () => setDarkMode(!darkMode);
 
   // const getShortName = (name) => {
   //   const words = name.trim().split(" ");
@@ -176,11 +179,11 @@ useEffect(() => {
         <div className="d-flex justify-content-between align-items-center px-3 py-2 border-bottom">
           <div className="logo">
             <img
-              src="/images/logo (2).png"
+              src="/dashboard/images/logo (2).png"
               className="logo-pic"
               alt="BrainTest Logo"
             />
-            <h6 className="m-0 logo">BrainTest</h6>
+            <h6 className="m-0 logo text-dark">BrainTest</h6>
           </div>
           <button
             onClick={toggleSidebar}
@@ -256,17 +259,7 @@ useEffect(() => {
           <BsList size={24} className="menu-icon" onClick={toggleSidebar} />
           <div className="navbar-icons d-flex align-items-center gap-3 position-relative">
             {/* Theme Toggle */}
-            <div
-              className="theme-toggle"
-              style={{ cursor: "pointer" }}
-              onClick={toggleTheme}
-            >
-              {darkMode ? (
-                <PiSunLight size={20} />
-              ) : (
-                <PiMoonStarsFill size={20} />
-              )}
-            </div>
+            <ThemeToggle darkMode={darkMode} toggleTheme={toggleTheme} />
 
             {/* Notification */}
             <Notifications />
@@ -303,17 +296,17 @@ useEffect(() => {
                     <FaUserCircle size={16} />
                     <span>اطلاعات کاربری</span>
                   </div>
-                  <hr className="my-1" />
+                  <hr className="hr-line my-1" />
                   <StatusWallet />
 
-                  <hr className="my-1" />
+                  <hr className="hr-line my-1" />
                   <StatusKeys />
 
-                  <hr className="my-1" />
+                  <hr className="hr-line my-1" />
 
                   <VipStatus />
 
-                  <hr className="my-1" />
+                  <hr className="hr-line my-1" />
                   <div
                     className="dropdown-item d-flex align-items-center gap-2 py-1 px-2 text-danger"
                     onClick={() => {
