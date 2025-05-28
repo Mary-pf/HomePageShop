@@ -163,7 +163,7 @@ const TimeLine = () => {
   return (
     <>
       <h5 className="ms-4 text-center">نقشه‌های شناختی ذهنی</h5>
-      <hr />
+      <hr className="hr"/>
 
       
       <section className="section timeline">

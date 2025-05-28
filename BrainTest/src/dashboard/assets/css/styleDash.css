@@ -221,6 +221,10 @@ body.dark {
   width: 14rem !important;
 }
 
+body.dark .hr-line{
+  color: #000000 !important;
+}
+
 @media (max-width: 767.98px) {
   .sidebar {
     width: 80vw;
@@ -286,6 +290,10 @@ body.dark {
   width: 250px;
 }
 
+body.dark .bg-white{
+  color: #212529 !important;
+}
+
 
 
 .translate-sidebar {
@@ -302,9 +310,11 @@ body.dark {
   border-radius: 10px;
 }
 
-.card-body{
-  width: 100px !important;
+.card-w{
+  width: 200px !important;
 }
+
+
 
 
 .btn-primary{
@@ -854,6 +864,23 @@ box-shadow: 0 10px 6px rgba(0,0,0,0.1);}
 
 .whatsapp-float img {
   border-radius: 50%;
+  width: 30px;
+  height: 30px;
+}
+
+/* برای حالت دارک مود */
+body.dark .whatsapp-float {
+  background-color: var(--clr-white); /* پس‌زمینه سفید */
+  border-radius: 50%;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* آیکن روی پس‌زمینه سفید قرار بگیره */
+body.dark .whatsapp-float img {
+  z-index: 1;
   width: 30px;
   height: 30px;
 }

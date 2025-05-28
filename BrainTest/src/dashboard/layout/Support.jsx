@@ -20,6 +20,7 @@ const WhatsAppButton = () => {
         alt="Chat on WhatsApp"
         width={45}
         height={45}
+        className="whatsApp"
       />
     </a>
   );

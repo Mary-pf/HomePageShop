@@ -207,7 +207,7 @@ const VIP = () => {
                 plan.highlight ? "border-custom border-2" : "bg-custom"
               }`}
             >
-              <div className="card-body text-center">
+              <div className="card-body card-w text-center">
                 {plan.image && (
                   <img
                     src={plan.image}

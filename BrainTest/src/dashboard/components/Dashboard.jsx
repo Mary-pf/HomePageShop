@@ -296,7 +296,11 @@ useEffect(() => {
                     <FaUserCircle size={16} />
                     <span>اطلاعات کاربری</span>
                   </div>
-                  <hr className="hr-line my-1" />
+                  <hr
+                    className="hr-line my-1"
+                    style={{ borderTop: "1px solid #555" }}
+                  />
+
                   <StatusWallet />
 
                   <hr className="hr-line my-1" />

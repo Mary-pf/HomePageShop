@@ -12,27 +12,27 @@ const DropdownUser = () => (
       zIndex: 1000,
     }}
   >
-    <div className="dropdown-item d-flex align-items-center gap-2 py-1 px-2">
+    <div className="dropdown-item dropdown-text d-flex align-items-center gap-2 py-1 px-2">
       <FaUserCircle size={16} />
       <span>اطلاعات کاربری</span>
     </div>
-    <hr className="my-1" />
-    <div className="dropdown-item d-flex align-items-center gap-2 py-1 px-2">
+    <hr className="hr-line my-1" />
+    <div className="dropdown-item dropdown-text d-flex align-items-center gap-2 py-1 px-2">
       <BsWallet2 size={16} />
       <span>کیف پول</span>
     </div>
-    <hr className="my-1" />
-    <div className="dropdown-item d-flex align-items-center gap-2 py-1 px-2">
+    <hr className="hr-line my-1" />
+    <div className="dropdown-item dropdown-text d-flex align-items-center gap-2 py-1 px-2">
       <BsKey size={16} />
       <span>کلید</span>
     </div>
-    <hr className="my-1" />
-    <div className="dropdown-item d-flex align-items-center gap-2 py-1 px-2">
+    <hr className="hr-line my-1"/>
+    <div className="dropdown-item dropdown-text d-flex align-items-center gap-2 py-1 px-2">
       <BsStars size={16} />
       <span>اشتراک VIP</span>
     </div>
-    <hr className="my-1" />
-    <div className="dropdown-item d-flex align-items-center gap-2 py-1 px-2 text-danger">
+    <hr className="hr-line my-1" />
+    <div className="dropdown-item dropdown-text d-flex align-items-center gap-2 py-1 px-2 text-danger">
       <BsBoxArrowRight size={16} />
       <span>خروج</span>
     </div>

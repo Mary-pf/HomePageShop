@@ -220,7 +220,7 @@ const Courses = () => {
                 )}
 
                 <div
-                  className="card-body d-flex flex-column justify-content-between"
+                  className="card-body card-w d-flex flex-column justify-content-between"
                   style={{ flex: "1" }}
                 >
                   <div>

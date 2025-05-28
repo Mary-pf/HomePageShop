@@ -703,7 +703,7 @@ hr {
   width: 40rem;
 }
 
-body.dark hr{
+body.dark .hr{
   border: 1.6px solid white !important;
 }
 

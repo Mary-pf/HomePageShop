@@ -62,7 +62,7 @@ const Key = () => {
                 alt={item.name}
                 style={{ width: "80px", height: "80px", objectFit: "contain" }}
               />
-              <div className="card-body">
+              <div className="card-body card-w">
                 <h5 className="card-title">{toPersianDigits(item.name)}</h5>
                 <p className="text-gradient fw-bold">
                   {toPersianNumber(item.price)} تومان
@@ -86,7 +86,7 @@ const Key = () => {
                 alt={item.name}
                 style={{ width: "80px", height: "80px", objectFit: "contain" }}
               />
-              <div className="card-body">
+              <div className="card-body card-w">
                 <h5 className="card-title">{toPersianDigits(item.name)}</h5>
 
                 <p className="text-gradient fw-bold">
