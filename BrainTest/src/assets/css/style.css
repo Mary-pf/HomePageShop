@@ -504,10 +504,14 @@ body.dark .dropdown-suggestions li {
 }
 
 .btn-outline {
-  /* color: var(--clr-white); */
-  /* border-color: var(--clr-primary-4); */
+  color: var(--clr-white);
+  border-color: var(--clr-primary-4);
   background-color: var(--clr-primary-4);
 }
+
+/* .btn-outline :hover{
+  border-color: var(--clr-primary-3);
+} */
 
 .btn-primary {
   border-color: var(--clr-primary-4);
@@ -900,7 +904,7 @@ footer .row {
   text-align: justify;
 }
 
-.logo {
+.logo-p {
   width: 20px;
 }
 

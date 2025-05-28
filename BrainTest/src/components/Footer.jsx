@@ -43,7 +43,7 @@ const Footer = () => {
                   <li>
                     <img
                       src="./assets/Images/logoSharif.png"
-                      className="logo"
+                      className="logo-p"
                     />
                     <Link className="footer-link" to="#">
                       دانشگاه صنعتی شریف
@@ -52,27 +52,27 @@ const Footer = () => {
                   <li className="my-2">
                     <img
                       src="./assets/Images/logoAmirKabir.png"
-                      className="logo"
+                      className="logo-p"
                     />
                     <Link className="footer-link" to="#">
                       دانشگاه صنعتی امیرکبیر
                     </Link>
                   </li>
                   <li>
-                    <img src="./assets/Images/logo1.png" className="logo" />
+                    <img src="./assets/Images/logo1.png" className="logo-p" />
                     <Link className="footer-link" to="#">
                       کلینیک مغز و شناخت
                     </Link>
                   </li>
                 </ul>
               </div>
-              <div className="col-md-4">
+              <div className="col-md-4 mt-3">
                 <h6 className="fw-bold footer-header text-light w-75 mb-2">
                   ارتباط با ما
                 </h6>
                 <ul className="list-unstyled text-muted">
                   <li className="d-flex items-center justify-content-evenly text-light">
-                    <span className="pt-1 pe-1">
+                    <span className="pt-1 pe-0">
                       <svg
                         className="dark:text-blue-950 text-blue-980 absolute -top-1 -left-2"
                         width="17"
