@@ -101,6 +101,34 @@ const Footer = () => {
                     </Link>
                   </li>
                 </ul>
+
+                {/* آیکون‌های شبکه‌های اجتماعی */}
+                <div className="d-flex justify-content-center gap-3 mt-3">
+                  <a
+                    href="https://t.me/braintest.ir"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="social-icon border border-white rounded-circle d-flex align-items-center justify-content-center"
+                  >
+                    <i className="fab fa-telegram-plane text-white"></i>
+                  </a>
+                  <a
+                    href="https://instagram.com/braintest.ir_official"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="social-icon border border-white rounded-circle d-flex align-items-center justify-content-center"
+                  >
+                    <i className="fab fa-instagram text-white"></i>
+                  </a>
+                  <a
+                    href="https://wa.me/989038995220"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="social-icon border border-white rounded-circle d-flex align-items-center justify-content-center"
+                  >
+                    <i className="fab fa-whatsapp text-white"></i>
+                  </a>
+                </div>
               </div>
             </div>
           </div>

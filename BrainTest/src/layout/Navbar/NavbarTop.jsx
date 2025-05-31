@@ -71,7 +71,7 @@ const NavbarTop = () => {
           </p>
         </div>
         <div className="btn-container">
-          <div className="btn-login" style={{lineHeight:"25px"}}>
+          <div className="btn-login">
             <button className="ms-2">
               <Link className="txt2" to={"/login"}>
                 ثبت نام / ورود
