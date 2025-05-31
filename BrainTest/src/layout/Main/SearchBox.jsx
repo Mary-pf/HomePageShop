@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
+import { BsStars } from "react-icons/bs";
 
 const SearchBox = () => {
   const [showSuggestions, setShowSuggestions] = useState(false);
@@ -33,18 +34,37 @@ const SearchBox = () => {
   }, []);
 
   return (
-    <form className="search-wrapper mt-5" ref={wrapperRef}>
-      <input
-        id="search-input"
-        name="search"
-        className="form-control"
-        placeholder={placeholder}
-        autoComplete="off"
-        onFocus={() => setShowSuggestions(true)}
-      />
-      <span className="search-icon">
-        <i className="fas fa-search"></i>
-      </span>
+  
+<form className="search-wrapper mt-5" ref={wrapperRef}>
+  <div style={{ position: "relative" }}>
+    {/* آیکون BsStars سمت راست داخل input */}
+    <BsStars
+      size={16}
+      style={{
+        position: "absolute",
+        top: "50%",
+        right: "10px",
+        transform: "translateY(-50%)",
+        color: "#999",
+        pointerEvents: "none", // تا کلیک روی input کار کنه
+      }}
+    />
+    
+    {/* input با padding مناسب برای آیکون */}
+    <input
+      id="search-input"
+      name="search"
+      className="form-control pe-5" // padding-end برای جا دادن آیکون سمت راست
+      placeholder={placeholder}
+      autoComplete="off"
+      onFocus={() => setShowSuggestions(true)}
+    />
+
+    {/* آیکون جستجو (اگر نمی‌خوای حذفش کن یا جابجاش کن) */}
+    <span className="search-icon">
+      <i className="fas fa-search"></i>
+    </span>
+  </div>
 
       {showSuggestions && (
         <ul className="dropdown-suggestions shadow-sm rounded-3 mt-2">

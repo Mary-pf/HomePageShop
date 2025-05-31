@@ -71,7 +71,7 @@ const NavbarTop = () => {
           </p>
         </div>
         <div className="btn-container">
-          <div className="btn-login" style={{lineHeight:"14px"}}>
+          <div className="btn-login" style={{lineHeight:"25px"}}>
             <button className="ms-2">
               <Link className="txt2" to={"/login"}>
                 ثبت نام / ورود
@@ -86,7 +86,7 @@ const NavbarTop = () => {
           </div>
           {/* دکمه تغییر تم */}
           <button
-            className="theme-toggle-btn"
+            className="theme-toggle-btn mt-2"
             onClick={() => dispatch(toggleTheme())}
           >
             <span

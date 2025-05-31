@@ -135,7 +135,7 @@ body {
 }
 
 .navbar-bottom {
-  margin-top: 56px;
+  margin-top: 65px;
   background: var(--clr-primary-5);
   display: flex;
   justify-content: space-between;
@@ -453,7 +453,7 @@ body.dark .dropdown-suggestions li {
 
   .btn-login {
     left: 2rem;
-    position: static; /* بهتره در موبایل دکمه ثابت نباشه */
+    position: static;
     margin: 10px 0;
   }
 
@@ -492,11 +492,10 @@ body.dark .dropdown-suggestions li {
 .carousel {
   margin: 0 auto;
   width: 90%;
-  /* margin-bottom: 200px; */
 }
 
 .exam {
-  margin-bottom: 10rem;
+  margin-bottom: 3rem;
 }
 
 .exam h5{
@@ -652,7 +651,7 @@ Timeline
 
 .timeline {
   /* background-color: var(--clr-white); */
-  background-color: #fef8f6;
+  background-color: #fef8f6 !important;
   padding: 20px 0;
   display: flex;
   justify-content: center;
@@ -921,12 +920,15 @@ footer .row {
   margin: 2rem auto;
   position: relative;
   color: var(--clr-primary);
+  
 }
 
 body.dark .custom-divider{
   color: var(--clr-white);
 }
 
+
+/* حالت پیش‌فرض: لایت مود */
 .custom-divider::before,
 .custom-divider::after {
   content: "";
@@ -936,12 +938,12 @@ body.dark .custom-divider{
   opacity: 0.5;
 }
 
-
+/* حالت دارک مود */
 body.dark .custom-divider::before,
-.custom-divider::after {
+body.dark .custom-divider::after {
   background: linear-gradient(to right, transparent, white, transparent) !important;
-
 }
+
 
 body.dark .custom-divider .icon {
   color: var(--clr-white);
@@ -1141,6 +1143,22 @@ body.dark .theme-toggle-btn {
   color: #4e4d4f; /* رنگ ماه */
 }
 
+.card.card-p .card-white {
+  border-radius: 10px;
+  /* background-color: #3c6382; */
+  color: var(--clr-white);
+}
+
+.card.card-p .card-white p {
+  color: #f0f0f0 !important;
+}
+
+.card-i{
+  color: var(--clr-white) !important;
+}
+
+
+
 body.light {
   background-color: white;
   color: black;
@@ -1200,7 +1218,7 @@ body.dark .bg {
 }
 
 body.dark .timeline {
-  background-color: #28383b;
+  background-color: #28383b !important;
 }
 
 body.dark .carousel {
@@ -1236,6 +1254,8 @@ body.dark .card.card-p .card-white .btn-white {
   background-color: var(--clr-white) !important;
   color: var(--clr-primary) !important;
   border-radius: 10px !important;
+  padding: 4px 16px !important;
+
 }
 
 body.dark .accordion-body {
@@ -1270,6 +1290,10 @@ body.dark .light-img {
 }
 body.dark .dark-img {
   display: block;
+}
+
+.nav-txt{
+  font-size: 1rem !important;
 }
 
 body.dark .navbar .nav-txt {
@@ -1387,7 +1411,7 @@ body.dark .plan-pic {
 .plan-pic1 {
   width: 24rem;
   max-width: 100%;
-  margin-right: 100px;
+  margin-right: 30px;
   height: 400px;
   background-image: url('./assets/Images/plan-4.jpeg');
   background-size: cover;

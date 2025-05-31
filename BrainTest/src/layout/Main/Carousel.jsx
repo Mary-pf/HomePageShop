@@ -84,7 +84,7 @@ const Carousel = () => {
               data-wow-duration="1s"
             >
               <img
-                src="./assets/Images/bnr1.png"
+                src="./assets/Images/bnr3.jpeg"
                 className="d-block w-100"
                 alt="Slide 1"
                 style={{ borderRadius: "15px", cursor: "pointer" }}
@@ -106,7 +106,7 @@ const Carousel = () => {
               data-wow-duration="1s"
             >
               <img
-                src="./assets/Images/bnr3.jpeg"
+                src="./assets/Images/bnr1.png"
                 className="d-block w-100"
                 alt="Slide 3"
                 style={{ borderRadius: "15px", cursor: "pointer" }}

@@ -110,15 +110,16 @@ const Journal = () => {
               className="row"
               style={{ paddingRight: "1rem", paddingLeft: "1rem" }}
             >
+
               <div className="col-md-4 has-image g-0">
-                <div className="card card-p shadow mb-3 pb-1">
+                <div className="card card-p shadow mb-4 pb-2">
                   <img
                     src="./assets/Images/005.jpeg"
                     className="card-img-top p-2"
-                    style={{ fontSize: "14rem" }}
+                    //  style={{ height: "14rem", width: "20rem" }}
                     alt="..."
                   />
-                  <div className="card-body">
+                  <div className="card-body pb-4">
                     <h6 className="card-title">
                       افسردگی چیست؟ علائم، نحوه تشخیص و روش‌های موثر درمان
                     </h6>
@@ -143,16 +144,15 @@ const Journal = () => {
                   </div>
                 </div>
               </div>
-
-              <div className="col-md-4  has-image g-0">
-                <div className="card card-p pb-2">
+              <div className="col-md-4 has-image g-0">
+                <div className="card card-p shadow mb-4 pb-2">
                   <img
                     src="./assets/Images/part-6.jpeg"
                     className="card-img-top p-2"
-                    style={{ fontSize: "14rem" }}
+                    //  style={{ height: "14rem", width: "20rem" }}
                     alt="..."
                   />
-                  <div className="card-body">
+                  <div className="card-body pb-4">
                     <h6 className="card-title">
                       چگونه در زندگی روزمره احساس شادی و رضایت بیشتری کنیم؟
                     </h6>
