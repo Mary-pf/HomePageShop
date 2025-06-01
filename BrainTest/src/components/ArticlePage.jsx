@@ -11,7 +11,7 @@ const ArticlePage = () => {
       <div style={{ marginTop: "70px" }}>
         <div className="article-bg py-4 px-3 custom-shadow">
           <Container
-            className="bg-light rounded p-3"
+            className="bg-light bg-article rounded p-3"
             style={{
               maxWidth: "70rem",
               boxShadow: "0 2px 6px rgba(0, 0, 0, 0.15)",
