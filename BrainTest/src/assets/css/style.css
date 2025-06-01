@@ -1471,3 +1471,80 @@ body.dark .form-check-label{
 .rotating-svg {
   animation: rotateAnimation 5s linear infinite;
 }
+
+
+.article-bg {
+  background-color: #f5f0e8; /* رنگ مشابه تصویر مجله */
+  min-height: 100vh;
+  font-family: 'Georgia', serif;
+}
+
+.article-title {
+  /* font-family: 'IRANSans', 'Yekan', 'Vazir', Tahoma, Arial, sans-serif; */
+  font-size: 2.5rem;
+  border-bottom: 2px solid #000;
+  padding-bottom: 0.5rem;
+}
+
+
+.custom-border {
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+  border-left: none;
+  border-right: none;
+  padding: 1rem;
+  /* border-radius: 0.5rem; */
+}
+
+.responsive-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 0.5rem;
+  flex-wrap: nowrap; /* جلوگیری از رفتن خط بعد */
+}
+
+.responsive-container h4 {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin: 0;
+  white-space: nowrap; /* جلوگیری از شکستن خط */
+  flex-shrink: 1; /* اجازه کوچیک شدن متن */
+}
+
+.responsive-image {
+  width: 16rem;
+  height: 16rem;
+  object-fit: contain;
+  border-radius: 10px;
+  margin-top: 3rem;
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
+  flex-shrink: 0; /* اجازه کوچیک شدن تصویر رو در مدیا کوئری میدیم */
+}
+
+@media (max-width: 768px) {
+  .responsive-container h4 {
+    font-size: 1rem;
+  }
+  .responsive-image {
+    width: 10rem;
+    height: 10rem;
+    margin-top: 1.5rem;
+  }
+}
+
+
+.custom-border {
+  white-space: nowrap;
+  font-size: 2.5rem;
+}
+
+@media (max-width: 576px) {
+  .custom-border {
+    font-size: 1.2rem; /* کوچیک‌تر میشه */
+    white-space: nowrap; /* خط نشکن */
+  }
+}
+
+
+

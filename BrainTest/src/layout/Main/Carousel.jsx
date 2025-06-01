@@ -3,11 +3,17 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import WOW from "wowjs";
 import "animate.css/animate.min.css";
+import { useNavigate } from "react-router-dom";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const Carousel = () => {
   const carouselRef = useRef(null);
+  const navigate = useNavigate();
+
+  const handleClick = () => {
+    navigate("/article");
+  };
 
   useEffect(() => {
     // Initialize WOW.js
@@ -88,6 +94,7 @@ const Carousel = () => {
                 className="d-block w-100"
                 alt="Slide 1"
                 style={{ borderRadius: "15px", cursor: "pointer" }}
+                onClick={handleClick}
               />
             </div>
             <div
