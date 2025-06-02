@@ -5,7 +5,7 @@ function MainImage() {
         <img
           src="./assets/Images/journal4.jpeg"
           alt="..."
-          className="img-fluid"
+          className="img-fluid w-100"
           style={{
             maxHeight: "30rem",
             opacity: 0.8,

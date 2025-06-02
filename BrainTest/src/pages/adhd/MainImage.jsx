@@ -3,7 +3,7 @@ function MainImage() {
     <>
       <div className="position-relative">
         <img
-          src="./assets/Images/journal3.jpeg"
+          src="./assets/Images/journal5.jpeg"
           alt="..."
           className="img-fluid"
           style={{
