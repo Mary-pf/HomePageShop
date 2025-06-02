@@ -42,7 +42,7 @@ const Journal = () => {
 
                       {/* دکمه مشاهده مقاله */}
                       <Link
-                        to="#"
+                        to="/parentTitle"
                         className="btn btn-primary btn-sm text-nowrap"
                         style={{ whiteSpace: "nowrap" }}
                       >
@@ -94,7 +94,7 @@ const Journal = () => {
                         <i className="card-i bi bi-clock"></i> ۴ دقیقه
                       </span>
                       <Link
-                        to="#"
+                        to="/2"
                         className="btn btn-primary bg-light btn-sm btn-white"
                         style={{ color: "#84a98c" }}
                       >
@@ -110,7 +110,6 @@ const Journal = () => {
               className="row"
               style={{ paddingRight: "1rem", paddingLeft: "1rem" }}
             >
-
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
                   <img
@@ -137,7 +136,7 @@ const Journal = () => {
                       >
                         <i className="bi bi-clock"></i> ۴ دقیقه
                       </span>
-                      <Link to="#" className="btn btn-primary btn-sm">
+                      <Link to="/3" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -170,7 +169,7 @@ const Journal = () => {
                       >
                         <i className="bi bi-clock"></i> ۴ دقیقه
                       </span>
-                      <Link to="#" className="btn btn-primary btn-sm">
+                      <Link to="/4" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -203,7 +202,7 @@ const Journal = () => {
                       >
                         <i className="bi bi-clock"></i> ۴ دقیقه
                       </span>
-                      <Link to="#" className="btn btn-primary btn-sm">
+                      <Link to="/5" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -241,7 +240,7 @@ const Journal = () => {
                         <i className="card-i bi bi-clock"></i> ۴ دقیقه
                       </span>
                       <Link
-                        to="#"
+                        to="/6"
                         className="btn btn-primary bg-light btn-sm btn-white"
                         style={{ color: "#84a98c" }}
                       >
@@ -282,7 +281,7 @@ const Journal = () => {
 
                       {/* دکمه مشاهده مقاله */}
                       <Link
-                        to="#"
+                        to="/7"
                         className="btn btn-primary btn-sm text-nowrap"
                         style={{
                           fontSize: "0.85rem",

@@ -1,0 +1,52 @@
+function MainImage() {
+  return (
+    <>
+      <div className="position-relative">
+        <img
+          src="./assets/Images/journal4.jpeg"
+          alt="..."
+          className="img-fluid"
+          style={{
+            maxHeight: "30rem",
+            opacity: 0.8,
+            display: "block",
+            marginLeft: "auto", // درست اینه
+          }}
+        />
+
+        {/* تایتل‌ها روی عکس - سمت راست */}
+        <div
+          className="position-absolute top-50 translate-middle-y d-flex flex-column align-items-start"
+          style={{ right: "2rem", gap: "0.5rem" }}
+        >
+          <div className="fs-5 fw-bold mb-2">
+            سفر آموزشی ما از اینجا آغاز می‌شود:
+          </div>
+
+          <a
+            href="#section1"
+            className="fs-6 text-decoration-none hover-underline"
+          >
+            - پیچیدگی علائم و تشخیص اشتباه
+          </a>
+          <a
+            href="#section2"
+            className="fs-6 text-decoration-none hover-underline"
+          >
+            - پیش‌داوری‌ها و باورهای نادرست
+          </a>
+          <a
+            href="#section3"
+            className="fs-6 text-decoration-none hover-underline"
+          >
+            - چشم‌اندازی برای مداخله مؤثر
+          </a>
+        </div>
+      </div>
+
+      <hr style={{ borderTop: "1px solid #ccc", width: "100%" }} />
+    </>
+  );
+}
+
+export default MainImage;

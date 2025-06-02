@@ -69,7 +69,7 @@ const Test = () => {
 
   return (
     <div>
-      <h4 style={{ marginBottom: "2rem" }}>از کجا شروع کنم؟ </h4>
+      <h4 style={{ marginBottom: "2rem" }} className="text-center">از کجا شروع کنم؟ </h4>
       <hr className="hr" />
 
       <section

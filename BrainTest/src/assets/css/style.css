@@ -25,7 +25,7 @@
 }
 
 body {
-  background: #fef8f6;
+  background: #fef8f6 !important;
   font-family: sans-serif;
   text-align: center;
   font-family: "Vazir", sans-serif;
@@ -1474,6 +1474,9 @@ body.dark .form-check-label{
 
 /* article */
 
+html {
+  scroll-behavior: smooth;
+}
 
 .article-bg {
   background-color: #f5f0e8;
@@ -1533,8 +1536,8 @@ body.dark
 }
 
 .responsive-container h4 {
-  font-size: 1.2rem;
-  line-height: 1.6;
+  font-size: 1.6rem;
+  line-height: 1.8;
   margin: 0;
   white-space: nowrap;
   flex-shrink: 1;
@@ -1572,6 +1575,68 @@ body.dark
     white-space: nowrap; /* خط نشکن */
   }
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 100px; /* چون sticky-top استفاده شده */
+  transition: background-color 0.3s ease;
+}
+
+section.highlight-section {
+  background-color: #f3f6ff;
+  border-radius: 8px;
+}
+
+
+.custom-gap{
+  column-gap: 60px; 
+}
+
+
+
+/* فاصله بین ستون‌ها در ریسپانسیو */
+.custom-gap > * {
+  /* margin-bottom: 2rem; */
+}
+
+
+/* سایه سفارشی */
+.custom-shadow {
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* بخش لیست فعال */
+.highlight-section {
+  background-color: #e7f1ff;
+  border-left: 3px solid #007bff;
+  padding-left: 1rem;
+}
+
+/* تصویر ریسپانسیو */
+.responsive-image {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ظرف واکنش‌گرا برای تصویر و متن */
+.responsive-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* لیست لینک‌ها */
+nav ul li a {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+nav ul li a:hover {
+  color: #0056b3;
+}
+
 
 
 

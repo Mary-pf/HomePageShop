@@ -1,0 +1,87 @@
+import { FiPhone } from "react-icons/fi";
+import { FaHourglassHalf } from "react-icons/fa";
+import NavbarTop from "../../layout/Navbar/NavbarTop";
+
+function Article() {
+  const columns = [
+    // ستون 1
+    <>
+      <p className="fst-italic text-secondary border-start border-3 ps-3 my-3 text-center">
+        اختلالات شخصیت از مهم‌ترین و پیچیده‌ترین مسائل روانشناسی هستند که تأثیر
+        زیادی بر زندگی فرد دارند. تشخیص آن‌ها دشوار است و ممکن است اشتباه شود؛
+        شناخت این چالش‌ها برای درمان مؤثر ضروری است.
+      </p>
+      <section id="section1" tabIndex={-1} className="text-end">
+        <h6 style={{ fontWeight: "bold" }}> - پیچیدگی علائم و تشخیص اشتباه</h6>
+        <p>
+          تشخیص اختلالات شخصیت دشوار است زیرا علائم آن‌ها با دیگر اختلالات روانی
+          مانند افسردگی یا اضطراب هم‌پوشانی دارد.
+        </p>
+      </section>
+    </>,
+    // ستون 2
+    <section id="section1" tabIndex={-1} className="text-end">
+      <p>
+        <strong>مثال:</strong> اختلال شخصیت مرزی ممکن است با افسردگی یا اضطراب
+        اشتباه گرفته شود
+        <br />
+        <strong>راهکار: </strong> آموزش دقیق به روانشناسان و روانپزشکان برای
+        تشخیص درست.
+      </p>
+      <h6 style={{ fontWeight: "bold" }}>- پیش‌داوری‌ها و باورهای نادرست</h6>
+      <p>
+        باور نادرست: اختلالات شخصیت تغییرناپذیرند.
+        <br /> نتیجه این طرز فکر: ناامیدی از درمان و نادیده‌گرفتن نیاز به
+        مداخله.
+        <br /> <strong>راهکار:</strong>آگاهی‌بخشی به جامعه و متخصصان درباره
+        امکان درمان و مدیریت این اختلالات.
+      </p>
+    </section>,
+    // ستون 3
+    <section id="section2" tabIndex={-1} className="text-end">
+      <h6 style={{ fontWeight: "bold" }}> - چشم‌اندازی برای مداخله مؤثر</h6>
+      <p>
+        تشخیص اختلالات شخصیت نه تنها یک گام ضروری در مسیر درمان است، بلکه نقش
+        تعیین‌کننده‌ای در پیشگیری از مشکلات روانی و اجتماعی جدی‌تر ایفا می‌کند.
+        <br />
+        با آموزش دقیق به متخصصان، افزایش آگاهی عمومی، و تغییر نگرش‌های منفی
+        رایج، می‌توان مسیر بهتری برای شناسایی، درمان و بهبود کیفیت زندگی افراد
+        مبتلا فراهم کرد.
+        <br />
+        <strong>یادمان باشد: </strong> اختلالات شخصیت نیز مانند سایر اختلالات
+        روانی، با تشخیص به‌موقع و درمان مناسب، قابل مدیریت و حتی بهبود هستند.
+      </p>
+    </section>,
+  ];
+
+  return (
+    <>
+      {/* <NavbarTop /> */}
+
+      <div className="container py-3">
+        <h5 className="fw-bold mb-4">
+          ضرورت شناسایی اختلالات شخصیت در درمان‌های روانشناختی
+        </h5>
+        <div className="row pt-3">
+          {columns.map((content, i) => (
+            <div className="col-md-4" key={i}>
+              {content}
+            </div>
+          ))}
+        </div>
+        <div className="text-center mt-3">
+          <a
+            href="https://www.braintest.ir"
+            class="site-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            www.braintest.ir
+          </a>
+        </div>
+      </div>
+    </>
+  );
+}
+
+export default Article;
