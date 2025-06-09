@@ -8,20 +8,32 @@ function Header() {
 
   return (
     <div className="text-center py-2 border-bottom">
-      <div className="d-flex justify-content-between px-3">
+      <div className="d-flex justify-content-between align-items-center px-3">
         <a
           href="https://www.braintest.ir"
-          class="site-link"
+          className="site-link"
           target="_blank"
           rel="noopener noreferrer"
         >
           www.braintest.ir
         </a>
 
+        <div>
+          <img
+            src="./assets/Images/logo (2).png"
+            alt="logo"
+            style={{ width: "90px" }}
+          />
+        </div>
+
         <span>{today}</span>
       </div>
+
       <div className="bg-light py-2 my-2">
-        <h6 className="display-4 fw-bold py-5" style={{ fontSize: "30px" }}>
+        <h6
+          className="display-4 fw-bold typewriter py-5"
+          style={{ fontSize: "40px" }}
+        >
           "شخصیت، حلقه گمشده در درمان‌های روانشناختی"
         </h6>
       </div>

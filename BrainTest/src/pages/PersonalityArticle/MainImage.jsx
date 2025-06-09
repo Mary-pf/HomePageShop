@@ -8,9 +8,9 @@ function MainImage() {
           className="img-fluid w-100"
           style={{
             maxHeight: "30rem",
-            opacity: 0.8,
+            // opacity: 0.8,
             display: "block",
-            marginLeft: "auto", // درست اینه
+            marginLeft: "auto",
           }}
         />
 
@@ -41,6 +41,13 @@ function MainImage() {
           >
             - چشم‌اندازی برای مداخله مؤثر
           </a>
+
+          <div style={{ paddingTop: "100px", fontSize: "1.4rem" }}>
+            {/* <p>تاریخ انتشار: ....</p> */}
+            <p>
+              <i className="bi bi-clock"></i> مدت مطالعه: ۴ دقیقه
+            </p>
+          </div>
         </div>
       </div>
 

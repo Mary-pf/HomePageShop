@@ -1,20 +1,22 @@
-function MainImage() {
+import React from "react";
+
+function MainImage({ onScrollTo }) {
   return (
     <>
       <div className="position-relative">
         <img
-          src="./assets/Images/journal3.jpeg"
+          src="./assets/Images/journal7.jpeg"
           alt="..."
           className="img-fluid"
           style={{
+            width: "100%",
             maxHeight: "30rem",
-            opacity: 0.8,
+            // opacity: 0.8,
             display: "block",
-            marginLeft: "auto",
+            marginRight: "auto",
           }}
         />
 
-        {/* تایتل‌ها روی عکس - سمت راست */}
         <div
           className="position-absolute top-50 translate-middle-y d-flex flex-column align-items-start"
           style={{ right: "2rem", gap: "0.5rem" }}
@@ -23,78 +25,36 @@ function MainImage() {
             سفر آموزشی ما از اینجا آغاز می‌شود:
           </div>
 
-          <a
-            href="#section1"
+          <div
             className="fs-6 text-decoration-none hover-underline"
+            style={{ cursor: "pointer" }}
+            onClick={() => onScrollTo("section1")}
           >
             - علائم اصلی اوتیسم
-          </a>
-
-          {/* آیتم با زیرمجموعه */}
-          <div>
-            <a
-              href="#section2"
-              className="fs-6 text-decoration-none hover-underline"
-            >
-              - علت اوتیسم چیست؟
-            </a>
-            <div
-              className="ms-4 d-flex flex-column mt-1"
-              style={{ gap: "0.25rem" }}
-            >
-              <a
-                href="#section2-1"
-                className="pe-4 text-decoration-none hover-underline"
-              >
-                • عوامل ژنتیکی
-              </a>
-              <a
-                href="#section2-2"
-                className="pe-4 text-decoration-none hover-underline"
-              >
-                • عوامل محیطی
-              </a>
-            </div>
           </div>
 
-          <a
-            href="#section3"
+          <div
             className="fs-6 text-decoration-none hover-underline"
+            style={{ cursor: "pointer" }}
+            onClick={() => onScrollTo("section2")}
+          >
+            - علت اوتیسم چیست؟
+          </div>
+
+          <div
+            className="fs-6 text-decoration-none hover-underline"
+            style={{ cursor: "pointer" }}
+            onClick={() => onScrollTo("section3")}
           >
             - چگونه اوتیسم تشخیص داده می‌شود؟
-          </a>
+          </div>
 
-          {/* آیتم با زیرمجموعه */}
-          <div>
-            <a
-              href="#section4"
-              className="fs-6 text-decoration-none hover-underline"
-            >
-              - روش‌های درمان و مدیریت اوتیسم
-            </a>
-            <div
-              className="ms-4 d-flex flex-column mt-1"
-              style={{ gap: "0.25rem" }}
-            >
-              <a
-                href="#section4-1"
-                className="pe-4 text-decoration-none hover-underline"
-              >
-                • رفتاردرمانی
-              </a>
-              <a
-                href="#section4-2"
-                className="pe-4 text-decoration-none hover-underline"
-              >
-                • دارودرمانی
-              </a>
-              <a
-                href="#section4-3"
-                className="pe-4 text-decoration-none hover-underline"
-              >
-                • حمایت آموزشی
-              </a>
-            </div>
+          <div
+            className="fs-6 text-decoration-none hover-underline"
+            style={{ cursor: "pointer" }}
+            onClick={() => onScrollTo("section4")}
+          >
+            - روش‌های درمان و مدیریت اوتیسم
           </div>
         </div>
       </div>

@@ -8,7 +8,7 @@ function MainImage() {
           className="img-fluid"
           style={{
             maxHeight: "30rem",
-            opacity: 0.8,
+            // opacity: 0.8,
             display: "block",
             marginLeft: "auto", // درست اینه
           }}

@@ -21,8 +21,8 @@ function Header() {
         <span>{today}</span>
       </div>
       <div className="bg-light py-2 my-2">
-        <h1 className="display-4 fw-bold py-5">
-        " همکاری استراتژیک با روانشناسان"
+        <h1 className="display-4 fw-bold py-5 typewriter">
+          " همکاری استراتژیک با روانشناسان"
         </h1>
       </div>
     </div>

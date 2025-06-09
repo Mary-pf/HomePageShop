@@ -21,7 +21,10 @@ function Header() {
         <span>{today}</span>
       </div>
       <div className="bg-light py-2 my-2">
-        <h6 className="display-4 fw-bold py-5" style={{fontSize: "40px"}}>
+        <h6
+          className="display-4 fw-bold typewriter py-5"
+          style={{ fontSize: "40px" }}
+        >
           "سبک‌های فرزندپروری و تأثیر آن بر شخصیت کودک"
         </h6>
       </div>

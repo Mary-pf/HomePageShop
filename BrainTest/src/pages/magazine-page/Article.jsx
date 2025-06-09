@@ -44,14 +44,16 @@ function Article() {
       <h6 style={{ fontWeight: "bold" }}>
         - همکاری ویژه و استثنایی با BRAINTEST!
       </h6>
-      <p>به دنبال جهش در حرفه‌تان هستید؟ این همکاری، سکوی پرتاب شماست!</p>
-      <p>
+      <p className="border-end border-3 pe-4">
+        به دنبال جهش در حرفه‌تان هستید؟ این همکاری، سکوی پرتاب شماست!
+      </p>
+      <p className="border-end border-3 pe-4">
         برای اطلاعات و آشنایی با شرایط، همین حالا تماس بگیرید:
         <br />
         <FiPhone style={{ verticalAlign: "middle", marginRight: "5px" }} />
         ۰۲۱-۹۱۰۱۲۸۱۶
       </p>
-      <p>
+      <p className="border-end border-3 pe-4">
         <FaHourglassHalf
           style={{ verticalAlign: "middle", marginRight: "5px" }}
         />

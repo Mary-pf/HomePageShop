@@ -6,7 +6,9 @@ function MainImage() {
           src="./assets/Images/journal2.jpeg"
           alt="..."
           className="img-fluid w-100"
-          style={{ maxHeight: "28rem", opacity: 0.8 }}
+          style={{ maxHeight: "28rem", 
+            // opacity: 0.8
+           }}
         />
 
         {/* تایتل‌های روی عکس - کنار راست تصویر */}

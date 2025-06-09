@@ -40,7 +40,7 @@ function Article() {
     // ستون 3
     <section id="section2" tabIndex={-1} className="text-end">
       <h6 style={{ fontWeight: "bold" }}> - چشم‌اندازی برای مداخله مؤثر</h6>
-      <p>
+      <p className="border-end border-3 pe-4">
         تشخیص اختلالات شخصیت نه تنها یک گام ضروری در مسیر درمان است، بلکه نقش
         تعیین‌کننده‌ای در پیشگیری از مشکلات روانی و اجتماعی جدی‌تر ایفا می‌کند.
         <br />
@@ -69,16 +69,18 @@ function Article() {
             </div>
           ))}
         </div>
-        <div className="text-center mt-3">
-          <a
-            href="https://www.braintest.ir"
-            class="site-link"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            www.braintest.ir
-          </a>
-        </div>
+        <div className="d-flex justify-content-between align-items-center px-3 text-center mt-3">
+          <p>تاریخ انتشار : ... </p>
+            <a
+              href="https://www.braintest.ir"
+              className="site-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              www.braintest.ir
+            </a>
+          </div>
+        
       </div>
     </>
   );

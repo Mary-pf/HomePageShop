@@ -53,7 +53,7 @@ function Article() {
         محیط: تجربه خشونت، بی‌توجهی، فقر یا سوء استفاده
       </p>
       <h6 style={{ fontWeight: "bold" }}>- مراقبت‌های فردی در کنار درمان</h6>
-      <p>
+      <p className="border-end border-3 pe-4">
         چند اقدام ساده اما مؤثر: <br />
         ورزش منظم
         <br /> خواب کافی

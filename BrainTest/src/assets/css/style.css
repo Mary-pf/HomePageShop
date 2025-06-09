@@ -101,6 +101,12 @@ body {
   pointer-events: none;
 }
 
+.dropdown-menu {
+  transition: none !important;
+  animation: none !important;
+}
+
+
 @media (max-width: 600px) {
   .centered-text {
     display: none;
@@ -1182,7 +1188,7 @@ body.light {
 
 /* حالت تاریک */
 body.dark {
-  background-color: #28383b;
+  background-color: #28383b !important;
   color: white;
 }
 
@@ -1230,7 +1236,7 @@ body.dark footer {
 }
 
 body.dark .bg {
-  background-color: var(--clr-grey);
+  background-color: var(--clr-grey) !important; 
 }
 
 body.dark .timeline {
@@ -1633,9 +1639,23 @@ nav ul li a {
   cursor: pointer;
   transition: color 0.3s ease;
 }
+
 nav ul li a:hover {
   color: #0056b3;
 }
+
+@keyframes spinZ {
+  0% {
+    transform: translateY(-50%) rotateZ(0deg) scale(1);
+  }
+  50% {
+    transform: translateY(-50%) rotateZ(180deg) scale(1.2);
+  }
+  100% {
+    transform: translateY(-50%) rotateZ(360deg) scale(1);
+  }
+}
+
 
 
 

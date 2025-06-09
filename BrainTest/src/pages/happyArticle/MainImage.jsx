@@ -3,14 +3,15 @@ function MainImage() {
     <>
       <div className="position-relative">
         <img
-          src="./assets/Images/journal3.jpeg"
+          src="./assets/Images/journal9.jpeg"
           alt="..."
           className="img-fluid"
           style={{
+            width: "100rem",
             maxHeight: "30rem",
-            opacity: 0.8,
+            // opacity: 0.8,
             display: "block",
-            marginLeft: "auto", // درست اینه
+            marginRight: "auto",
           }}
         />
 

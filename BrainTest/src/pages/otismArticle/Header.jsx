@@ -21,7 +21,10 @@ function Header() {
         <span>{today}</span>
       </div>
       <div className="bg-light py-2 my-2">
-        <h6 className="display-4 fw-bold py-5" style={{ fontSize: "30px" }}>
+        <h6
+          className="display-4 fw-bold typewriter py-5"
+          style={{ fontSize: "30px" }}
+        >
           "اوتیسم، نه یک بیماری؛ بلکه نگاهی دیگر به جهان!"
         </h6>
       </div>
