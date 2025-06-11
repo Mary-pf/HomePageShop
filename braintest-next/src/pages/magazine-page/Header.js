@@ -1,0 +1,32 @@
+import dayjs from "dayjs";
+import jalaliday from "jalaliday";
+
+dayjs.extend(jalaliday);
+
+function Header() {
+  const today = dayjs().calendar("jalali").locale("fa").format("D MMMM YYYY");
+
+  return (
+    <div className="text-center py-2 border-bottom">
+      <div className="d-flex justify-content-between px-3">
+        <a
+          href="https://www.braintest.ir"
+          class="site-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          www.braintest.ir
+        </a>
+
+        <span>{today}</span>
+      </div>
+      <div className="bg-light py-2 my-2">
+        <h1 className="display-4 fw-bold py-5 typewriter">
+          " همکاری استراتژیک با روانشناسان"
+        </h1>
+      </div>
+    </div>
+  );
+}
+
+export default Header;
