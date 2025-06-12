@@ -1,7 +1,8 @@
 import { Form, Formik } from "formik";
 import * as yup from "yup";
 import FormikControl from "./FormikComponents/FormikControl";
-import { Link } from "react-router-dom";
+import Link from "next/link";
+// import { Link } from "react-router-dom";
 
 const initialvalues = {
   user_name: "",

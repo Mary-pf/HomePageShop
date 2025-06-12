@@ -1,6 +1,8 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import Link from "next/link";
+
 
 const MindTest = () => {
   const [isDarkMode, setIsDarkMode] = useState(false);
@@ -42,7 +44,11 @@ const MindTest = () => {
               بهبود وضعیت روانی و شناختی افراد ارائه دهند. هدف ما ارتقای کیفیت
               زندگی افراد از طریق شناخت عمیق‌تر از خود و رشد فردی است.
             </p>
-            <button className="btn btn-primary mt-2">شروع سفر ذهنی من</button>
+            <Link href="/CognitiveMap" passHref>
+            <button className="btn btn-primary mt-2">
+              شروع سفر  ذهنی من
+            </button>
+            </Link>
           </div>
         </div>
       </div>

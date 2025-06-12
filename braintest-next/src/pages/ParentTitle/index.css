@@ -33,5 +33,9 @@
   .hover-underline:hover {
     text-decoration: underline;
   }
+
+  .hover-underline{
+    color: #333 !important;
+  }
   
   

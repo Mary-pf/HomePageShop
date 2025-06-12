@@ -3,7 +3,7 @@ function MainImage() {
     <>
       <div className="position-relative">
         <img
-          src="./assets//journal2.jpeg"
+          src="/assets/Images/journal2.jpeg"
           alt="..."
           className="img-fluid w-100"
           style={{ maxHeight: "28rem", 
@@ -24,7 +24,7 @@ function MainImage() {
           {/* لینک‌های زیرمجموعه */}
           <a
             href="#section1"
-            className="fs-6 text-decoration-none hover-underline"
+            className="fs-6 text-decoration-none hover-underline text-dark"
           >
             - سبک‌های فرزندپروری در یک نگاه
           </a>

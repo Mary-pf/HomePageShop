@@ -1,5 +1,5 @@
-import NavbarTop from "../layout/Navbar/NavbarTop";
-import NavbarBottom from "../layout/Navbar/NavbarBottom";
+import NavbarTop from "@/layout/Navbar/NavbarTop";
+import NavbarBottom from "@/layout/Navbar/NavbarBottom";
 
 const Header = () => {
   return (

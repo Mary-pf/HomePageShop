@@ -8,10 +8,30 @@ function Header() {
 
   return (
     <div className="text-center py-2 border-bottom">
+      <div className="d-flex justify-content-between align-items-center px-3">
+        <a
+          href="https://www.braintest.ir"
+          className="site-link text-decoration-none"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          www.braintest.ir
+        </a>
+
+        <div>
+          <img
+            src="/assets/Images/logo (2).png"
+            alt="logo"
+            style={{ width: "90px" }}
+          />
+        </div>
+
+        <span>{today}</span>
+      </div>
       <div className="d-flex justify-content-between px-3">
         <a
           href="https://www.braintest.ir"
-          class="site-link"
+          class="site-link  text-decoration-none"
           target="_blank"
           rel="noopener noreferrer"
         >

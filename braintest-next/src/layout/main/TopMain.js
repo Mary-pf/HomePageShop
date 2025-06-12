@@ -2,8 +2,16 @@
 "use client";
 import { useState } from "react";
 import SearchBox from "./SearchBox";
+import Link from "next/link";
 
 const TopMain = () => {
+  const handleClick = (e) => {
+    e.preventDefault();
+    const element = document.getElementById("start-section");
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+    }
   const [isDark, setIsDark] = useState(false);
 
   return (
@@ -20,7 +28,18 @@ const TopMain = () => {
               شناختی روشن از وضعیت فعلی و مسیر بهبود شکل گیرد. همه‌جا، همیشه و
               به‌سادگی در دسترس.
             </p>
-            <button className="etc btn mt-4">از کجا شروع کنم</button>
+            
+
+            <Link
+              href="#start-section"
+              className="etc btn mt-4"
+              style={{ cursor: "pointer" }}
+              onClick={handleClick}
+            >
+              از کجا شروع کنم
+            </Link>
+
+
           </div>
 
           <div className="center-container">

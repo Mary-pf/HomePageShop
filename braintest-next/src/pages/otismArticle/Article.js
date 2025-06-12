@@ -1,6 +1,6 @@
 import { FiPhone } from "react-icons/fi";
 import { FaHourglassHalf } from "react-icons/fa";
-import NavbarTop from "../../layout/Navbar/NavbarTop";
+import NavbarTop from "@/layout/Navbar/NavbarTop";
 
 function Article() {
   const columns = [
@@ -81,16 +81,17 @@ function Article() {
             </div>
           ))}
         </div>
-        <div className="text-center mt-3">
-          <a
-            href="https://www.braintest.ir"
-            class="site-link"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            www.braintest.ir
-          </a>
-        </div>
+        <div className="d-flex justify-content-between align-items-center px-3 text-center mt-3">
+          <p>تاریخ انتشار : ... </p>
+            <a
+              href="https://www.braintest.ir"
+              className="site-link  text-decoration-none"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              www.braintest.ir
+            </a>
+          </div>
       </div>
     </>
   );

@@ -38,6 +38,7 @@ body {
 }
 
 
+
 /* html, body {
   max-width: 100vw;
   overflow-x: hidden;
@@ -251,11 +252,16 @@ body {
 }
 
 
+
 .center-container {
   margin: 60px 0;
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+a .text-decoration-none {
+  color: #333;
 }
 
 
@@ -1685,6 +1691,68 @@ nav ul li a:hover {
   }
 }
 
+.text-decoration-none{
+  color: #333;
+}
+
+
+/*  */
+/*  */
+
+
+@media(max-width: 576px) {
+  .card-e{
+    width: 92vw !important;
+  }
+}
+
+
+/* cardPage */
+
+.card-title {
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 0.95rem;
+}
+
+.card .btn {
+  min-width: 36px;
+  text-align: center;
+}
+
+.card img {
+  object-fit: cover;
+  max-height: 100px;
+}
+
+/*  */
+
+.text-col{
+  color: var(--clr-primary-3) !important;
+}
+
+.bg-col{
+  background: linear-gradient(90deg, #2c3e50 0%, #425a72 48%, #84a98c);
+  border: none;
+  color: white !important;
+  font-weight: bold;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  line-height: 6rem;
+  align-items: center;
+}
+
+
+.card-e {
+  min-height: 240px;
+  border-radius: 10px;
+}
+
+.card-w{
+  width: 200px !important;
+}
 
 
 

@@ -1,10 +1,12 @@
 "use client";
+
 import InitScripts from '../components/InitScripts';
 import "./globals.css";
 
 import { Provider } from "react-redux";
 import { store } from "../redux/store";
 
+import { CartProvider } from "../context/CartContext"; // مسیر دقیق نسبت به پروژه شما
 
 export default function RootLayout({ children }) {
   return (
@@ -33,13 +35,14 @@ export default function RootLayout({ children }) {
         />
         <link rel="icon" type="image/svg+xml" href="/vite.svg" />
 
-         <link rel="stylesheet" href="/auth/css/main.css" />
+        <link rel="stylesheet" href="/auth/css/main.css" />
         <link rel="stylesheet" href="/auth/css/util.css" />
       </head>
       <body>
- 
-<Provider store={store}>
-          {children}
+        <Provider store={store}>
+          <CartProvider>
+            {children}
+          </CartProvider>
         </Provider>
         <InitScripts />
       </body>

@@ -1,8 +1,8 @@
 import "bootstrap/dist/css/bootstrap.min.css";
-import "../pages/magazine-page/index.css";
-import Header from "../pages/adhd/Header";
-import MainImage from "../pages/adhd/MainImage";
-import Article from "../pages/adhd/page";
+import "@/pages/magazine-page/index.css";
+import Header from "@/pages/adhd/Header";
+import MainImage from "@/pages/adhd/MainImage";
+import Article from "@/pages/adhd/page";
 
 const ADHDArticle = () => {
   return (

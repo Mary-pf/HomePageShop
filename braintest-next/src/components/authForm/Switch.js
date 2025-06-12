@@ -1,5 +1,5 @@
 import { Formik, Form } from "formik";
-import Switch from "../components/Switch";
+import Switch from "@/components/authForm/Switch";
 
 export default function Home() {
   return (

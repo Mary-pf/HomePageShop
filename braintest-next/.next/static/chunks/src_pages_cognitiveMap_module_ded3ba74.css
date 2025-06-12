@@ -1,0 +1,614 @@
+/* [project]/src/pages/cognitiveMap.module.css [client] (css) */
+.cognitiveMap-module__SLv6lq__translate-sidebar {
+  transform: translateX(100%);
+}
+
+.cognitiveMap-module__SLv6lq__translate-none {
+  transform: translateX(0);
+}
+
+.cognitiveMap-module__SLv6lq__card-title {
+  font-weight: 600;
+}
+
+.cognitiveMap-module__SLv6lq__card-text {
+  font-size: .95rem;
+}
+
+.cognitiveMap-module__SLv6lq__card .cognitiveMap-module__SLv6lq__btn {
+  text-align: center;
+  min-width: 36px;
+}
+
+.cognitiveMap-module__SLv6lq__card img {
+  object-fit: cover;
+  max-height: 100px;
+}
+
+.cognitiveMap-module__SLv6lq__text-col {
+  color: var(--clr-primary-3) !important;
+}
+
+.cognitiveMap-module__SLv6lq__bg-col {
+  background: linear-gradient(90deg, #2c3e50 0%, #425a72 48%, #84a98c);
+  border: none;
+  border-radius: 10px;
+  align-items: center;
+  font-weight: bold;
+  line-height: 6rem;
+  transition: all .3s;
+  color: #fff !important;
+}
+
+.cognitiveMap-module__SLv6lq__card-e {
+  border-radius: 10px;
+  min-height: 240px;
+}
+
+.cognitiveMap-module__SLv6lq__card-w {
+  width: 200px !important;
+}
+
+.cognitiveMap-module__SLv6lq__btn-primary {
+  background-color: var(--clr-primary-4);
+  border: var(--clr-primary-4);
+  padding: 5px 0;
+}
+
+.cognitiveMap-module__SLv6lq__btn-primary:hover {
+  background-color: var(--clr-primary-3);
+  border: var(--clr-primary-3);
+  opacity: .9;
+}
+
+.cognitiveMap-module__SLv6lq__notif-badge {
+  color: #fff;
+  user-select: none;
+  pointer-events: none;
+  background-color: #c5172e;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 2px;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  box-shadow: 0 0 2px #0003;
+}
+
+.cognitiveMap-module__SLv6lq__logo {
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  display: flex;
+}
+
+.cognitiveMap-module__SLv6lq__logo-pic {
+  width: 10vw;
+}
+
+.cognitiveMap-module__SLv6lq__tab-item:hover {
+  background-color: var(--clr-primary-4);
+  color: var(--clr-white);
+}
+
+.cognitiveMap-module__SLv6lq__active-tab {
+  border: 2px solid var(--clr-primary-3);
+  z-index: 2;
+  border-bottom: none;
+  font-weight: bold;
+  position: relative;
+  top: -5px;
+  background-color: var(--clr-primary-5) !important;
+  border-radius: 10px 10px 0 0 !important;
+}
+
+body.cognitiveMap-module__SLv6lq__dark .cognitiveMap-module__SLv6lq__tab-item.cognitiveMap-module__SLv6lq__active-tab {
+  border-color: var(--clr-grey-1) !important;
+  color: #2c3e50 !important;
+  background-color: #fef8f6 !important;
+  border-bottom-right-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+}
+
+body.cognitiveMap-module__SLv6lq__dark .cognitiveMap-module__SLv6lq__tab-item {
+  color: var(--clr-white) !important;
+}
+
+body.cognitiveMap-module__SLv6lq__dark .cognitiveMap-module__SLv6lq__tab-item:hover {
+  color: var(--clr-white);
+  background-color: var(--clr-grey-2) !important;
+}
+
+body.cognitiveMap-module__SLv6lq__dark .cognitiveMap-module__SLv6lq__sticky-top-tabs {
+  background-color: #2c3e50 !important;
+}
+
+bady.cognitiveMap-module__SLv6lq__dark ticky-top-tabs {
+  width: 100vw !important;
+}
+
+.cognitiveMap-module__SLv6lq__tab-content-full {
+  background-color: #fff;
+  border: 2px solid #dee2e6;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  width: 100%;
+  max-width: 100%;
+  padding: 30px 20px;
+  box-shadow: 0 4px 8px #0000000d;
+}
+
+@media (width <= 768px) {
+  .cognitiveMap-module__SLv6lq__tab-item {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .cognitiveMap-module__SLv6lq__tab-content-full {
+    padding: 20px 10px;
+  }
+}
+
+.cognitiveMap-module__SLv6lq__btn-gradient {
+  color: #fff;
+  background: linear-gradient(90deg, #2c3e50 0%, #425a72 48%, #84a98c);
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  transition: all .3s;
+}
+
+.cognitiveMap-module__SLv6lq__btn-gradient:hover {
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px #0006;
+}
+
+.cognitiveMap-module__SLv6lq__text-gradient {
+  background: #333;
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+}
+
+.cognitiveMap-module__SLv6lq__bg-color {
+  background-color: #f6efec !important;
+}
+
+.cognitiveMap-module__SLv6lq__text1 {
+  text-shadow: 0 10px 6px #0006;
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+  font-size: 1.4rem;
+}
+
+.cognitiveMap-module__SLv6lq__list-group {
+  background-color: none;
+}
+
+.cognitiveMap-module__SLv6lq__list-group-item {
+  background: none;
+}
+
+.cognitiveMap-module__SLv6lq__border-custom {
+  border-color: var(--clr-primary-3) !important;
+}
+
+.cognitiveMap-module__SLv6lq__bg-custom {
+  background-color: var(--clr-primary-5);
+}
+
+body.cognitiveMap-module__SLv6lq__dark .cognitiveMap-module__SLv6lq__bg-custom {
+  background-color: #50677a;
+}
+
+body.cognitiveMap-module__SLv6lq__dark .cognitiveMap-module__SLv6lq__btn-primary {
+  background: var(--clr-grey-1);
+}
+
+body.cognitiveMap-module__SLv6lq__dark .cognitiveMap-module__SLv6lq__btn-outline {
+  border-color: var(--clr-grey-2);
+}
+
+.cognitiveMap-module__SLv6lq__btn-outline {
+  border-color: var(--clr-primary-3);
+  background-color: var(--clr-white);
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__wallet-recharge-wrapper {
+  background: linear-gradient(135deg, #f0f4ff, #d9e4ff);
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__wallet-recharge {
+  color: #333;
+  user-select: none;
+  background: #fff;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  padding: 30px 40px;
+  font-family: Vazir, sans-serif;
+  box-shadow: 0 8px 24px #0000001f;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__wallet-recharge h2 {
+  color: #1e2a78;
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__wallet-balance-box {
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__txt-size {
+  font-size: 10px !important;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__amount-selection label, .cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__payment-methods label {
+  color: #1e2a78;
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  display: block;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__amount-selection .cognitiveMap-module__SLv6lq__btn {
+  border-radius: 8px;
+  min-width: 110px;
+  font-size: 8px;
+  font-weight: 600;
+  transition: all .25s;
+  box-shadow: 0 3px 6px #0000001a;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__amount-selection .cognitiveMap-module__SLv6lq__btn:hover {
+  color: #fff;
+  background-color: #1e2a78;
+  box-shadow: 0 6px 12px #1e2a7866;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__amount-selection .cognitiveMap-module__SLv6lq__btn.cognitiveMap-module__SLv6lq__active {
+  color: #fff;
+  background-color: #1e2a78;
+  box-shadow: 0 6px 14px #1e2a78b3;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__amount-selection input.cognitiveMap-module__SLv6lq__form-control {
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 15px;
+  transition: border-color .3s;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__amount-selection input.cognitiveMap-module__SLv6lq__form-control:focus {
+  border-color: #1e2a78;
+  outline: none;
+  box-shadow: 0 0 6px #1e2a7866;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__payment-methods .cognitiveMap-module__SLv6lq__payment-card {
+  cursor: pointer;
+  user-select: none;
+  color: #444;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all .3s;
+  display: flex;
+  box-shadow: 0 3px 6px #0000000d;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__payment-methods .cognitiveMap-module__SLv6lq__payment-card:hover {
+  color: #1e2a78;
+  border-color: #1e2a78;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px #1e2a784d;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__payment-methods .cognitiveMap-module__SLv6lq__payment-card.cognitiveMap-module__SLv6lq__selected {
+  border-color: var(--selected-color);
+  box-shadow: 0 10px 25px var(--selected-color-shadow);
+  color: var(--selected-color);
+  font-weight: 700;
+  transform: translateY(-6px);
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__payment-methods .cognitiveMap-module__SLv6lq__payment-card img {
+  filter: drop-shadow(0 0 .5px #0000001a);
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__summary-box {
+  color: #1e2a78;
+  background: #f7f9ff;
+  border: 1.5px solid #dde4ff;
+  border-radius: 12px;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  padding: 20px 30px;
+  font-size: 17px;
+  font-weight: 600;
+  display: flex;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__summary-box div {
+  margin-bottom: 6px;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__summary-box .cognitiveMap-module__SLv6lq__fs-4 {
+  color: #0a1c8f;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__summary-box button {
+  color: #fff;
+  cursor: pointer;
+  user-select: none;
+  background-color: #1e2a78;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 25px;
+  font-size: 17px;
+  transition: background-color .3s;
+  box-shadow: 0 5px 15px #1e2a7880;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__summary-box button:hover:not(:disabled) {
+  background-color: #15215a;
+  box-shadow: 0 6px 20px #15215ab3;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__summary-box button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__alert {
+  text-align: center;
+  user-select: none;
+  border-radius: 10px;
+  margin-top: 25px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__alert-success {
+  color: #27ae60;
+  background-color: #d9f7e0;
+  border: 1.5px solid #27ae60;
+}
+
+.cognitiveMap-module__SLv6lq__Wallet .cognitiveMap-module__SLv6lq__alert-danger {
+  color: #e74c3c;
+  background-color: #fdecea;
+  border: 1.5px solid #e74c3c;
+}
+
+.cognitiveMap-module__SLv6lq__user-settings {
+  direction: rtl;
+}
+
+.cognitiveMap-module__SLv6lq__user-settings-card {
+  border: none;
+  max-width: 400px;
+}
+
+.cognitiveMap-module__SLv6lq__username-display span {
+  font-size: .6rem;
+}
+
+.cognitiveMap-module__SLv6lq__edit-icon-btn {
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  padding: 4px 10px;
+  font-size: .8rem;
+  transition: all .2s ease-in-out;
+  display: flex;
+}
+
+.cognitiveMap-module__SLv6lq__edit {
+  background-color: none;
+}
+
+.cognitiveMap-module__SLv6lq__edit-icon-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.cognitiveMap-module__SLv6lq__readonly-input {
+  color: #555;
+  background-color: #f9f9f9;
+  font-weight: 400;
+}
+
+.cognitiveMap-module__SLv6lq__form-control {
+  padding: .375rem .75rem;
+  font-size: .86rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.cognitiveMap-module__SLv6lq__label-input {
+  font-size: 16px;
+}
+
+.cognitiveMap-module__SLv6lq__btn-rounded {
+  padding: 1px 8px;
+  box-shadow: 0 10px 6px #0000001a;
+  border-radius: 6px !important;
+}
+
+.cognitiveMap-module__SLv6lq__username-container {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+
+@media (width <= 767px) {
+  .cognitiveMap-module__SLv6lq__username-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cognitiveMap-module__SLv6lq__username-container button {
+    margin-top: .5rem;
+  }
+}
+
+.cognitiveMap-module__SLv6lq__chat-container {
+  max-width: 600px;
+  margin: auto;
+}
+
+.cognitiveMap-module__SLv6lq__chat-box {
+  flex-direction: column;
+  height: 500px;
+  display: flex;
+}
+
+.cognitiveMap-module__SLv6lq__chat-messages {
+  flex: 1;
+  justify-content: end;
+  padding: .5rem;
+  display: flex;
+  overflow-y: auto;
+}
+
+.cognitiveMap-module__SLv6lq__message {
+  word-wrap: break-word;
+  border-radius: 20px;
+  max-width: 75%;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+}
+
+.cognitiveMap-module__SLv6lq__user-message {
+  color: #fff;
+  text-align: right;
+  background-color: #007bff;
+  margin-left: auto;
+}
+
+.cognitiveMap-module__SLv6lq__bot-message {
+  color: #333;
+  background-color: #f1f1f1;
+  justify-content: end;
+  display: flex;
+}
+
+@media (width <= 576px) {
+  .cognitiveMap-module__SLv6lq__card-e {
+    width: 92vw !important;
+  }
+}
+
+.cognitiveMap-module__SLv6lq__whatsapp-float {
+  z-index: 1000;
+  cursor: pointer;
+  transition: transform .3s;
+  position: fixed;
+  bottom: 38px;
+  left: 35px;
+}
+
+.cognitiveMap-module__SLv6lq__whatsapp-float:hover {
+  transform: scale(1.1);
+}
+
+.cognitiveMap-module__SLv6lq__whatsapp-float img {
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+}
+
+body.cognitiveMap-module__SLv6lq__dark .cognitiveMap-module__SLv6lq__whatsapp-float {
+  background-color: var(--clr-white);
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  padding: 8px;
+  display: flex;
+}
+
+body.cognitiveMap-module__SLv6lq__dark .cognitiveMap-module__SLv6lq__whatsapp-float img {
+  z-index: 1;
+  width: 30px;
+  height: 30px;
+}
+
+.cognitiveMap-module__SLv6lq__swal2-popup {
+  color: #212529 !important;
+  background-color: #fff !important;
+  border: 1px solid #dee2e6 !important;
+}
+
+.cognitiveMap-module__SLv6lq__swal2-title {
+  color: #212529;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.cognitiveMap-module__SLv6lq__swal2-html-container {
+  color: #6c757d;
+  font-size: .95rem;
+}
+
+.cognitiveMap-module__SLv6lq__swal2-confirm {
+  padding: .375rem .75rem;
+  font-size: .875rem;
+  background-color: #0d6efd !important;
+}
+
+.cognitiveMap-module__SLv6lq__swal2-cancel {
+  padding: .375rem .75rem;
+  font-size: .875rem;
+  color: #212529 !important;
+  background-color: #f8f9fa !important;
+  border: 1px solid #ced4da !important;
+}
+
+.cognitiveMap-module__SLv6lq__tab-item {
+  cursor: pointer;
+  color: #333;
+  cursor: pointer;
+  border-bottom: 2px solid #0000;
+  border-radius: 8px 8px 0 0;
+  transition: all .3s;
+  position: relative;
+}
+
+.cognitiveMap-module__SLv6lq__sticky-top-tabs {
+  background-color: #fef8f6 !important;
+  padding-top: 20px !important;
+  padding-bottom: 30px !important;
+}
+
+
+/*# sourceMappingURL=src_pages_cognitiveMap_module_ded3ba74.css.map*/

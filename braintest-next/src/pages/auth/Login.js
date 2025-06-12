@@ -1,9 +1,9 @@
 import React from "react";
 import { FastField, Form, Formik } from "formik";
 import * as Yup from "yup";
-import AuthFormikControl from "../../components/authForm/AuthFormikControl";
+import AuthFormikControl from "@/components/authForm/AuthFormikControl";
 import axios from "axios";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 const initialValues = {
   phone: "",

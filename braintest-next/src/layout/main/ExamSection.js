@@ -16,7 +16,7 @@ const exams = [
 
 const ExamSection = () => {
   return (
-    <section className="exam">
+    <section className="exam" id="start-section" >
       <div className="container py-5" style={{ marginRight: 0 }}>
         <div className="d-flex justify-content-between mb-1 ms-3">
           <div className="d-flex items-center align-self-start">
@@ -50,7 +50,7 @@ const ExamSection = () => {
                 <h5 className="mt-3">{exam.title}</h5>
                 <p className="text-muted my-2">{exam.desc}</p>
                 <Link href="#" className="btn btn-outline btn-sm">
-                  شروع آزمون
+                  ورود به پنل
                 </Link>
               </div>
             </div>

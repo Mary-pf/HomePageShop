@@ -1,5 +1,5 @@
 import { useSelector, useDispatch } from "react-redux";
-import { toggleTheme } from "../../redux/themeSlice.js";
+import { toggleTheme } from "@/redux/themeSlice.js";
 import Link from "next/link";
 
 const SunIcon = () => (

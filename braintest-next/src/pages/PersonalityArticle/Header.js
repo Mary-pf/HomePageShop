@@ -11,7 +11,7 @@ function Header() {
       <div className="d-flex justify-content-between align-items-center px-3">
         <a
           href="https://www.braintest.ir"
-          className="site-link"
+          className="site-link text-decoration-none"
           target="_blank"
           rel="noopener noreferrer"
         >

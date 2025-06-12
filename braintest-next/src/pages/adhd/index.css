@@ -23,4 +23,8 @@
     from, to { border-color: transparent }
     50% { border-color: black; }
   }
+
+  .hover-underline{
+    color: #333 !important;
+  }
   

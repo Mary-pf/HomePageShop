@@ -29,9 +29,9 @@ const Footer = () => {
                     </Link>
                   </li>
                   <li className="mt-2">
-                    <Link href="#" passHref className="footer-link no-underline">
+                    {/* <Link href="#" passHref className="footer-link no-underline">
                     ارتباط با ما
-                    </Link>
+                    </Link> */}
                   </li>
                 </ul>
               </div>

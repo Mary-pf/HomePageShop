@@ -1,6 +1,6 @@
 import { FiPhone } from "react-icons/fi";
 import { FaHourglassHalf } from "react-icons/fa";
-import NavbarTop from "../../layout/Navbar/NavbarTop";
+import NavbarTop from "@/layout/Navbar/NavbarTop";
 
 function Article() {
   const columns = [
@@ -73,7 +73,7 @@ function Article() {
           <p>تاریخ انتشار : ... </p>
             <a
               href="https://www.braintest.ir"
-              className="site-link"
+              className="site-link  text-decoration-none"
               target="_blank"
               rel="noopener noreferrer"
             >

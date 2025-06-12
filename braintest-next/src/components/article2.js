@@ -1,8 +1,8 @@
 import "bootstrap/dist/css/bootstrap.min.css";
-import "../pages/magazine-page/index.css";
-import Header from "../pages/articleLove/Header";
-import MainImage from "../pages/articleLove/MainImage";
-import Article from "../pages/articleLove/page";
+import "@/pages/magazine-page/index.css";
+import Header from "@/pages/articleLove/Header";
+import MainImage from "@/pages/articleLove/MainImage";
+import Article from "@/pages/articleLove/page";
 
 const Article2 = () => {
   return (
