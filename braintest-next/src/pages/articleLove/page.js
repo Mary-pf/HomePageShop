@@ -1,6 +1,7 @@
 import { FiPhone } from "react-icons/fi";
 import { FaHourglassHalf } from "react-icons/fa";
-import NavbarTop from "@/layout/Navbar/NavbarTop";
+import NavbarTop from "../../layout/Navbar/NavbarTop";
+import Link from "next/link";
 
 function Article() {
   const columns = [
@@ -13,7 +14,7 @@ function Article() {
         بررسی کرده‌اند.
       </p>
       <section id="section1" tabIndex={-1} className="text-end ps-4">
-        <h6 style={{ fontWeight: "bold" }}>
+        <h6 style={{ fontWeight: "bold" }} className="mb-2">
           - عشق در مغز: نگاهی به رویکرد زیستی
         </h6>
         <p>
@@ -25,18 +26,20 @@ function Article() {
           تجربه‌ای لذت‌بخش تبدیل می‌کند. <br /> <strong>سروتونین</strong> به
           تعادل عاطفی در رابطه کمک می‌کند.
         </p>
-      </section>
-    </>,
-    // ستون 2
-    <section id="section1" tabIndex={-1} className="text-end">
-      <h6 style={{ fontWeight: "bold" }}>- عشق آموختنی است: دیدگاه رفتاری</h6>
+
+        <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">- عشق آموختنی است: دیدگاه رفتاری</h6>
       <p>
         در این دیدگاه، عشق نتیجه پاداش‌ها و تقویت‌های رفتاری مثبت در یک رابطه
         است. محبت، توجه، و رفتارهای حمایتی باعث شکل‌گیری و پایداری عشق می‌شوند.
         به بیان ساده‌تر، عشق را می‌توان یاد گرفت و پرورش داد.
       </p>
+      </section>
+    </>,
+    // ستون 2
+    <section id="section1" tabIndex={-1} className="text-end">
+      
 
-      <h6 style={{ fontWeight: "bold" }}>
+      <h6 style={{ fontWeight: "bold" }} className="mb-2">
         - مثلث عشق استرنبرگ: ترکیب صمیمیت، شهوت و تعهد
       </h6>
 
@@ -52,18 +55,22 @@ function Article() {
         <strong>عشق خالی</strong> (فقط تعهد) <br />
         <strong>عشق همنشینی</strong> (صمیمیت + تعهد) <br />
       </p>
-    </section>,
-    // ستون 3
-    <section id="section2" tabIndex={-1} className="text-end">
-      <h6 style={{ fontWeight: "bold" }}>
+
+       <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">
         - شناخت بهتر عشق: تست‌های روانشناسی
       </h6>
-      <p className="border-end border-3 pe-4">
+       <p className="border-end border-3">
         برای درک بهتر احساسات و روابط عاشقانه، تست‌های روان‌شناسی متعددی طراحی
         شده‌اند: <br />
         <strong>تست مثلث عشق استرنبرگ: </strong> سنجش میزان صمیمیت، شهوت و تعهد
         در رابطه
-        <br />
+        </p>
+    </section>,
+    // ستون 3
+    <section id="section2" tabIndex={-1} className="text-end">
+     
+    <p className="border-end border-3 pe-4">
+        
         <strong>تست زبان‌های عشق</strong> (گری چاپمن): شناسایی روش‌های ابراز و
         دریافت عشق
         <br />
@@ -100,7 +107,7 @@ function Article() {
             </div>
           ))}
         </div>
-        <div className="d-flex justify-content-between align-items-center px-3 text-center mt-3">
+         <div className="d-flex justify-content-between align-items-center px-3 text-center mt-3">
           <p>تاریخ انتشار : ... </p>
             <a
               href="https://www.braintest.ir"

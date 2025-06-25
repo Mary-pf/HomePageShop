@@ -11,6 +11,8 @@ __turbopack_context__.s({
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$dayjs$2f$dayjs$2e$min$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/dayjs/dayjs.min.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$jalaliday$2f$dist$2f$jalaliday$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/jalaliday/dist/jalaliday.esm.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
+;
 ;
 ;
 ;
@@ -23,7 +25,7 @@ function Header() {
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "d-flex justify-content-between align-items-center px-3",
                 children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                         href: "https://www.braintest.ir",
                         className: "site-link text-decoration-none",
                         target: "_blank",
@@ -31,7 +33,7 @@ function Header() {
                         children: "www.braintest.ir"
                     }, void 0, false, {
                         fileName: "[project]/src/pages/PersonalityArticle/Header.js",
-                        lineNumber: 12,
+                        lineNumber: 13,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -43,25 +45,25 @@ function Header() {
                             }
                         }, void 0, false, {
                             fileName: "[project]/src/pages/PersonalityArticle/Header.js",
-                            lineNumber: 22,
+                            lineNumber: 23,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/pages/PersonalityArticle/Header.js",
-                        lineNumber: 21,
+                        lineNumber: 22,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                         children: today
                     }, void 0, false, {
                         fileName: "[project]/src/pages/PersonalityArticle/Header.js",
-                        lineNumber: 29,
+                        lineNumber: 30,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/pages/PersonalityArticle/Header.js",
-                lineNumber: 11,
+                lineNumber: 12,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -74,18 +76,18 @@ function Header() {
                     children: "\"شخصیت، حلقه گمشده در درمان‌های روانشناختی\""
                 }, void 0, false, {
                     fileName: "[project]/src/pages/PersonalityArticle/Header.js",
-                    lineNumber: 33,
+                    lineNumber: 34,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/pages/PersonalityArticle/Header.js",
-                lineNumber: 32,
+                lineNumber: 33,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/pages/PersonalityArticle/Header.js",
-        lineNumber: 10,
+        lineNumber: 11,
         columnNumber: 5
     }, this);
 }
@@ -106,6 +108,8 @@ __turbopack_context__.s({
     "default": (()=>__TURBOPACK__default__export__)
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
+;
 ;
 function MainImage() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -125,7 +129,7 @@ function MainImage() {
                         }
                     }, void 0, false, {
                         fileName: "[project]/src/pages/PersonalityArticle/MainImage.js",
-                        lineNumber: 5,
+                        lineNumber: 7,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -140,34 +144,34 @@ function MainImage() {
                                 children: "سفر آموزشی ما از اینجا آغاز می‌شود:"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/PersonalityArticle/MainImage.js",
-                                lineNumber: 22,
+                                lineNumber: 24,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 href: "#section1",
                                 className: "fs-6 text-decoration-none hover-underline",
                                 children: "- پیچیدگی علائم و تشخیص اشتباه"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/PersonalityArticle/MainImage.js",
-                                lineNumber: 26,
+                                lineNumber: 28,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 href: "#section2",
                                 className: "fs-6 text-decoration-none hover-underline",
                                 children: "- پیش‌داوری‌ها و باورهای نادرست"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/PersonalityArticle/MainImage.js",
-                                lineNumber: 32,
+                                lineNumber: 34,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 href: "#section3",
                                 className: "fs-6 text-decoration-none hover-underline",
                                 children: "- چشم‌اندازی برای مداخله مؤثر"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/PersonalityArticle/MainImage.js",
-                                lineNumber: 38,
+                                lineNumber: 40,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -181,31 +185,31 @@ function MainImage() {
                                             className: "bi bi-clock"
                                         }, void 0, false, {
                                             fileName: "[project]/src/pages/PersonalityArticle/MainImage.js",
-                                            lineNumber: 48,
+                                            lineNumber: 50,
                                             columnNumber: 15
                                         }, this),
                                         " مدت مطالعه: ۴ دقیقه"
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/pages/PersonalityArticle/MainImage.js",
-                                    lineNumber: 47,
+                                    lineNumber: 49,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/PersonalityArticle/MainImage.js",
-                                lineNumber: 45,
+                                lineNumber: 47,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/pages/PersonalityArticle/MainImage.js",
-                        lineNumber: 18,
+                        lineNumber: 20,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/pages/PersonalityArticle/MainImage.js",
-                lineNumber: 4,
+                lineNumber: 6,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("hr", {
@@ -215,7 +219,7 @@ function MainImage() {
                 }
             }, void 0, false, {
                 fileName: "[project]/src/pages/PersonalityArticle/MainImage.js",
-                lineNumber: 54,
+                lineNumber: 56,
                 columnNumber: 7
             }, this)
         ]
@@ -450,6 +454,8 @@ __turbopack_context__.s({
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$Navbar$2f$NavbarTop$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/layout/Navbar/NavbarTop.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
+;
 ;
 ;
 ;
@@ -464,7 +470,7 @@ function Article() {
                     children: "اختلالات شخصیت از مهم‌ترین و پیچیده‌ترین مسائل روانشناسی هستند که تأثیر زیادی بر زندگی فرد دارند. تشخیص آن‌ها دشوار است و ممکن است اشتباه شود؛ شناخت این چالش‌ها برای درمان مؤثر ضروری است."
                 }, void 0, false, {
                     fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                    lineNumber: 9,
+                    lineNumber: 10,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -476,23 +482,54 @@ function Article() {
                             style: {
                                 fontWeight: "bold"
                             },
+                            className: "mb-2",
                             children: " - پیچیدگی علائم و تشخیص اشتباه"
                         }, void 0, false, {
                             fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 15,
+                            lineNumber: 16,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                             children: "تشخیص اختلالات شخصیت دشوار است زیرا علائم آن‌ها با دیگر اختلالات روانی مانند افسردگی یا اضطراب هم‌پوشانی دارد."
                         }, void 0, false, {
                             fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 16,
+                            lineNumber: 17,
+                            columnNumber: 9
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                            className: "mb-2",
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                    children: "مثال:"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/pages/PersonalityArticle/Article.js",
+                                    lineNumber: 23,
+                                    columnNumber: 9
+                                }, this),
+                                " اختلال شخصیت مرزی ممکن است با افسردگی یا اضطراب اشتباه گرفته شود",
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
+                                    fileName: "[project]/src/pages/PersonalityArticle/Article.js",
+                                    lineNumber: 25,
+                                    columnNumber: 9
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                    children: "راهکار: "
+                                }, void 0, false, {
+                                    fileName: "[project]/src/pages/PersonalityArticle/Article.js",
+                                    lineNumber: 26,
+                                    columnNumber: 9
+                                }, this),
+                                " آموزش دقیق به روانشناسان و روانپزشکان برای تشخیص درست."
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/src/pages/PersonalityArticle/Article.js",
+                            lineNumber: 22,
                             columnNumber: 9
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                    lineNumber: 14,
+                    lineNumber: 15,
                     columnNumber: 7
                 }, this)
             ]
@@ -503,43 +540,15 @@ function Article() {
             tabIndex: -1,
             className: "text-end",
             children: [
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
-                            children: "مثال:"
-                        }, void 0, false, {
-                            fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 25,
-                            columnNumber: 9
-                        }, this),
-                        " اختلال شخصیت مرزی ممکن است با افسردگی یا اضطراب اشتباه گرفته شود",
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
-                            fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 27,
-                            columnNumber: 9
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
-                            children: "راهکار: "
-                        }, void 0, false, {
-                            fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 28,
-                            columnNumber: 9
-                        }, this),
-                        " آموزش دقیق به روانشناسان و روانپزشکان برای تشخیص درست."
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                    lineNumber: 24,
-                    columnNumber: 7
-                }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "my-2",
                     children: "- پیش‌داوری‌ها و باورهای نادرست"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                    lineNumber: 31,
+                    lineNumber: 34,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -547,13 +556,13 @@ function Article() {
                         "باور نادرست: اختلالات شخصیت تغییرناپذیرند.",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 34,
+                            lineNumber: 37,
                             columnNumber: 9
                         }, this),
                         " نتیجه این طرز فکر: ناامیدی از درمان و نادیده‌گرفتن نیاز به مداخله.",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 36,
+                            lineNumber: 39,
                             columnNumber: 9
                         }, this),
                         " ",
@@ -561,37 +570,26 @@ function Article() {
                             children: "راهکار:"
                         }, void 0, false, {
                             fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 36,
+                            lineNumber: 39,
                             columnNumber: 16
                         }, this),
                         "آگاهی‌بخشی به جامعه و متخصصان درباره امکان درمان و مدیریت این اختلالات."
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                    lineNumber: 32,
+                    lineNumber: 35,
                     columnNumber: 7
-                }, this)
-            ]
-        }, void 0, true, {
-            fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-            lineNumber: 23,
-            columnNumber: 5
-        }, this),
-        // ستون 3
-        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-            id: "section2",
-            tabIndex: -1,
-            className: "text-end",
-            children: [
+                }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "mt-3 mb-2",
                     children: " - چشم‌اندازی برای مداخله مؤثر"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                    lineNumber: 42,
-                    columnNumber: 7
+                    lineNumber: 43,
+                    columnNumber: 8
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                     className: "border-end border-3 pe-4",
@@ -599,33 +597,52 @@ function Article() {
                         "تشخیص اختلالات شخصیت نه تنها یک گام ضروری در مسیر درمان است، بلکه نقش تعیین‌کننده‌ای در پیشگیری از مشکلات روانی و اجتماعی جدی‌تر ایفا می‌کند.",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 46,
+                            lineNumber: 47,
                             columnNumber: 9
-                        }, this),
-                        "با آموزش دقیق به متخصصان، افزایش آگاهی عمومی، و تغییر نگرش‌های منفی رایج، می‌توان مسیر بهتری برای شناسایی، درمان و بهبود کیفیت زندگی افراد مبتلا فراهم کرد.",
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
-                            fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 50,
-                            columnNumber: 9
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
-                            children: "یادمان باشد: "
-                        }, void 0, false, {
-                            fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 51,
-                            columnNumber: 9
-                        }, this),
-                        " اختلالات شخصیت نیز مانند سایر اختلالات روانی، با تشخیص به‌موقع و درمان مناسب، قابل مدیریت و حتی بهبود هستند."
+                        }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                    lineNumber: 43,
+                    lineNumber: 44,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-            lineNumber: 41,
+            lineNumber: 32,
+            columnNumber: 5
+        }, this),
+        // ستون 3
+        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+            id: "section2",
+            tabIndex: -1,
+            className: "text-end",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                className: "mt-2",
+                children: [
+                    "با آموزش دقیق به متخصصان، افزایش آگاهی عمومی، و تغییر نگرش‌های منفی رایج، می‌توان مسیر بهتری برای شناسایی، درمان و بهبود کیفیت زندگی افراد مبتلا فراهم کرد.",
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
+                        fileName: "[project]/src/pages/PersonalityArticle/Article.js",
+                        lineNumber: 56,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                        children: "یادمان باشد: "
+                    }, void 0, false, {
+                        fileName: "[project]/src/pages/PersonalityArticle/Article.js",
+                        lineNumber: 57,
+                        columnNumber: 9
+                    }, this),
+                    " اختلالات شخصیت نیز مانند سایر اختلالات روانی، با تشخیص به‌موقع و درمان مناسب، قابل مدیریت و حتی بهبود هستند."
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/pages/PersonalityArticle/Article.js",
+                lineNumber: 52,
+                columnNumber: 6
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/src/pages/PersonalityArticle/Article.js",
+            lineNumber: 51,
             columnNumber: 5
         }, this)
     ];
@@ -638,7 +655,7 @@ function Article() {
                     children: "ضرورت شناسایی اختلالات شخصیت در درمان‌های روانشناختی"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                    lineNumber: 62,
+                    lineNumber: 68,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -648,12 +665,12 @@ function Article() {
                             children: content
                         }, i, false, {
                             fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 67,
+                            lineNumber: 73,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                    lineNumber: 65,
+                    lineNumber: 71,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -663,30 +680,30 @@ function Article() {
                             children: "تاریخ انتشار : ... "
                         }, void 0, false, {
                             fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 73,
+                            lineNumber: 79,
                             columnNumber: 11
                         }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                             href: "https://www.braintest.ir",
-                            className: "site-link  text-decoration-none",
+                            className: "site-link text-decoration-none",
                             target: "_blank",
                             rel: "noopener noreferrer",
                             children: "www.braintest.ir"
                         }, void 0, false, {
                             fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                            lineNumber: 74,
+                            lineNumber: 80,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-                    lineNumber: 72,
+                    lineNumber: 78,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/pages/PersonalityArticle/Article.js",
-            lineNumber: 61,
+            lineNumber: 67,
             columnNumber: 7
         }, this)
     }, void 0, false);

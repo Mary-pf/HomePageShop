@@ -1,44 +1,13 @@
-import dayjs from "dayjs";
-import jalaliday from "jalaliday";
+import Link from "next/link";
+import HeaderJournal from "../HeaderJournal";
 
-dayjs.extend(jalaliday);
 
 function Header() {
-  const today = dayjs().calendar("jalali").locale("fa").format("D MMMM YYYY");
 
   return (
     <div className="text-center py-2 border-bottom">
-      <div className="d-flex justify-content-between align-items-center px-3">
-        <a
-          href="https://www.braintest.ir"
-          className="site-link  text-decoration-none"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          www.braintest.ir
-        </a>
-
-        <div>
-          <img
-            src="/assets/Images/logo (2).png"
-            alt="logo"
-            style={{ width: "90px" }}
-          />
-        </div>
-
-        <span>{today}</span>
-      </div>
-      <div className="d-flex justify-content-between px-3">
-        <a
-          href="https://www.braintest.ir"
-          className="site-link text-decoration-none"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          www.braintest.ir
-        </a>
-        <span>{today}</span>
-      </div>
+      <HeaderJournal />
+      
       <div className="bg-light py-2 my-2">
         <h6
           className="display-4 fw-bold py-5 typewriter"

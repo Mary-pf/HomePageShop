@@ -1,6 +1,7 @@
 import { FiPhone } from "react-icons/fi";
 import { FaHourglassHalf } from "react-icons/fa";
-import NavbarTop from "@/layout/Navbar/NavbarTop";
+import NavbarTop from "../../layout/Navbar/NavbarTop";
+import Link from "next/link";
 
 function Article() {
   const columns = [
@@ -13,7 +14,7 @@ function Article() {
         چشمگیری بر رشد رفتاری و شخصیتی کودک — حتی در بزرگسالی — دارند.
       </p>
       <section id="section1" tabIndex={-1} className="text-end ps-4">
-        <h6 style={{ fontWeight: "bold" }}>- سبک‌های فرزندپروری در یک نگاه</h6>
+        <h6 style={{ fontWeight: "bold" }} className=" mb-2">- سبک‌های فرزندپروری در یک نگاه</h6>
         <p>
           1. مستبدانه (Authoritarian) <br />
           والدین سخت‌گیر، قانون‌محور و کم‌انعطاف هستند. <br />
@@ -53,7 +54,7 @@ function Article() {
         اثرات: احساس طردشدگی، مشکلات رفتاری و تحصیلی
       </p>
 
-      <h6 style={{ fontWeight: "bold" }}>
+      <h6 style={{ fontWeight: "bold" }} className=" my-2">
         - فرزندپروری مقتدرانه | تعادل بین قاطعیت و مهربانی
       </h6>
       <p>
@@ -63,12 +64,14 @@ function Article() {
         تشویق به استقلال و مسئولیت‌پذیری <br />
         نتیجه = فرزندانی شاد، مستقل، با اعتماد‌به‌نفس و موفق در روابط اجتماعی
       </p>
+
+       <h6 style={{ fontWeight: "bold" }} className=" mt-2">
+        - فرزندپروری سهل‌گیرانه | آزادی بدون مرز
+      </h6>
     </section>,
     // ستون 3
     <section id="section2" tabIndex={-1} className="text-end">
-      <h6 style={{ fontWeight: "bold" }}>
-        - فرزندپروری سهل‌گیرانه | آزادی بدون مرز
-      </h6>
+     
       <p>
         والدین سهل‌گیر دوست‌داشتنی‌اند، اما اغلب بدون چارچوب مشخص.
         <br />
@@ -76,10 +79,10 @@ function Article() {
         <br /> بیشتر دوست‌اند تا والد <br /> نتیجه = کودکانی با خودکنترلی ضعیف،
         عملکرد پایین در مدرسه، گرایش به رفتارهای پرخطر
       </p>
-      <h6 style={{ fontWeight: "bold" }}>
+      <h6 style={{ fontWeight: "bold" }} className="my-2 pe-2">
         - فرزندپروری بی‌تفاوت (غفلت‌گرا) | کم‌توجه، کم‌ارتباط
       </h6>
-      <p className="border-end border-3 pe-5">
+      <p className="border-end border-3 pe-4">
         این والدین اغلب از نظر عاطفی یا فیزیکی غایب‌اند و نیازهای کودک را نادیده
         می‌گیرند.
         <br />
@@ -88,7 +91,7 @@ function Article() {
         فیزیکی <br /> نتیجه = اعتماد به نفس پایین، مشکلات احساسی، روابط اجتماعی
         ضعیف، عملکرد تحصیلی نامناسب
       </p>
-      <h6 style={{ fontWeight: "bold" }}> - سبک فرزندپروری‌تان را بشناسید</h6>
+      <h6 style={{ fontWeight: "bold" }} className="pe-2 my-3"> - سبک فرزندپروری‌تان را بشناسید</h6>
       <p className="border-end border-3 pe-4">
         با آزمون سبک فرزندپروری بامریند می‌توانید درک دقیقی از روش تربیتی خود
         پیدا کرده و در صورت نیاز، تغییرات مثبتی ایجاد کنید.
@@ -111,17 +114,16 @@ function Article() {
             </div>
           ))}
         </div>
-        <div className="d-flex justify-content-between align-items-center px-3 text-center mt-3">
-          <p>تاریخ انتشار : ... </p>
-            <a
-              href="https://www.braintest.ir"
-              className="site-link  text-decoration-none"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              www.braintest.ir
-            </a>
-          </div>
+        <div className="text-center mt-3">
+          <Link
+            href="https://www.braintest.ir"
+            className="site-link text-decoration-none"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            www.braintest.ir
+          </Link>
+        </div>
       </div>
     </>
   );

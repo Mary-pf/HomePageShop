@@ -1,6 +1,10 @@
 /* [project]/src/pages/magazine-page/index.css [app-client] (css) */
+body {
+  text-align: right;
+  direction: rtl;
+}
+
 .magazine-container {
-  background: #fff;
   max-width: 900px;
   margin: auto;
   box-shadow: 0 0 10px #0003;
@@ -33,10 +37,6 @@
   50% {
     border-color: #000;
   }
-}
-
-.hover-underline {
-  color: #333 !important;
 }
 
 /*# sourceMappingURL=src_pages_magazine-page_index_css_f9ee138c._.single.css.map*/

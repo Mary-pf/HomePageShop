@@ -1,5 +1,6 @@
 import dayjs from "dayjs";
 import jalaliday from "jalaliday";
+import Link from "next/link";
 
 dayjs.extend(jalaliday);
 
@@ -9,14 +10,14 @@ function Header() {
   return (
     <div className="text-center py-2 border-bottom">
       <div className="d-flex justify-content-between align-items-center px-3">
-        <a
+        <Link
           href="https://www.braintest.ir"
           className="site-link text-decoration-none"
           target="_blank"
           rel="noopener noreferrer"
         >
           www.braintest.ir
-        </a>
+        </Link>
 
         <div>
           <img

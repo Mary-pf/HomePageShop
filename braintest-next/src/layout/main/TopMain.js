@@ -4,20 +4,14 @@ import { useState } from "react";
 import SearchBox from "./SearchBox";
 import Link from "next/link";
 
-const TopMain = () => {
-  const handleClick = (e) => {
-    e.preventDefault();
-    const element = document.getElementById("start-section");
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-    }
+const TopMain = ({ onScrollClick }) => {
+  
   const [isDark, setIsDark] = useState(false);
 
   return (
     <section className="top">
       <div className="describtion">
-        <div className="align-items-center pt-5 px-4 pb-5">
+        <div className="align-items-center pt-2 px-4 padd">
           <div>
             <h4 className="fw-bold mb-2 mt-5">آینده را از امروز آغاز کنید</h4>
             <p>
@@ -30,14 +24,18 @@ const TopMain = () => {
             </p>
             
 
-            <Link
-              href="#start-section"
-              className="etc btn mt-4"
-              style={{ cursor: "pointer" }}
-              onClick={handleClick}
-            >
-              از کجا شروع کنم
-            </Link>
+            <button
+  className="etc btn mt-3"
+  style={{
+    position: "relative",
+    zIndex: 9999,
+    cursor: "pointer",
+
+  }}
+   onClick={onScrollClick}
+>
+  از کجا شروع کنم
+</button>
 
 
           </div>

@@ -60,7 +60,8 @@ const NavbarTop = () => {
       <div className="container-fluid">
         <img
           className="navbar-brand ms-4"
-          src="/assets/Images/logo.png"
+          style={{width: "60px"}}
+          src="/assets/Images/1002832829.png"
           alt="Logo"
         />
         <div className="centered-text">

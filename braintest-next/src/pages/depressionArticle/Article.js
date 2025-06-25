@@ -1,6 +1,7 @@
 import { FiPhone } from "react-icons/fi";
 import { FaHourglassHalf } from "react-icons/fa";
-import NavbarTop from "@/layout/Navbar/NavbarTop";
+import NavbarTop from "../../layout/Navbar/NavbarTop";
+import Link from "next/link";
 
 function Article() {
   const columns = [
@@ -12,21 +13,21 @@ function Article() {
         خود افسردگی را تجربه کرده‌اند.
       </p>
       <section id="section1" tabIndex={-1} className="text-end">
-        <h6 style={{ fontWeight: "bold" }}>- نشانه‌های افسردگی را بشناسید</h6>
+        <h6 style={{ fontWeight: "bold" }} className="mb-2">- نشانه‌های افسردگی را بشناسید</h6>
         <p>
           علائم اختلال خلقی ممکن است شامل احساس غم یا ناامیدی، بی‌انگیزگی، تغییر
           در خواب و اشتها، خستگی، احساس بی‌ارزشی، دشواری تمرکز و گاه افکار
           خودکشی باشند. اگر این نشانه‌ها بیش از دو هفته طول بکشند و بر زندگی
           روزمره تأثیر بگذارند، مشاوره با متخصص ضروری است.
         </p>
+      <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">- افسردگی قابل درمان است</h6>
       </section>
     </>,
     // ستون 2
     <section id="section1" tabIndex={-1} className="text-end">
-      <h6 style={{ fontWeight: "bold" }}>- افسردگی قابل درمان است</h6>
       <p>
         بیش از ۷۰٪ از افراد به درمان پاسخ مثبت می‌دهند. روش‌های درمانی شامل:
-        <br />
+        <br className="mb-2" />
         <strong> ۱. دارودرمانی</strong> داروهای ضد افسردگی معمولاً طی ۲ تا ۳ ماه
         اثر می‌کنند. اگر پاسخ مطلوبی حاصل نشود، ممکن است تغییراتی در دارو یا دوز
         آن اعمال شود.
@@ -37,13 +38,16 @@ function Article() {
         به درمان‌های دیگر، از ECT استفاده می‌شود که تحت نظر تیم متخصص انجام
         می‌شود. <br />
       </p>
-    </section>,
-    // ستون 3
-    <section id="section2" tabIndex={-1} className="text-end">
-      <h6 style={{ fontWeight: "bold" }}>- چرا دچار افسردگی می‌شویم؟</h6>
+
+        <h6 style={{ fontWeight: "bold" }} className="my-2">- چرا دچار افسردگی می‌شویم؟</h6>
       <p>
         عوامل متعددی می‌توانند باعث افسردگی شوند:
         <br />
+        </p>
+    </section>,
+    // ستون 3
+    <section id="section2" tabIndex={-1} className="text-end">
+    <p>
         زیست‌شناسی: عدم تعادل در مواد شیمیایی مغز
         <br />
         ژنتیک: سابقه خانوادگی
@@ -52,7 +56,7 @@ function Article() {
         <br />
         محیط: تجربه خشونت، بی‌توجهی، فقر یا سوء استفاده
       </p>
-      <h6 style={{ fontWeight: "bold" }}>- مراقبت‌های فردی در کنار درمان</h6>
+      <h6 style={{ fontWeight: "bold" }} className="my-2 pe-2">- مراقبت‌های فردی در کنار درمان</h6>
       <p className="border-end border-3 pe-4">
         چند اقدام ساده اما مؤثر: <br />
         ورزش منظم

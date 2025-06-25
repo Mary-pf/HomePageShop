@@ -105,7 +105,10 @@ const NavbarTop = ()=>{
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                     className: "navbar-brand ms-4",
-                    src: "/assets/Images/logo.png",
+                    style: {
+                        width: "60px"
+                    },
+                    src: "/assets/Images/1002832829.png",
                     alt: "Logo"
                 }, void 0, false, {
                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
@@ -119,12 +122,12 @@ const NavbarTop = ()=>{
                         children: "مجموعه تست مغز: آغاز فصل نوینی در مسیر تخصص روانشناسی"
                     }, void 0, false, {
                         fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                        lineNumber: 67,
+                        lineNumber: 68,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                    lineNumber: 66,
+                    lineNumber: 67,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -140,17 +143,17 @@ const NavbarTop = ()=>{
                                     children: "ثبت نام / ورود"
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                    lineNumber: 74,
+                                    lineNumber: 75,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                lineNumber: 73,
+                                lineNumber: 74,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                            lineNumber: 72,
+                            lineNumber: 73,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -160,27 +163,27 @@ const NavbarTop = ()=>{
                                 className: `toggle-circle ${theme === "dark" ? "move-right" : ""}`,
                                 children: theme === "dark" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(MoonIcon, {}, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                    lineNumber: 90,
+                                    lineNumber: 91,
                                     columnNumber: 35
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(SunIcon, {}, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                    lineNumber: 90,
+                                    lineNumber: 91,
                                     columnNumber: 50
                                 }, this)
                             }, theme, false, {
                                 fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                lineNumber: 86,
+                                lineNumber: 87,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                            lineNumber: 82,
+                            lineNumber: 83,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                    lineNumber: 71,
+                    lineNumber: 72,
                     columnNumber: 9
                 }, this)
             ]
@@ -607,64 +610,64 @@ __turbopack_context__.s({
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
-'use client';
+"use client";
 ;
 ;
 ;
 const exams = [
     {
-        icon: 'bi bi-book',
-        title: 'مدرسه',
-        desc: 'آزمون‌هایی برای دانش‌آموزان',
-        delay: '0.1s'
+        icon: "bi bi-book",
+        title: "مدرسه",
+        desc: "آزمون‌هایی برای دانش‌آموزان",
+        delay: "0.1s"
     },
     {
-        icon: 'fas fa-user-md',
-        title: 'روانشناس',
-        desc: 'آزمون‌های تشخیصی حرفه‌ای',
-        delay: '0.2s'
+        icon: "fas fa-user-md",
+        title: "روانشناس",
+        desc: "آزمون‌های تشخیصی حرفه‌ای",
+        delay: "0.2s"
     },
     {
-        icon: 'bi bi-search',
-        title: 'پژوهشگر',
-        desc: 'آزمون‌های آماری و پژوهشی',
-        delay: '0.3s'
+        icon: "bi bi-search",
+        title: "پژوهشگر",
+        desc: "آزمون‌های آماری و پژوهشی",
+        delay: "0.3s"
     },
     {
-        icon: 'bi bi-hospital',
-        title: 'کلینیک روانشناسی',
-        desc: 'آزمون‌های درمانی و روان‌درمانی',
-        delay: '0.4s'
+        icon: "bi bi-hospital",
+        title: "کلینیک روانشناسی",
+        desc: "آزمون‌های درمانی و روان‌درمانی",
+        delay: "0.4s"
     },
     {
-        icon: 'bi bi-person-check',
-        title: 'آزمون‌دهنده',
-        desc: 'آزمون‌های عمومی برای رشد فردی',
-        delay: '0.5s'
+        icon: "bi bi-person-check",
+        title: "آزمون‌دهنده",
+        desc: "آزمون‌های عمومی رشد فردی",
+        delay: "0.5s"
     },
     {
-        icon: 'bi bi-people',
-        title: 'پدر و مادر',
-        desc: 'آزمون‌های درک فرزندان',
-        delay: '0.6s'
+        icon: "bi bi-people",
+        title: "پدر و مادر",
+        desc: "آزمون‌های درک فرزندان",
+        delay: "0.6s"
     },
     {
-        icon: 'bi bi-capsule',
-        title: 'روانپزشک',
-        desc: 'آزمون‌های دارویی و بالینی',
-        delay: '0.7s'
+        icon: "bi bi-capsule",
+        title: "روانپزشک",
+        desc: "آزمون‌های دارویی و بالینی",
+        delay: "0.7s"
     },
     {
-        icon: 'bi bi-bar-chart-line',
-        title: 'پایگاه سنجش',
-        desc: 'آزمون‌های پایه برای ارزیابی ملی',
-        delay: '0.8s'
+        icon: "bi bi-bar-chart-line",
+        title: "پایگاه سنجش",
+        desc: "آزمون‌های پایه برای ارزیابی ملی",
+        delay: "0.8s"
     }
 ];
-const ExamSection = ()=>{
+const ExamSection = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["forwardRef"])(_c = (props, ref)=>{
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         className: "exam",
-        id: "start-section",
+        ref: ref,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "container py-5",
             style: {
@@ -691,7 +694,7 @@ const ExamSection = ()=>{
                                         fill: "currentColor"
                                     }, void 0, false, {
                                         fileName: "[project]/src/layout/main/ExamSection.js",
-                                        lineNumber: 31,
+                                        lineNumber: 71,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -702,7 +705,7 @@ const ExamSection = ()=>{
                                         fillOpacity: "0.4"
                                     }, void 0, false, {
                                         fileName: "[project]/src/layout/main/ExamSection.js",
-                                        lineNumber: 32,
+                                        lineNumber: 72,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -713,13 +716,13 @@ const ExamSection = ()=>{
                                         fillOpacity: "0.7"
                                     }, void 0, false, {
                                         fileName: "[project]/src/layout/main/ExamSection.js",
-                                        lineNumber: 33,
+                                        lineNumber: 79,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/layout/main/ExamSection.js",
-                                lineNumber: 23,
+                                lineNumber: 63,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h5", {
@@ -727,18 +730,18 @@ const ExamSection = ()=>{
                                 children: "آزمون‌های خودشناسی و رشد فردی"
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/main/ExamSection.js",
-                                lineNumber: 35,
+                                lineNumber: 87,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/layout/main/ExamSection.js",
-                        lineNumber: 22,
+                        lineNumber: 62,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/layout/main/ExamSection.js",
-                    lineNumber: 21,
+                    lineNumber: 61,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -753,7 +756,7 @@ const ExamSection = ()=>{
                                         className: `${exam.icon} icon-style ${exam.icon === 'fas fa-user-md' ? 'pb-3' : ''}`
                                     }, void 0, false, {
                                         fileName: "[project]/src/layout/main/ExamSection.js",
-                                        lineNumber: 47,
+                                        lineNumber: 101,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h5", {
@@ -761,7 +764,7 @@ const ExamSection = ()=>{
                                         children: exam.title
                                     }, void 0, false, {
                                         fileName: "[project]/src/layout/main/ExamSection.js",
-                                        lineNumber: 50,
+                                        lineNumber: 104,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -769,50 +772,52 @@ const ExamSection = ()=>{
                                         children: exam.desc
                                     }, void 0, false, {
                                         fileName: "[project]/src/layout/main/ExamSection.js",
-                                        lineNumber: 51,
+                                        lineNumber: 105,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                        href: "#",
+                                        href: "/login",
                                         className: "btn btn-outline btn-sm",
                                         children: "ورود به پنل"
                                     }, void 0, false, {
                                         fileName: "[project]/src/layout/main/ExamSection.js",
-                                        lineNumber: 52,
+                                        lineNumber: 106,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/layout/main/ExamSection.js",
-                                lineNumber: 46,
+                                lineNumber: 100,
                                 columnNumber: 15
                             }, this)
                         }, index, false, {
                             fileName: "[project]/src/layout/main/ExamSection.js",
-                            lineNumber: 41,
+                            lineNumber: 95,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/src/layout/main/ExamSection.js",
-                    lineNumber: 39,
+                    lineNumber: 93,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/layout/main/ExamSection.js",
-            lineNumber: 20,
+            lineNumber: 60,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/layout/main/ExamSection.js",
-        lineNumber: 19,
+        lineNumber: 59,
         columnNumber: 5
     }, this);
-};
-_c = ExamSection;
+});
+_c1 = ExamSection;
+ExamSection.displayName = "ExamSection";
 const __TURBOPACK__default__export__ = ExamSection;
-var _c;
-__turbopack_context__.k.register(_c, "ExamSection");
+var _c, _c1;
+__turbopack_context__.k.register(_c, "ExamSection$forwardRef");
+__turbopack_context__.k.register(_c1, "ExamSection");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(module, globalThis.$RefreshHelpers$);
 }
@@ -873,7 +878,10 @@ const SearchBox = ()=>{
         }
     }["SearchBox.useEffect"], []);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
-        className: "search-wrapper mt-5",
+        className: "search-wrapper",
+        style: {
+            marginTop: "100px"
+        },
         ref: wrapperRef,
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1037,24 +1045,15 @@ var _s = __turbopack_context__.k.signature();
 ;
 ;
 ;
-const TopMain = ()=>{
+const TopMain = ({ onScrollClick })=>{
     _s();
-    const handleClick = (e)=>{
-        e.preventDefault();
-        const element = document.getElementById("start-section");
-        if (element) {
-            element.scrollIntoView({
-                behavior: "smooth"
-            });
-        }
-    };
     const [isDark, setIsDark] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         className: "top",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "describtion",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "align-items-center pt-5 px-4 pb-5",
+                className: "align-items-center pt-2 px-4 padd",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         children: [
@@ -1063,61 +1062,62 @@ const TopMain = ()=>{
                                 children: "آینده را از امروز آغاز کنید"
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/main/TopMain.js",
-                                lineNumber: 22,
+                                lineNumber: 16,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 children: "مجموعه ما یک بستر هوشمند و آنلاین است که آزمون‌ها و نقشه‌های شناختی را برگزار می‌کند و با بهره‌گیری از هوش مصنوعی، گزارش‌هایی دقیق و شخصی‌سازی‌شده ارائه می‌دهد. این پلتفرم امکان تعامل مؤثر میان متخصصان، مدارس، والدین و آزمون‌دهنده‌ها را فراهم می‌سازد تا شناختی روشن از وضعیت فعلی و مسیر بهبود شکل گیرد. همه‌جا، همیشه و به‌سادگی در دسترس."
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/main/TopMain.js",
-                                lineNumber: 23,
+                                lineNumber: 17,
                                 columnNumber: 13
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                href: "#start-section",
-                                className: "etc btn mt-4",
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                className: "etc btn mt-3",
                                 style: {
+                                    position: "relative",
+                                    zIndex: 9999,
                                     cursor: "pointer"
                                 },
-                                onClick: handleClick,
+                                onClick: onScrollClick,
                                 children: "از کجا شروع کنم"
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/main/TopMain.js",
-                                lineNumber: 33,
+                                lineNumber: 27,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/layout/main/TopMain.js",
-                        lineNumber: 21,
+                        lineNumber: 15,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "center-container",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$SearchBox$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                             fileName: "[project]/src/layout/main/TopMain.js",
-                            lineNumber: 46,
+                            lineNumber: 44,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/layout/main/TopMain.js",
-                        lineNumber: 45,
+                        lineNumber: 43,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/layout/main/TopMain.js",
-                lineNumber: 20,
+                lineNumber: 14,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/layout/main/TopMain.js",
-            lineNumber: 19,
+            lineNumber: 13,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/layout/main/TopMain.js",
-        lineNumber: 18,
+        lineNumber: 12,
         columnNumber: 5
     }, this);
 };
@@ -1447,13 +1447,16 @@ __turbopack_context__.s({
     "default": (()=>__TURBOPACK__default__export__)
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/navigation.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
 ;
 var _s = __turbopack_context__.k.signature();
 "use client";
 ;
+;
 const Test = ()=>{
     _s();
+    const router = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRouter"])();
     const [currentIndex, setCurrentIndex] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
     const [windowWidth, setWindowWidth] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(window.innerWidth);
     const carouselRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
@@ -1522,15 +1525,15 @@ const Test = ()=>{
                 children: "از کجا شروع کنم؟ "
             }, void 0, false, {
                 fileName: "[project]/src/layout/main/Test.js",
-                lineNumber: 74,
+                lineNumber: 76,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("hr", {
                 className: "hr mx-auto"
             }, void 0, false, {
                 fileName: "[project]/src/layout/main/Test.js",
-                lineNumber: 75,
-                columnNumber: 7
+                lineNumber: 77,
+                columnNumber: 1
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                 className: "test",
@@ -1554,7 +1557,7 @@ const Test = ()=>{
                         children: "❮"
                     }, void 0, false, {
                         fileName: "[project]/src/layout/main/Test.js",
-                        lineNumber: 88,
+                        lineNumber: 90,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1628,7 +1631,7 @@ const Test = ()=>{
                                                     } : {}
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/main/Test.js",
-                                                    lineNumber: 188,
+                                                    lineNumber: 190,
                                                     columnNumber: 23
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
@@ -1645,16 +1648,17 @@ const Test = ()=>{
                                                         backgroundColor: "transparent",
                                                         zIndex: 2,
                                                         position: "relative"
-                                                    }
+                                                    },
+                                                    onClick: ()=>router.push("/login")
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/main/Test.js",
-                                                    lineNumber: 195,
+                                                    lineNumber: 197,
                                                     columnNumber: 21
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/layout/main/Test.js",
-                                            lineNumber: 175,
+                                            lineNumber: 177,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1668,24 +1672,24 @@ const Test = ()=>{
                                             children: texts[idx]
                                         }, void 0, false, {
                                             fileName: "[project]/src/layout/main/Test.js",
-                                            lineNumber: 212,
+                                            lineNumber: 215,
                                             columnNumber: 19
                                         }, this)
                                     ]
                                 }, idx, true, {
                                     fileName: "[project]/src/layout/main/Test.js",
-                                    lineNumber: 158,
+                                    lineNumber: 160,
                                     columnNumber: 17
                                 }, this);
                             })
                         }, void 0, false, {
                             fileName: "[project]/src/layout/main/Test.js",
-                            lineNumber: 112,
+                            lineNumber: 114,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/layout/main/Test.js",
-                        lineNumber: 99,
+                        lineNumber: 101,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1699,23 +1703,27 @@ const Test = ()=>{
                         children: "❯"
                     }, void 0, false, {
                         fileName: "[project]/src/layout/main/Test.js",
-                        lineNumber: 229,
+                        lineNumber: 232,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/layout/main/Test.js",
-                lineNumber: 77,
+                lineNumber: 79,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/layout/main/Test.js",
-        lineNumber: 73,
+        lineNumber: 75,
         columnNumber: 5
     }, this);
 };
-_s(Test, "B/8EwZeeEiu4t/IIaPW5H5hc9Tg=");
+_s(Test, "bZcqr+braQAFetmJF5kZS+05EB0=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRouter"]
+    ];
+});
 _c = Test;
 const __TURBOPACK__default__export__ = Test;
 var _c;
@@ -1733,7 +1741,9 @@ __turbopack_context__.s({
     "default": (()=>__TURBOPACK__default__export__)
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
 "use client";
+;
 ;
 const MindMap = ()=>{
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1750,60 +1760,69 @@ const MindMap = ()=>{
                                 children: "نقشه‌های شناختی"
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/main/MindMap.js",
-                                lineNumber: 9,
+                                lineNumber: 11,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 children: "نقشه‌های شناختی ابزارهای پیشرفته‌ای هستند که با استفاده از هوش مصنوعی و آزمون‌های معتبر روانشناسی، به تحلیل عمیق و دقیق وضعیت شناختی و روانی افراد می‌پردازند. این نقشه‌ها به‌طور شخصی‌سازی‌شده برای کمک به کلینیک‌ها، مدارس، والدین و متخصصان طراحی شده‌اند تا بتوانند نقاط قوت و چالش‌های هر فرد را شفاف‌سازی کنند و مسیرهای بهبود و رشد را هموار سازند. هدف ما ایجاد درکی عمیق‌تر از خود و دیگران است تا با بهره‌برداری از پتانسیل‌های واقعی، به تحول و ارتقای کیفیت زندگی دست یابیم."
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/main/MindMap.js",
-                                lineNumber: 10,
+                                lineNumber: 12,
                                 columnNumber: 13
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                className: "btn btn-primary mt-2",
-                                children: "نقشه های شناخت ذهنی"
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                href: "/CognitiveMap",
+                                passHref: true,
+                                className: "d-flex justify-content-end no-underline",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                    className: "btn btn-primary mt-2",
+                                    children: "نقشه های شناخت ذهنی"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/layout/main/MindMap.js",
+                                    lineNumber: 24,
+                                    columnNumber: 13
+                                }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/main/MindMap.js",
-                                lineNumber: 21,
-                                columnNumber: 13
+                                lineNumber: 23,
+                                columnNumber: 2
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/layout/main/MindMap.js",
-                        lineNumber: 8,
+                        lineNumber: 10,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "col-md-6 mt-5",
+                        className: "col-md-6 mt-5 pe-2",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "plan-pic rounded-4",
                             role: "img",
                             "aria-label": "نقشه شناختی"
                         }, void 0, false, {
                             fileName: "[project]/src/layout/main/MindMap.js",
-                            lineNumber: 26,
+                            lineNumber: 30,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/layout/main/MindMap.js",
-                        lineNumber: 25,
+                        lineNumber: 29,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/layout/main/MindMap.js",
-                lineNumber: 7,
+                lineNumber: 9,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/layout/main/MindMap.js",
-            lineNumber: 6,
+            lineNumber: 8,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/layout/main/MindMap.js",
-        lineNumber: 5,
+        lineNumber: 7,
         columnNumber: 5
     }, this);
 };
@@ -1899,7 +1918,7 @@ const timelineItems = [
         number: 10,
         id: "collapseTen",
         title: "نقشه سفر به دنیای عشق: کشف رازهای روابط عاطفی",
-        image: "/assets/Images/part-2.jpeg",
+        image: "/assets//part-2.jpeg",
         text: `                                        «سفر به دنیای عشق» نخستین تجربه آموزشی و عاطفی در ایران است که با استفاده از هوش
                                         مصنوعی و
                                         روش‌های یادگیری عمیق طراحی شده است. این پکیج با آزمون‌ها و فعالیت‌های روانشناختی
@@ -2002,7 +2021,7 @@ const TimeLine = ()=>{
             }, void 0, false, {
                 fileName: "[project]/src/layout/main/TimeLine.js",
                 lineNumber: 168,
-                columnNumber: 7
+                columnNumber: 2
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                 className: "section timeline",
@@ -2184,8 +2203,8 @@ __turbopack_context__.s({
     "default": (()=>__TURBOPACK__default__export__)
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
 ;
 var _s = __turbopack_context__.k.signature();
 "use client";
@@ -2227,12 +2246,12 @@ const MindTest = ()=>{
                             "aria-label": "تصویر آزمون شناختی"
                         }, void 0, false, {
                             fileName: "[project]/src/layout/main/MindTest.js",
-                            lineNumber: 31,
+                            lineNumber: 30,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/layout/main/MindTest.js",
-                        lineNumber: 30,
+                        lineNumber: 29,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2243,22 +2262,23 @@ const MindTest = ()=>{
                                 children: "آزمون‌های شناختی"
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/main/MindTest.js",
-                                lineNumber: 37,
+                                lineNumber: 36,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 children: "ما آزمون‌های شناختی و روانشناسی شخصی‌سازی‌شده و بومی‌سازی‌شده‌ای ارائه می‌دهیم که وضعیت روانی و شناختی هر فرد را به‌دقت ارزیابی می‌کنند. این تست‌ها با استفاده از هوش مصنوعی تحلیل شده و گزارشی جامع از نقاط قوت و چالش‌های فردی ارائه می‌دهند. این اطلاعات به متخصصان کمک می‌کند تا تصمیمات بهتری بگیرند و راهکارهای مؤثری برای بهبود وضعیت روانی و شناختی افراد ارائه دهند. هدف ما ارتقای کیفیت زندگی افراد از طریق شناخت عمیق‌تر از خود و رشد فردی است."
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/main/MindTest.js",
-                                lineNumber: 38,
+                                lineNumber: 37,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                href: "/CognitiveMap",
+                                href: "/Courses",
                                 passHref: true,
+                                className: "d-flex justify-content-end no-underline",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     className: "btn btn-primary mt-2",
-                                    children: "شروع سفر  ذهنی من"
+                                    children: "شروع سفر ذهنی من"
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/main/MindTest.js",
                                     lineNumber: 48,
@@ -2267,28 +2287,28 @@ const MindTest = ()=>{
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/main/MindTest.js",
                                 lineNumber: 47,
-                                columnNumber: 13
+                                columnNumber: 14
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/layout/main/MindTest.js",
-                        lineNumber: 36,
+                        lineNumber: 35,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/layout/main/MindTest.js",
-                lineNumber: 29,
+                lineNumber: 28,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/layout/main/MindTest.js",
-            lineNumber: 28,
+            lineNumber: 27,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/layout/main/MindTest.js",
-        lineNumber: 27,
+        lineNumber: 26,
         columnNumber: 5
     }, this);
 };
@@ -3111,6 +3131,9 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$Min
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$TimeLine$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/layout/main/TimeLine.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$MindTest$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/layout/main/MindTest.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$journal$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/journal.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
 ;
 ;
 ;
@@ -3121,55 +3144,67 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$journal
 ;
 ;
 const Home = ()=>{
+    _s();
+    const targetRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const handleScroll = ()=>{
+        targetRef.current?.scrollIntoView({
+            behavior: "smooth"
+        });
+    };
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
         children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$TopMain$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$TopMain$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                onScrollClick: handleScroll
+            }, void 0, false, {
                 fileName: "[project]/src/components/Home.js",
-                lineNumber: 13,
+                lineNumber: 20,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$Carousel$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/components/Home.js",
-                lineNumber: 14,
+                lineNumber: 21,
                 columnNumber: 7
             }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$ExamSection$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$ExamSection$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                ref: targetRef
+            }, void 0, false, {
                 fileName: "[project]/src/components/Home.js",
-                lineNumber: 15,
+                lineNumber: 22,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$Test$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/components/Home.js",
-                lineNumber: 16,
+                lineNumber: 23,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$MindMap$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/components/Home.js",
-                lineNumber: 17,
+                lineNumber: 24,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$TimeLine$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/components/Home.js",
-                lineNumber: 18,
+                lineNumber: 25,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$MindTest$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/components/Home.js",
-                lineNumber: 19,
+                lineNumber: 26,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$journal$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/components/Home.js",
-                lineNumber: 20,
+                lineNumber: 27,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/Home.js",
-        lineNumber: 12,
+        lineNumber: 19,
         columnNumber: 5
     }, this);
 };
+_s(Home, "DZz3BYY8Tz5vvYvXwse7tsn4RIg=");
 _c = Home;
 const __TURBOPACK__default__export__ = Home;
 var _c;
@@ -3263,6 +3298,23 @@ const Footer = ()=>{
                                                     fileName: "[project]/src/components/Footer.js",
                                                     lineNumber: 31,
                                                     columnNumber: 19
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                                                    className: "mt-2 mb-3",
+                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                                        href: "#",
+                                                        passHref: true,
+                                                        className: "footer-link no-underline text-nowrap",
+                                                        children: "سیاست حفاظت از اطلاعات شخصی"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/components/Footer.js",
+                                                        lineNumber: 37,
+                                                        columnNumber: 21
+                                                    }, this)
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/Footer.js",
+                                                    lineNumber: 36,
+                                                    columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
@@ -3284,7 +3336,7 @@ const Footer = ()=>{
                                             children: "شرکای تجاری ما"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/Footer.js",
-                                            lineNumber: 39,
+                                            lineNumber: 44,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -3298,23 +3350,23 @@ const Footer = ()=>{
                                                             alt: "لوگوی دانشگاه صنعتی شریف"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/Footer.js",
-                                                            lineNumber: 44,
+                                                            lineNumber: 49,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                                            className: "footer-link no-underline",
+                                                            className: "footer-link no-underline pe-2",
                                                             href: "#",
                                                             passHref: true,
                                                             children: "دانشگاه صنعتی شریف"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/Footer.js",
-                                                            lineNumber: 49,
+                                                            lineNumber: 54,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/Footer.js",
-                                                    lineNumber: 43,
+                                                    lineNumber: 48,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -3326,23 +3378,23 @@ const Footer = ()=>{
                                                             alt: "لوگوی دانشگاه صنعتی امیرکبیر"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/Footer.js",
-                                                            lineNumber: 54,
+                                                            lineNumber: 59,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                                             href: "#",
                                                             passHref: true,
-                                                            className: "footer-link no-underline",
+                                                            className: "footer-link no-underline pe-2",
                                                             children: "دانشگاه صنعتی امیرکبیر"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/Footer.js",
-                                                            lineNumber: 59,
+                                                            lineNumber: 64,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/Footer.js",
-                                                    lineNumber: 53,
+                                                    lineNumber: 58,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -3353,35 +3405,35 @@ const Footer = ()=>{
                                                             alt: "لوگوی کلینیک مغز و شناخت"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/Footer.js",
-                                                            lineNumber: 64,
+                                                            lineNumber: 69,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                                            className: "footer-link no-underline",
+                                                            className: "footer-link no-underline pe-2",
                                                             href: "#",
                                                             passHref: true,
                                                             children: "کلینیک مغز و شناخت"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/Footer.js",
-                                                            lineNumber: 69,
+                                                            lineNumber: 74,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/Footer.js",
-                                                    lineNumber: 63,
+                                                    lineNumber: 68,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/Footer.js",
-                                            lineNumber: 42,
+                                            lineNumber: 47,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/Footer.js",
-                                    lineNumber: 38,
+                                    lineNumber: 43,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3392,7 +3444,7 @@ const Footer = ()=>{
                                             children: "ارتباط با ما"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/Footer.js",
-                                            lineNumber: 76,
+                                            lineNumber: 81,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -3416,7 +3468,7 @@ const Footer = ()=>{
                                                                         fill: "currentColor"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/Footer.js",
-                                                                        lineNumber: 90,
+                                                                        lineNumber: 95,
                                                                         columnNumber: 25
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -3426,29 +3478,29 @@ const Footer = ()=>{
                                                                         fill: "currentColor"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/Footer.js",
-                                                                        lineNumber: 94,
+                                                                        lineNumber: 99,
                                                                         columnNumber: 25
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/Footer.js",
-                                                                lineNumber: 82,
+                                                                lineNumber: 87,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                                                className: "footer-link no-underline",
+                                                                className: "footer-link no-underline pe-2",
                                                                 href: "/",
                                                                 passHref: true,
                                                                 children: "ایمیل:"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/Footer.js",
-                                                                lineNumber: 101,
+                                                                lineNumber: 106,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/Footer.js",
-                                                        lineNumber: 81,
+                                                        lineNumber: 86,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -3458,18 +3510,18 @@ const Footer = ()=>{
                                                         children: "info@braintest.ir"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/Footer.js",
-                                                        lineNumber: 105,
+                                                        lineNumber: 110,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/Footer.js",
-                                                lineNumber: 80,
+                                                lineNumber: 85,
                                                 columnNumber: 19
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/Footer.js",
-                                            lineNumber: 79,
+                                            lineNumber: 84,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3484,12 +3536,12 @@ const Footer = ()=>{
                                                         className: "fab fa-telegram-plane text-white"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/Footer.js",
-                                                        lineNumber: 119,
+                                                        lineNumber: 124,
                                                         columnNumber: 21
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/Footer.js",
-                                                    lineNumber: 113,
+                                                    lineNumber: 118,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -3501,12 +3553,12 @@ const Footer = ()=>{
                                                         className: "fab fa-instagram text-white"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/Footer.js",
-                                                        lineNumber: 127,
+                                                        lineNumber: 132,
                                                         columnNumber: 21
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/Footer.js",
-                                                    lineNumber: 121,
+                                                    lineNumber: 126,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -3518,24 +3570,24 @@ const Footer = ()=>{
                                                         className: "fab fa-whatsapp text-white"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/Footer.js",
-                                                        lineNumber: 135,
+                                                        lineNumber: 140,
                                                         columnNumber: 21
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/Footer.js",
-                                                    lineNumber: 129,
+                                                    lineNumber: 134,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/Footer.js",
-                                            lineNumber: 112,
+                                            lineNumber: 117,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/Footer.js",
-                                    lineNumber: 75,
+                                    lineNumber: 80,
                                     columnNumber: 15
                                 }, this)
                             ]

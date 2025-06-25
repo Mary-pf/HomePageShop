@@ -35,7 +35,7 @@ const SearchBox = () => {
   }, []);
 
   return (
-    <form className="search-wrapper mt-5" ref={wrapperRef}>
+    <form className="search-wrapper" style={{marginTop: "100px"}} ref={wrapperRef}>
       <div style={{ position: "relative" }}>
         <BsStars
           size={16}

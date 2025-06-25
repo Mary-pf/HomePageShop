@@ -1,6 +1,7 @@
 import { FiPhone } from "react-icons/fi";
 import { FaHourglassHalf } from "react-icons/fa";
-import NavbarTop from "@/layout/Navbar/NavbarTop";
+import NavbarTop from "../../layout/Navbar/NavbarTop";
+import Link from "next/link";
 
 function Article() {
   const columns = [
@@ -13,14 +14,14 @@ function Article() {
         شناخت این نیازها می‌تواند به درک بهتر رفتار و روابط انسانی کمک کند.
       </p>
       <section id="section1" tabIndex={-1} className="text-end">
-        <h6 style={{ fontWeight: "bold" }}>
+        <h6 style={{ fontWeight: "bold" }} className="mb-2">
           - چگونه در زندگی روزمره احساس شادی و رضایت بیشتری کنیم؟
         </h6>
         <p>
           تمام رفتارهای انسان ناشی از تلاش برای برآورده کردن پنج نیاز ذاتی است و
           کیفیت زندگی ما به‌طور مستقیم به نحوه تأمین این نیازها بستگی دارد.
         </p>
-        <h6 style={{ fontWeight: "bold" }}>- نیاز به محبت و تعلق</h6>
+        <h6 style={{ fontWeight: "bold" }} className="my-2">- نیاز به محبت و تعلق</h6>
         <p>
           نیاز به ایجاد و حفظ ارتباطات عاطفی با دیگران
           <br />
@@ -32,7 +33,7 @@ function Article() {
     </>,
     // ستون 2
     <section id="section1" tabIndex={-1} className="text-end">
-      <h6 style={{ fontWeight: "bold" }}>- نیاز به قدرت</h6>
+      <h6 style={{ fontWeight: "bold" }} className="mb-2">- نیاز به قدرت</h6>
       <p>
         احساس ارزشمندی، کنترل بر انتخاب‌ها و قدرت تصمیم‌گیری.
         <br />
@@ -40,7 +41,7 @@ function Article() {
         <br />
         مشارکت در تصمیم‌گیری، به رسمیت شناختن موفقیت‌ها → تأمین این نیاز.
       </p>
-      <h6 style={{ fontWeight: "bold" }}>- نیاز به آزادی</h6>
+      <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">- نیاز به آزادی</h6>
       <p>
         امکان تصمیم‌گیری آزادانه، خودمختاری و ابراز وجود
         <br />
@@ -48,7 +49,7 @@ function Article() {
         <br />
         آزادی → افزایش انگیزه، نوآوری و رضایت
       </p>
-      <h6 style={{ fontWeight: "bold" }}>- نیاز به تفریح</h6>
+      <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">- نیاز به تفریح</h6>
       <p>
         لذت بردن از زندگی و کاهش استرس
         <br /> روش‌ها: فعالیت هنری، ورزشی، تفریح با دوستان
@@ -57,7 +58,7 @@ function Article() {
     </section>,
     // ستون 3
     <section id="section2" tabIndex={-1} className="text-end">
-      <h6 style={{ fontWeight: "bold" }}>- نیاز به بقا</h6>
+      <h6 style={{ fontWeight: "bold" }} className="mb-2">- نیاز به بقا</h6>
       <p>
         تأمین نیازهای اولیه فیزیکی و امنیت
         <br />
@@ -65,10 +66,10 @@ function Article() {
         <br />
         پایه‌ای‌ترین نیاز که بر سایر نیازها تأثیر دارد
       </p>
-      <h6 style={{ fontWeight: "bold" }}>
+      <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2 pe-2">
         - چگونه تئوری گلاسر به ما کمک می‌کند؟
       </h6>
-      <p className="border-end border-3 pe-4">
+      <p className="border-end border-3 pe-3">
         تئوری گلاسر با شناسایی پنج نیاز اساسی، به ما در خودشناسی، بهبود روابط،
         رضایت شغلی و انگیزش تحصیلی کمک می‌کند. توجه به این نیازها در روابط، محیط
         کار و آموزش باعث افزایش بهره‌وری، ثبات عاطفی و رشد فردی می‌شود.
@@ -89,7 +90,7 @@ function Article() {
             </div>
           ))}
         </div>
-        <div className="d-flex justify-content-between align-items-center px-3 text-center mt-3">
+         <div className="d-flex justify-content-between align-items-center px-3 text-center mt-3">
           <p>تاریخ انتشار : ... </p>
             <a
               href="https://www.braintest.ir"

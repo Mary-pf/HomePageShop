@@ -1,8 +1,10 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import React, { useState, useEffect, useRef } from "react";
 
 const Test = () => {
+  const router = useRouter();
   const [currentIndex, setCurrentIndex] = useState(0);
   const [windowWidth, setWindowWidth] = useState(window.innerWidth);
   const carouselRef = useRef(null);
@@ -72,7 +74,7 @@ const Test = () => {
   return (
     <div>
       <h4 style={{ marginBottom: "2rem" }} className="text-center">از کجا شروع کنم؟ </h4>
-      <hr className="hr mx-auto" />
+<hr className="hr mx-auto" />
 
       <section
         className="test"
@@ -207,6 +209,7 @@ const Test = () => {
                         zIndex: 2,
                         position: "relative",
                       }}
+                      onClick={() => router.push("/login")}
                     />
                   </div>
                   <div

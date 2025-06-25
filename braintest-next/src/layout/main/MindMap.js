@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 const MindMap = () => {
   return (
     <section>
@@ -18,11 +20,13 @@ const MindMap = () => {
               ارتقای کیفیت زندگی دست یابیم.
             </p>
 
+ <Link href="/CognitiveMap" passHref className="d-flex justify-content-end no-underline">
             <button className="btn btn-primary mt-2">
               نقشه های شناخت ذهنی
             </button>
+ </Link>
           </div>
-          <div className="col-md-6 mt-5">
+          <div className="col-md-6 mt-5 pe-2">
             <div className="plan-pic rounded-4" role="img" aria-label="نقشه شناختی" />
           </div>
         </div>

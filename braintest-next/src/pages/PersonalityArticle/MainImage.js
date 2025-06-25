@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 function MainImage() {
   return (
     <>
@@ -23,24 +25,24 @@ function MainImage() {
             سفر آموزشی ما از اینجا آغاز می‌شود:
           </div>
 
-          <a
+          <Link
             href="#section1"
             className="fs-6 text-decoration-none hover-underline"
           >
             - پیچیدگی علائم و تشخیص اشتباه
-          </a>
-          <a
+          </Link>
+          <Link
             href="#section2"
             className="fs-6 text-decoration-none hover-underline"
           >
             - پیش‌داوری‌ها و باورهای نادرست
-          </a>
-          <a
+          </Link>
+          <Link
             href="#section3"
             className="fs-6 text-decoration-none hover-underline"
           >
             - چشم‌اندازی برای مداخله مؤثر
-          </a>
+          </Link>
 
           <div style={{ paddingTop: "100px", fontSize: "1.4rem" }}>
             {/* <p>تاریخ انتشار: ....</p> */}

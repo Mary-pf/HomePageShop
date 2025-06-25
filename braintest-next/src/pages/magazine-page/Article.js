@@ -1,6 +1,7 @@
 import { FiPhone } from "react-icons/fi";
 import { FaHourglassHalf } from "react-icons/fa";
-import NavbarTop from "@/layout/Navbar/NavbarTop";
+import NavbarTop from "../../layout/Navbar/NavbarTop";
+import Link from "next/link";
 
 function Article() {
   const columns = [
@@ -11,7 +12,7 @@ function Article() {
         و ارائه خدماتی فراتر از انتظار.
       </p>
       <section id="section1" tabIndex={-1}>
-        <h6 style={{ fontWeight: "bold" }}>
+        <h6 style={{ fontWeight: "bold" }} className="mb-2">
           - چرا این همکاری فرصت طلایی شماست؟
         </h6>
         <p>
@@ -23,7 +24,7 @@ function Article() {
     </>,
     // ستون 2
     <section id="section1" tabIndex={-1}>
-      <h6 style={{ fontWeight: "bold" }}>
+      <h6 style={{ fontWeight: "bold" }} className="mb-2">
         - عضویت در شبکه پیشرو روانشناسان ایران
       </h6>
       <p>
@@ -31,7 +32,7 @@ function Article() {
         اختصاصی با امکانات نوین و فناوری پیشرفته بهره‌مند شوید.
       </p>
 
-      <h6 style={{ fontWeight: "bold" }}>
+      <h6 style={{ fontWeight: "bold" }} className="my-2">
         - دسترسی به آزمون‌های معتبر و اقتصادی
       </h6>
       <p>
@@ -41,7 +42,7 @@ function Article() {
     </section>,
     // ستون 3
     <section id="section2" tabIndex={-1}>
-      <h6 style={{ fontWeight: "bold" }}>
+      <h6 style={{ fontWeight: "bold" }} className="mb-2">
         - همکاری ویژه و استثنایی با BRAINTEST!
       </h6>
       <p className="border-end border-3 pe-4">
@@ -79,14 +80,14 @@ function Article() {
         </div>
         <div className="d-flex justify-content-between align-items-center px-3 text-center mt-3">
           <p>تاریخ انتشار : ... </p>
-            <a
+            <Link
               href="https://www.braintest.ir"
               className="site-link text-decoration-none"
               target="_blank"
               rel="noopener noreferrer"
             >
               www.braintest.ir
-            </a>
+            </Link>
           </div>
       </div>
     </>

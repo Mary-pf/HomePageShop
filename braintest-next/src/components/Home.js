@@ -6,13 +6,20 @@ import MindMap from "@/layout/main/MindMap";
 import TimeLine from "@/layout/main/TimeLine";
 import MindTest from "@/layout/main/MindTest";
 import Journal from "@/components/journal";
+import { useRef } from "react";
 
 const Home = () => {
+  const targetRef = useRef(null);
+
+  const handleScroll = () => {
+    targetRef.current?.scrollIntoView({ behavior: "smooth" });
+  };
+  
   return (
     <main>
-      <TopMain />
+      <TopMain onScrollClick={handleScroll} />
       <Carousel />
-      <ExamSection />
+      <ExamSection ref={targetRef} />
       <Test />
       <MindMap />
       <TimeLine />

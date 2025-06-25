@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 function MainImage() {
   return (
     <>
@@ -23,30 +25,30 @@ function MainImage() {
             سفر آموزشی ما از اینجا آغاز می‌شود:
           </div>
 
-          <a
+          <Link
             href="#section1"
             className="fs-6 text-decoration-none hover-underline"
           >
             - چرا این همکاری فرصت طلایی شماست؟
-          </a>
-          <a
+          </Link>
+          <Link
             href="#section2"
             className="fs-6 text-decoration-none hover-underline"
           >
             - عضویت در شبکه پیشرو روانشناسان ایران
-          </a>
-          <a
+          </Link>
+          <Link
             href="#section3"
             className="fs-6 text-decoration-none hover-underline"
           >
             - دسترسی به آزمون‌های معتبر و اقتصادی
-          </a>
-          <a
+          </Link>
+          <Link
             href="#section4"
             className="fs-6 text-decoration-none hover-underline"
           >
             - همکاری ویژه و استثنایی با BRAINTEST!
-          </a>
+          </Link>
         </div>
       </div>
 

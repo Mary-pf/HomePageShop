@@ -73,7 +73,7 @@ const timelineItems = [
     number: 10,
     id: "collapseTen",
     title: "نقشه سفر به دنیای عشق: کشف رازهای روابط عاطفی",
-    image: "/assets/Images/part-2.jpeg",
+    image: "/assets//part-2.jpeg",
     text: `                                        «سفر به دنیای عشق» نخستین تجربه آموزشی و عاطفی در ایران است که با استفاده از هوش
                                         مصنوعی و
                                         روش‌های یادگیری عمیق طراحی شده است. این پکیج با آزمون‌ها و فعالیت‌های روانشناختی
@@ -165,7 +165,7 @@ const TimeLine = () => {
   return (
     <>
       <h5 className="ms-4 text-center">نقشه‌های شناختی ذهنی</h5>
-      <hr className="hr mx-auto"/>
+ <hr className="hr mx-auto"/>
 
       
       <section className="section timeline">

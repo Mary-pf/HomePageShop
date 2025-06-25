@@ -1,5 +1,6 @@
 import dayjs from "dayjs";
 import jalaliday from "jalaliday";
+import Link from "next/link";
 
 dayjs.extend(jalaliday);
 
@@ -8,17 +9,17 @@ function Header() {
 
   return (
     <div className="text-center py-2 border-bottom">
-      <div className="d-flex justify-content-between align-items-center px-3">
-        <a
+      <div className="d-flex justify-content-between px-3">
+        <Link
           href="https://www.braintest.ir"
-          className="site-link  text-decoration-none"
+          className="site-link text-decoration-none"
           target="_blank"
           rel="noopener noreferrer"
         >
           www.braintest.ir
-        </a>
+        </Link>
 
-        <div>
+            <div>
           <img
             src="/assets/Images/logo (2).png"
             alt="logo"
@@ -27,25 +28,16 @@ function Header() {
         </div>
 
         <span>{today}</span>
-      </div>
-      <div className="d-flex justify-content-between px-3">
-        <a
-          href="https://www.braintest.ir"
-          className="site-link text-decoration-none"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          www.braintest.ir
-        </a>
+        </div>
+     
+ 
 
-        <span>{today}</span>
-      </div>
       <div className="bg-light py-2 my-2">
         <h6
           className="display-4 fw-bold typewriter py-5"
           style={{ fontSize: "40px" }}
-        >
-          "سبک‌های فرزندپروری و تأثیر آن بر شخصیت کودک"
+          >
+          {`"سبک‌های فرزندپروری و تأثیر آن بر شخصیت کودک"`}
         </h6>
       </div>
     </div>

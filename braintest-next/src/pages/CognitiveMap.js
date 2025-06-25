@@ -2,126 +2,157 @@
 
 import React, { useState } from "react";
 import { useCart } from "@/context/CartContext";
-import { FaPlus, FaMinus } from "react-icons/fa";
+import { FaPlus, FaMinus, FaSyncAlt } from "react-icons/fa";
 import "./cognitiveMap.css"
 import 'bootstrap/dist/css/bootstrap.min.css';
+import Shop from "./shop";
 
-
+// لیست آزمون‌ها با دسته‌بندی اضافه شده
 const initialExams = [
-    {
-      id: 1,
-      title: "مسیرشناس (استعدادیابی)",
-      description: "مناسب تمامی گروه‌های سنی",
-      price: 500000,
-      image: "/assets/Images/TALENT.png",
-    },
-    {
-      id: 2,
-      title: "گام‌های مشترک (تعامل معلم و دانش‌آموز)",
-      description: "۱۳ سال و بزرگتر",
-      price: 210000,
-      image: "/assets/Images/TEACHER_STUDENT_T.png",
-    },
-    {
-      id: 3,
-      title: "گام‌های مشترک (تعامل معلم و دانش‌آموز)",
-      description: "کوچکتر از ۱۳ سال",
-      price: 210000,
-      image: "/assets/Images/TEACHER_STUDENT_K.png",
-    },
-    {
-      id: 4,
-      title: "راز فرزندان (تعامل والدین و فرزند)",
-      description: "16 سال و بزرگتر",
-      price: 210000,
-      image: "/assets/Images/PARENT_CHILD_16.png",
-    },
-    {
-      id: 5,
-      title: "نخبگان فردا ",
-      description: "(گزینش مدارس - متوسطه اول)",
-      price: 210000,
-      image: "/assets/Images/SCHOOL_ENTRANCE_EXAM_6_TO_7.png",
-    },
-    {
-      id: 6,
-      title: "نخبگان فردا ",
-      description: "(گزینش مدارس - دبستان)",
-      price: 210000,
-      image: "/assets/Images/SCHOOL_ENTRANCE_EXAM_0_TO_1.png",
-    },
-    {
-      id: 7,
-      title: "نخبگان فردا ",
-      description: "(گزینش مدارس - متوسطه دوم)",
-      price: 210000,
-      image: "/assets/Images/SCHOOL_ENTRANCE_EXAM_9_TO_10.png",
-    },
-    {
-      id: 8,
-      title: "مسیر شناخت",
-      description: "آینده‌ساز: کشف استعدادها برای انتخاب رشته",
-      price: 210000,
-      image: "/assets/Images/a111.png",
-      comingSoon: true,
-    },
-    {
-      id: 9,
-      title: "آینه خانواده ",
-      description: "(شناخت و پرورش روابط خانوادگی)",
-      price: 80000,
-      image: "/assets/Images/a7.png",
-      comingSoon: true,
-    },
-    {
-      id: 10,
-      title: "شروع آگاهانه ",
-      description: "آمادگی برای فرزندآوری",
-      price: 80000,
-      image: "/assets/Images/part-7.jpeg",
-      comingSoon: true,
-    },
-    {
-      id: 11,
-      title: "مسیر شناخت",
-      description: "مسیر طلایی کنکور",
-      price: 80000,
-      image: "/assets/Images/part-3.jpeg",
-      comingSoon: true,
-    },
-    {
-      id: 12,
-      title: "ستاره‌های سازمان",
-      description: "گزینش نیروی انسانی برتر",
-      price: 30000,
-      image: "/assets/Images/EPT.png",
-      comingSoon: true,
-    },
-    {
-      id: 13,
-      title: "همسفر زندگی",
-      description: "مشاوره پیش از ازدواج",
-      price: 30000,
-      image: "/assets/Images/WhatsApp Image 2025-05-31 at 5.17.42 PM.jpeg",
-      comingSoon: true,
-    },
-    {
-      id: 14,
-      title: "سفر به دنیای والدین",
-      description: "شناخت فرزندان از والدین",
-      price: 80000,
-      image: "/assets/Images/part-4.jpeg",
-      comingSoon: true,
-    },
-    {
-      id: 15,
-      title: "سفر به دنیای عشق:",
-      description: "کشف رازهای روابط عاطفی",
-      price: 80000,
-      image: "/assets/Images/part-2.jpeg",
-      comingSoon: true,
-    },
-  ];
+  {
+    id: 1,
+    title: "مسیرشناس (استعدادیابی)",
+    description: "مناسب تمامی گروه‌های سنی",
+    price: 500000,
+    image: "/assets/dash/TALENT.png",
+    category: "عمومی",
+    desc: "پکیج «مسیر شناس»، راهکاری نوین برای کشف استعدادها و انتخاب آگاهانه مسیر تحصیلی و شغلی است. با تحلیل‌های علمی و هوش مصنوعی، به شناختی دقیق‌تر از توانمندی‌ها و آینده‌ای هدفمند دست خواهید یافت.",
+  },
+  {
+    id: 2,
+    title: "گام‌های مشترک (تعامل معلم و دانش‌آموز)",
+    description: "۱۳ سال و بزرگتر",
+    price: 210000,
+    image: "/assets/dash/TEACHER_STUDENT_T.png",
+    category: "مدرسه",
+    desc: "پکیج «گام مشترک» با بهره‌گیری از هوش مصنوعی، ابزاری نوین برای بهبود تعامل معلم و دانش‌آموز و شناسایی دقیق توانمندی‌ها و نیازهای آموزشی است."
+  },
+  {
+    id: 3,
+    title: "گام‌های مشترک (تعامل معلم و دانش‌آموز)",
+    description: "کوچکتر از ۱۳ سال",
+    price: 210000,
+    image: "/assets/dash/TEACHER_STUDENT_K.png",
+    category: "کودک",
+    desc: "«گام مشترک»، اولین پلتفرم هوش مصنوعی آموزشی در ایران، راهی نو برای شناخت دقیق‌تر دانش‌آموزان و تقویت تعامل مؤثر با آن‌ها. ابزاری هوشمند برای آموزش هدفمند و الهام‌بخش."
+  },
+  {
+    id: 4,
+    title: "راز فرزندان (تعامل والدین و فرزند)",
+    description: "16 سال و بزرگتر",
+    price: 210000,
+    image: "/assets/dash/PARENT_CHILD_16.png",
+    category: "خانواده",
+    desc: "«راز فرزندان» پکیجی هوشمند برای شناخت شخصیت و استعداد کودک و تقویت ارتباط مؤثر والدین با فرزند است."
+  },
+  {
+    id: 5,
+    title: "نخبگان فردا ",
+    description: "(گزینش مدارس - متوسطه اول)",
+    price: 210000,
+    image: "/assets/dash/SCHOOL_ENTRANCE_EXAM_6_TO_7.png",
+    category: "مدرسه",
+    desc: "«نخبگان فردا» ابزاری دقیق برای شناسایی استعدادهای دانش‌آموزان متوسطه اول و کمک به انتخاب مسیر تحصیلی مناسب است."
+  },
+  {
+    id: 6,
+    title: "نخبگان فردا ",
+    description: "(گزینش مدارس - دبستان)",
+    price: 210000,
+    image: "/assets/dash/SCHOOL_ENTRANCE_EXAM_0_TO_1.png",
+    category: "مدرسه",
+    desc: "«نخبگان فردا» ابزاری دقیق برای ارزیابی هوش و مهارت‌های روان‌شناختی کودکان است که والدین و مدارس را در انتخاب بهترین مسیر آموزشی یاری می‌کند."
+  },
+  {
+    id: 7,
+    title: "نخبگان فردا ",
+    description: "(گزینش مدارس - متوسطه دوم)",
+    price: 210000,
+    image: "/assets/dash/SCHOOL_ENTRANCE_EXAM_9_TO_10.png",
+    category: "مدرسه",
+    desc: "«نخبگان فردا» ابزار پیشرفته‌ای برای شناسایی استعدادها و توانمندی‌های دانش‌آموزان پایه متوسطه دوم در انتخاب مسیر تحصیلی مناسب است."
+  },
+  {
+    id: 8,
+    title: "مسیر شناخت",
+    description: "آینده‌ساز: کشف استعدادها برای انتخاب رشته",
+    price: 210000,
+    image: "/assets/dash/1.png",
+    comingSoon: true,
+    category: "مدرسه",
+    desc: ""
+  },
+  {
+    id: 9,
+    title: "آینه خانواده ",
+    description: "(شناخت و پرورش روابط خانوادگی)",
+    price: 80000,
+    image: "/assets/dash/a7.png",
+    comingSoon: true,
+    category: "خانواده",
+    desc: ""
+  },
+  {
+    id: 10,
+    title: "شروع آگاهانه ",
+    description: "آمادگی برای فرزندآوری",
+    price: 80000,
+    image: "/assets/dash/part-7.jpeg",
+    comingSoon: true,
+    category: "خانواده",
+    desc: ""
+  },
+  {
+    id: 11,
+    title: "مسیر شناخت",
+    description: "مسیر طلایی کنکور",
+    price: 80000,
+    image: "/assets/dash/part-3.jpeg",
+    comingSoon: true,
+    category: "مدرسه",
+    desc: ""
+  },
+  {
+    id: 12,
+    title: "ستاره‌های سازمان",
+    description: "گزینش نیروی انسانی برتر",
+    price: 30000,
+    image: "/assets/dash/EPT.png",
+    comingSoon: true,
+    category: "بزرگسال",
+    desc: ""
+  },
+  {
+    id: 13,
+    title: "همسفر زندگی",
+    description: "مشاوره پیش از ازدواج",
+    price: 30000,
+    image: "/assets/dash/WhatsApp Image 2025-05-31 at 5.17.42 PM.jpeg",
+    comingSoon: true,
+    category: "بزرگسال",
+    desc: ""
+  },
+  {
+    id: 14,
+    title: "سفر به دنیای والدین",
+    description: "شناخت فرزندان از والدین",
+    price: 80000,
+    image: "/assets/dash/part-4.jpeg",
+    comingSoon: true,
+    category: "خانواده",
+    desc: ""
+  },
+  {
+    id: 15,
+    title: "سفر به دنیای عشق:",
+    description: "کشف رازهای روابط عاطفی",
+    price: 80000,
+    image: "/assets/dash/part-2.jpeg",
+    comingSoon: true,
+    category: "بزرگسال",
+    desc: ""
+  },
+];
 
 const toPersianDigits = (num) =>
   num.toString().replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]);
@@ -130,13 +161,20 @@ const CognitiveMap = () => {
   const { cartItems, addToCart, removeFromCart, updateQuantity } = useCart();
   const [showControls, setShowControls] = useState({});
   const [customAmounts, setCustomAmounts] = useState({});
+  const [selectedCategory, setSelectedCategory] = useState("همه");
+
+   / ⬇️ کنترل چرخش کارت‌ها /
+    const [flippedCards, setFlippedCards] = useState({}); // { id: true/false }
+    const toggleFlip = (id) =>
+      setFlippedCards((prev) => ({ ...prev, [id]: !prev[id] }));
+  
 
   const getQuantity = (id) => {
     const item = cartItems.find((i) => i.id === id);
     return item ? item.quantity : 0;
   };
 
-  const handleAddClick = (id, exam) => {
+ const handleAddClick = (id, exam) => {
     addToCart(exam);
     setShowControls((prev) => ({ ...prev, [id]: true }));
     setCustomAmounts((prev) => ({ ...prev, [id]: getQuantity(id) + 1 }));
@@ -183,32 +221,93 @@ const CognitiveMap = () => {
     }
   };
 
+  const filteredExams =
+    selectedCategory === "همه"
+      ? initialExams
+      : initialExams.filter((exam) => exam.category === selectedCategory);
+
   return (
+    <>
+    {/* <Shop /> */}
     <div className="container my-4" dir="rtl">
       <h2 className="mb-4 text-center">نقشه‌های شناخت</h2>
+
+      <div
+  className="d-flex justify-content-center overflow-auto gap-2 mb-4 px-2 py-1"
+  style={{ scrollbarWidth: "none" }}
+>
+  {["همه", "عمومی", "مدرسه", "کودک", "خانواده", "بزرگسال"].map((category) => (
+ <button
+            key={category}
+            className={`btn btn-sm rounded-pill px-3 py-2 fw-semibold shadow-sm flex-shrink-0 ${
+              selectedCategory === category
+                ? "btn-primary text-white p-x"
+                : "btn-outline-secondary"
+            }`}
+            onClick={() => setSelectedCategory(category)}
+            style={{
+              whiteSpace: "nowrap",
+              minWidth: "80px",
+              transition: "all 0.3s ease",
+            }}
+          >
+            {category}
+          </button>
+  ))}
+</div>
+
+
+{/* <div
+        className="d-flex justify-content-center flex-wrap gap-3 mb-4 px-2"
+        style={{ userSelect: "none" }}
+        >
+        
+        
+        <ul className="nav nav-tabs mb-3">
+        {["همه", "عمومی", "مدرسه", "کودک", "خانواده", "بزرگسال"].map((category) => (
+          <li className="nav-item" key={category}>
+          <button
+          className={`nav-link ${selectedCategory === category ? "active" : ""}`}
+          onClick={() => setSelectedCategory(category)}
+          >
+          {category}
+          </button>
+          </li>
+          ))}
+          </ul>
+          
+          </div> */}
+
+
       <div className="row g-3">
-        {initialExams.map((exam) => {
+        {filteredExams.map((exam) => {
           const quantity = getQuantity(exam.id);
           const controlsVisible = showControls[exam.id] || quantity > 0;
+          const isFlipped = flippedCards[exam.id] || false;
 
+          
           return (
             <div key={exam.id} className="col-12 col-md-6 col-lg-4">
+                 {/* ⬇️ ظرف چرخش */}
+              <div className="flip-card-container">
+                <div className={`flip-card ${isFlipped ? "flipped" : ""}`}>
+                  {/* --- جلو --- */}
               <div
                 className={`card card-e h-100 shadow-sm d-flex flex-row ${
                   exam.comingSoon ? "opacity-50" : ""
                 }`}
                 style={{ minHeight: "180px" }}
-              >
+                >
                 {exam.image && (
                   <img
-                    src={exam.image}
-                    alt={exam.title}
-                    className="img-fluid rounded-circle me-3 align-self-center"
-                    style={{
-                      width: "100px",
-                      height: "100px",
-                      objectFit: "cover",
-                    }}
+                  src={exam.image}
+                  alt={exam.title}
+                  className="img-fluid rounded-circle me-3 align-self-center"
+                  style={{
+                    width: "100px",
+                    height: "100px",
+                    objectFit: "cover",
+                  }}
                   />
                 )}
 
@@ -216,10 +315,21 @@ const CognitiveMap = () => {
                   className="card-body card-w d-flex flex-column justify-content-between"
                   style={{ flex: "1" }}
                 >
-                  <div>
-                    <h5 className="card-title fs-6">{exam.title}</h5>
-                    <p className="card-text small">{exam.description}</p>
-                  </div>
+                                   <div className="d-flex justify-content-between align-items-start">
+                                        <div>
+                                          <h5 className="card-title fs-6 mb-1">{exam.title}</h5>
+                                          <p className="card-text small mb-2">{exam.description}</p>
+                                        </div>
+              
+                                        <button
+                                          className="btn btn-sm btn-light ms-1 mt-1"
+                                          style={{ borderRadius: "50%" }}
+                                          onClick={() => toggleFlip(exam.id)}
+                                          aria-label="چرخش کارت"
+                                        >
+                                          <FaSyncAlt />
+                                        </button>
+                                      </div>
                   <p className="card-text fw-bold small">
                     قیمت: {toPersianDigits(exam.price.toLocaleString())} تومان
                   </p>
@@ -230,20 +340,21 @@ const CognitiveMap = () => {
                         className="btn btn-secondary btn-sm"
                         style={{ width: "100px", cursor: "not-allowed" }}
                         disabled
-                      >
+                        >
                         به‌زودی
                       </button>
                     </div>
                   ) : (
+                    <>
                     <div
-                      className="d-flex align-items-center gap-2 mt-2 justify-content-end"
+                      className="d-flex butt align-items-center gap-2 mt-2 justify-content-end"
                       style={{ minHeight: "32px" }}
-                    >
+                      >
                       <button
                         className="btn btn-primary btn-sm"
                         style={{ width: "100px" }}
                         onClick={() => handleAddClick(exam.id, exam)}
-                      >
+                        >
                         سبد خرید
                       </button>
 
@@ -257,7 +368,7 @@ const CognitiveMap = () => {
                           borderRadius: "6px",
                         }}
                         aria-label="کاهش تعداد"
-                      >
+                        >
                         <FaMinus />
                       </button>
 
@@ -277,7 +388,7 @@ const CognitiveMap = () => {
                           borderColor: "#ced4da",
                         }}
                         aria-label="تعداد"
-                      />
+                        />
 
                       <button
                         className="btn btn-outline-primary btn-sm d-flex align-items-center justify-content-center"
@@ -288,18 +399,60 @@ const CognitiveMap = () => {
                           borderRadius: "6px",
                         }}
                         aria-label="افزایش تعداد"
-                      >
+                        >
                         <FaPlus />
                       </button>
                     </div>
-                  )}
+                    {/* <div
+                    className="d-flex align-items-center gap-2 mt-2 justify-content-end"
+                    style={{ minHeight: "32px" }}
+                    >
+                    <button
+                      className="btn btn-outline-md btn-sm"
+                      style={{ width: "100px" }}
+                      // onClick={}
+                      >
+                      معرفی آزمون
+                    </button> */}
+                    {/* <button
+                      className="btn btn-outline-md btn-sm"
+                      style={{ width: "100px" }}
+                      // onClick={}
+                      >
+                      گزارش
+                    </button> */}
+                  {/* </div> */}
+                  
+                      </>
+                
+              )}
                 </div>
               </div>
+
+                <div className="flip-card-back bg-back text-white p-4 rounded">
+                    <p className="mb-3" style={{fontSize: "13px"}}>
+                      <strong>{exam.desc}</strong> 
+                      
+                    </p>
+
+                    <button className="btn btn-light btn-sm">                      معرفی آزمون</button>
+
+                    <button
+                      className="btn btn-outline-light btn-sm mt-2"
+                      onClick={() => toggleFlip(exam.id)}
+                    >
+                      بازگشت
+                    </button>
+                  </div>
+            </div>
+            </div>
+            
             </div>
           );
         })}
       </div>
     </div>
+        </>
   );
 };
 

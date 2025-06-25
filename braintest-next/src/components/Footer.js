@@ -33,6 +33,11 @@ const Footer = () => {
                     ارتباط با ما
                     </Link> */}
                   </li>
+                  <li className="mt-2 mb-3">
+                    <Link href="#" passHref className="footer-link no-underline text-nowrap">
+                    سیاست حفاظت از اطلاعات شخصی
+                    </Link>
+                  </li>
                 </ul>
               </div>
               <div className="col-md-4">
@@ -46,7 +51,7 @@ const Footer = () => {
                       className="logo-p"
                       alt="لوگوی دانشگاه صنعتی شریف"
                     />
-                    <Link className="footer-link no-underline" href="#" passHref>
+                    <Link className="footer-link no-underline pe-2" href="#" passHref>
                       دانشگاه صنعتی شریف
                     </Link>
                   </li>
@@ -56,7 +61,7 @@ const Footer = () => {
                       className="logo-p"
                       alt="لوگوی دانشگاه صنعتی امیرکبیر"
                     />
-                    <Link href="#" passHref className="footer-link no-underline">
+                    <Link href="#" passHref className="footer-link no-underline pe-2">
                       دانشگاه صنعتی امیرکبیر
                     </Link>
                   </li>
@@ -66,7 +71,7 @@ const Footer = () => {
                       className="logo-p"
                       alt="لوگوی کلینیک مغز و شناخت"
                     />
-                    <Link className="footer-link no-underline" href="#" passHref>
+                    <Link className="footer-link no-underline pe-2" href="#" passHref>
                       کلینیک مغز و شناخت
                     </Link>
                   </li>
@@ -98,7 +103,7 @@ const Footer = () => {
                           fill="currentColor"
                         ></path>
                       </svg>
-                      <Link className="footer-link no-underline" href="/" passHref>
+                      <Link className="footer-link no-underline pe-2" href="/" passHref>
                         ایمیل:
                       </Link>
                     </span>

@@ -1,6 +1,7 @@
 import { FiPhone } from "react-icons/fi";
 import { FaHourglassHalf } from "react-icons/fa";
-import NavbarTop from "@/layout/Navbar/NavbarTop";
+import NavbarTop from "../../layout/Navbar/NavbarTop";
+import Link from "next/link";
 
 function Article() {
   const columns = [
@@ -12,13 +13,13 @@ function Article() {
         افزایش دهند.
       </p>
       <section id="section1" tabIndex={-1} className="text-end">
-        <h6 style={{ fontWeight: "bold" }}>- مغز متفاوت، نه معیوب</h6>
+        <h6 style={{ fontWeight: "bold" }} className="mb-2">- مغز متفاوت، نه معیوب</h6>
         <p>
           در مغز افراد مبتلا به ADHD معمولاً تفاوت‌هایی دیده می‌شود: <br /> حجم
           کمتر برخی نواحی مغز <br /> رشد کندتر در بخش‌های مرتبط با تمرکز <br />
           اختلال در تعادل دوپامین و نوراپی‌نفری
         </p>
-        <h6 style={{ fontWeight: "bold" }}>- دارو؛ شروعی برای تمرکز</h6>
+        <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">- دارو؛ شروعی برای تمرکز</h6>
         <p>
           دو دسته دارو برای کنترل ADHD وجود دارد:
           <br /> <strong>محرک‌ها:</strong> مثل ریتالین و آدرال، با افزایش تمرکز
@@ -29,17 +30,17 @@ function Article() {
     </>,
     // ستون 2
     <section id="section1" tabIndex={-1} className="text-end">
-      <h6 style={{ fontWeight: "bold" }}>- درمان رفتاری؛ یادگیری رفتار نو</h6>
+      <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">- درمان رفتاری؛ یادگیری رفتار نو</h6>
       <p>
         رفتاردرمانی به کودکان و والدین کمک می‌کند با راهکارهایی مثل تقویت مثبت،
         ساختاردهی محیط کلاس و آموزش مهارت‌های سازمانی، بهتر با ADHD کنار بیایند.
       </p>
-      <h6 style={{ fontWeight: "bold" }}>- CBT؛ مخصوص بزرگ‌ترها</h6>
+      <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">- CBT؛ مخصوص بزرگ‌ترها</h6>
       <p>
         درمان شناختی‌رفتاری (CBT) به افراد کمک می‌کند افکار منفی را شناسایی و
         رفتارهای مؤثرتر را جایگزین کنند—ویژه‌ی نوجوانان و بزرگسالان.
       </p>
-      <h6 style={{ fontWeight: "bold" }}>- سبک زندگی سالم؛ فراتر از دارو </h6>
+      <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">- سبک زندگی سالم؛ فراتر از دارو </h6>
       <p>
         <strong> تغذیه مناسب:</strong> امگا ۳، سبزیجات و پروتئین بدون چربی
         <br />
@@ -50,13 +51,13 @@ function Article() {
     </section>,
     // ستون 3
     <section id="section2" tabIndex={-1} className="text-end">
-      <h6 style={{ fontWeight: "bold" }}>- زندگی با ADHD؛ سخت ولی شدنی</h6>
+      <h6 style={{ fontWeight: "bold" }} className="mb-2">- زندگی با ADHD؛ سخت ولی شدنی</h6>
       <p>
         با حمایت درست، افراد مبتلا به ADHD می‌توانند در مدرسه، شغل و زندگی
         اجتماعی موفق باشند. بسیاری از آن‌ها با شناخت بهتر خود و کمک تخصصی، به
         موفقیت‌های بزرگی دست یافته‌اند.
       </p>
-      <h6 style={{ fontWeight: "bold" }}>- حمایت؛ کلید موفقیت بلندمدت</h6>
+      <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2 pe-2">- حمایت؛ کلید موفقیت بلندمدت</h6>
       <p className="border-end border-3 pe-4">
         ADHD نیاز به درک چندجانبه دارد. با درمان، آموزش، حمایت و سبک زندگی سالم،
         می‌توان کیفیت زندگی را به‌طور چشمگیری افزایش داد. آینده درمان این
@@ -78,7 +79,7 @@ function Article() {
             </div>
           ))}
         </div>
-        <div className="d-flex justify-content-between align-items-center px-3 text-center mt-3">
+         <div className="d-flex justify-content-between align-items-center px-3 text-center mt-3">
           <p>تاریخ انتشار : ... </p>
             <a
               href="https://www.braintest.ir"

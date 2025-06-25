@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 function MainImage() {
   return (
     <>
@@ -23,52 +25,52 @@ function MainImage() {
             سفر آموزشی ما از اینجا آغاز می‌شود:
           </div>
 
-          <a
+          <Link
             href="#section1"
             className="fs-6 text-decoration-none hover-underline"
           >
             - نشانه‌های افسردگی را بشناسید
-          </a>
+          </Link>
 
           {/* آیتم با زیرمجموعه */}
           <div>
-            <a
+            <Link
               href="#section2"
               className="fs-6 text-decoration-none hover-underline"
             >
               - افسردگی قابل درمان است
-            </a>
+            </Link>
             <div
               className="ms-4 d-flex flex-column mt-1"
               style={{ gap: "0.25rem" }}
             >
-              <a
+              <Link
                 href="#section2-1"
                 className="pe-4 text-decoration-none hover-underline"
               >
                 • دارو درمانی
-              </a>
-              <a
-                href="#section2-2"
+              </Link>
+              <Link
+                href="#section2"
                 className="pe-4 text-decoration-none hover-underline"
               >
                 • روان‌درمانی
-              </a>
+              </Link>
             </div>
           </div>
 
-          <a
-            href="#section3"
+          <Link
+            href="#section2"
             className="fs-6 text-decoration-none hover-underline"
           >
             - چرا دچار افسردگی می‌شویم؟
-          </a>
-          <a
-            href="#section3"
+          </Link>
+          <Link
+            href="#section2"
             className="fs-6 text-decoration-none hover-underline"
           >
             - مراقبت‌های فردی در کنار درمان
-          </a>
+          </Link>
         </div>
       </div>
 

@@ -1,6 +1,7 @@
 import { Form, Formik } from "formik";
 import * as yup from "yup";
 import FormikControl from "./FormikComponents/FormikControl";
+import Link from "next/link";
 
 const initialvalues = {
   user_name: "",
@@ -69,18 +70,18 @@ const Register = () => {
                     <button className="login100-form-btn">ورود</button>
                   </div>
                   <div className="text-center p-t-12 p-b-45">
-                    <a className="txt2" href="#">
+                    <Link className="txt2" href="#">
                       فراموش کردید؟
-                    </a>
+                    </Link>
                   </div>
                   <div className="text-center pos-absolute m-auto w-100 bottom-0">
-                    <a className="txt2" href="#">
+                    <Link className="txt2" href="#">
                       ثبت نام
                       <i
                         className="fa fa-long-arrow-left m-l-5 p-r-10"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </div>
                 </Form>
                 <div className="login100-pic js-tilt" data-tilt>

@@ -11,6 +11,8 @@ __turbopack_context__.s({
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$dayjs$2f$dayjs$2e$min$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/dayjs/dayjs.min.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$jalaliday$2f$dist$2f$jalaliday$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/jalaliday/dist/jalaliday.esm.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
+;
 ;
 ;
 ;
@@ -21,30 +23,47 @@ function Header() {
         className: "text-center py-2 border-bottom",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "d-flex justify-content-between px-3",
+                className: "d-flex justify-content-between align-items-center px-3",
                 children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                         href: "https://www.braintest.ir",
-                        class: "site-link  text-decoration-none",
+                        className: "site-link text-decoration-none",
                         target: "_blank",
                         rel: "noopener noreferrer",
                         children: "www.braintest.ir"
                     }, void 0, false, {
                         fileName: "[project]/src/pages/adhd/Header.js",
-                        lineNumber: 12,
+                        lineNumber: 13,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                            src: "/assets/Images/logo (2).png",
+                            alt: "logo",
+                            style: {
+                                width: "90px"
+                            }
+                        }, void 0, false, {
+                            fileName: "[project]/src/pages/adhd/Header.js",
+                            lineNumber: 23,
+                            columnNumber: 11
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "[project]/src/pages/adhd/Header.js",
+                        lineNumber: 22,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                         children: today
                     }, void 0, false, {
                         fileName: "[project]/src/pages/adhd/Header.js",
-                        lineNumber: 21,
+                        lineNumber: 30,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/pages/adhd/Header.js",
-                lineNumber: 11,
+                lineNumber: 12,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -54,21 +73,21 @@ function Header() {
                     style: {
                         fontSize: "30px"
                     },
-                    children: '"ADHD؛ راهکارهایی برای آرامش کودک شما"'
+                    children: "\"ADHD؛ راهکارهایی برای آرامش کودک شما\""
                 }, void 0, false, {
                     fileName: "[project]/src/pages/adhd/Header.js",
-                    lineNumber: 24,
+                    lineNumber: 34,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/pages/adhd/Header.js",
-                lineNumber: 23,
+                lineNumber: 33,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/pages/adhd/Header.js",
-        lineNumber: 10,
+        lineNumber: 11,
         columnNumber: 5
     }, this);
 }
@@ -89,6 +108,8 @@ __turbopack_context__.s({
     "default": (()=>__TURBOPACK__default__export__)
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
+;
 ;
 function MainImage() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -108,7 +129,7 @@ function MainImage() {
                         }
                     }, void 0, false, {
                         fileName: "[project]/src/pages/adhd/MainImage.js",
-                        lineNumber: 5,
+                        lineNumber: 7,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -123,55 +144,55 @@ function MainImage() {
                                 children: "سفر آموزشی ما از اینجا آغاز می‌شود:"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/adhd/MainImage.js",
-                                lineNumber: 22,
+                                lineNumber: 24,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 href: "#section1",
                                 className: "fs-6 text-decoration-none hover-underline",
                                 children: "- چرا این همکاری فرصت طلایی شماست؟"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/adhd/MainImage.js",
-                                lineNumber: 26,
+                                lineNumber: 28,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 href: "#section2",
                                 className: "fs-6 text-decoration-none hover-underline",
                                 children: "- عضویت در شبکه پیشرو روانشناسان ایران"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/adhd/MainImage.js",
-                                lineNumber: 32,
+                                lineNumber: 34,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 href: "#section3",
                                 className: "fs-6 text-decoration-none hover-underline",
                                 children: "- دسترسی به آزمون‌های معتبر و اقتصادی"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/adhd/MainImage.js",
-                                lineNumber: 38,
+                                lineNumber: 40,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 href: "#section4",
                                 className: "fs-6 text-decoration-none hover-underline",
                                 children: "- همکاری ویژه و استثنایی با BRAINTEST!"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/adhd/MainImage.js",
-                                lineNumber: 44,
+                                lineNumber: 46,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/pages/adhd/MainImage.js",
-                        lineNumber: 18,
+                        lineNumber: 20,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/pages/adhd/MainImage.js",
-                lineNumber: 4,
+                lineNumber: 6,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("hr", {
@@ -181,7 +202,7 @@ function MainImage() {
                 }
             }, void 0, false, {
                 fileName: "[project]/src/pages/adhd/MainImage.js",
-                lineNumber: 53,
+                lineNumber: 55,
                 columnNumber: 7
             }, this)
         ]
@@ -416,6 +437,8 @@ __turbopack_context__.s({
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$Navbar$2f$NavbarTop$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/layout/Navbar/NavbarTop.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
+;
 ;
 ;
 ;
@@ -430,7 +453,7 @@ function Article() {
                     children: "عوامل محیطی مثل مصرف سیگار یا الکل در بارداری، زایمان زودرس، قرار گرفتن در معرض سرب و استرس‌های خانوادگی می‌توانند احتمال ابتلا به ADHD را افزایش دهند."
                 }, void 0, false, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 9,
+                    lineNumber: 10,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -442,10 +465,11 @@ function Article() {
                             style: {
                                 fontWeight: "bold"
                             },
+                            className: "mb-2",
                             children: "- مغز متفاوت، نه معیوب"
                         }, void 0, false, {
                             fileName: "[project]/src/pages/adhd/page.js",
-                            lineNumber: 15,
+                            lineNumber: 16,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -453,36 +477,37 @@ function Article() {
                                 "در مغز افراد مبتلا به ADHD معمولاً تفاوت‌هایی دیده می‌شود: ",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                     fileName: "[project]/src/pages/adhd/page.js",
-                                    lineNumber: 17,
+                                    lineNumber: 18,
                                     columnNumber: 70
                                 }, this),
                                 " حجم کمتر برخی نواحی مغز ",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                     fileName: "[project]/src/pages/adhd/page.js",
-                                    lineNumber: 18,
+                                    lineNumber: 19,
                                     columnNumber: 31
                                 }, this),
                                 " رشد کندتر در بخش‌های مرتبط با تمرکز ",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                     fileName: "[project]/src/pages/adhd/page.js",
-                                    lineNumber: 18,
+                                    lineNumber: 19,
                                     columnNumber: 74
                                 }, this),
                                 "اختلال در تعادل دوپامین و نوراپی‌نفری"
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/pages/adhd/page.js",
-                            lineNumber: 16,
+                            lineNumber: 17,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                             style: {
                                 fontWeight: "bold"
                             },
+                            className: "mt-3 mb-2",
                             children: "- دارو؛ شروعی برای تمرکز"
                         }, void 0, false, {
                             fileName: "[project]/src/pages/adhd/page.js",
-                            lineNumber: 21,
+                            lineNumber: 22,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -490,7 +515,7 @@ function Article() {
                                 "دو دسته دارو برای کنترل ADHD وجود دارد:",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                     fileName: "[project]/src/pages/adhd/page.js",
-                                    lineNumber: 24,
+                                    lineNumber: 25,
                                     columnNumber: 11
                                 }, this),
                                 " ",
@@ -498,13 +523,13 @@ function Article() {
                                     children: "محرک‌ها:"
                                 }, void 0, false, {
                                     fileName: "[project]/src/pages/adhd/page.js",
-                                    lineNumber: 24,
+                                    lineNumber: 25,
                                     columnNumber: 18
                                 }, this),
                                 " مثل ریتالین و آدرال، با افزایش تمرکز",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                     fileName: "[project]/src/pages/adhd/page.js",
-                                    lineNumber: 25,
+                                    lineNumber: 26,
                                     columnNumber: 11
                                 }, this),
                                 " ",
@@ -512,20 +537,20 @@ function Article() {
                                     children: "غیرمحرک‌ها:"
                                 }, void 0, false, {
                                     fileName: "[project]/src/pages/adhd/page.js",
-                                    lineNumber: 25,
+                                    lineNumber: 26,
                                     columnNumber: 18
                                 }, this),
                                 " مثل استراترا یا گوانفاسین، مناسب در صورت عدم تحمل محرک‌ها"
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/pages/adhd/page.js",
-                            lineNumber: 22,
+                            lineNumber: 23,
                             columnNumber: 9
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 14,
+                    lineNumber: 15,
                     columnNumber: 7
                 }, this)
             ]
@@ -540,44 +565,47 @@ function Article() {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "mt-3 mb-2",
                     children: "- درمان رفتاری؛ یادگیری رفتار نو"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 32,
+                    lineNumber: 33,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                     children: "رفتاردرمانی به کودکان و والدین کمک می‌کند با راهکارهایی مثل تقویت مثبت، ساختاردهی محیط کلاس و آموزش مهارت‌های سازمانی، بهتر با ADHD کنار بیایند."
                 }, void 0, false, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 33,
+                    lineNumber: 34,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "mt-3 mb-2",
                     children: "- CBT؛ مخصوص بزرگ‌ترها"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 37,
+                    lineNumber: 38,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                     children: "درمان شناختی‌رفتاری (CBT) به افراد کمک می‌کند افکار منفی را شناسایی و رفتارهای مؤثرتر را جایگزین کنند—ویژه‌ی نوجوانان و بزرگسالان."
                 }, void 0, false, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 38,
+                    lineNumber: 39,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "mt-3 mb-2",
                     children: "- سبک زندگی سالم؛ فراتر از دارو "
                 }, void 0, false, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 42,
+                    lineNumber: 43,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -586,59 +614,59 @@ function Article() {
                             children: " تغذیه مناسب:"
                         }, void 0, false, {
                             fileName: "[project]/src/pages/adhd/page.js",
-                            lineNumber: 44,
+                            lineNumber: 45,
                             columnNumber: 9
                         }, this),
                         " امگا ۳، سبزیجات و پروتئین بدون چربی",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/adhd/page.js",
-                            lineNumber: 45,
+                            lineNumber: 46,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                             children: " ورزش منظم: "
                         }, void 0, false, {
                             fileName: "[project]/src/pages/adhd/page.js",
-                            lineNumber: 46,
+                            lineNumber: 47,
                             columnNumber: 9
                         }, this),
                         " کمک به تمرکز و خلق بهتر ",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/adhd/page.js",
-                            lineNumber: 46,
+                            lineNumber: 47,
                             columnNumber: 63
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                             children: " خواب باکیفیت:"
                         }, void 0, false, {
                             fileName: "[project]/src/pages/adhd/page.js",
-                            lineNumber: 47,
+                            lineNumber: 48,
                             columnNumber: 9
                         }, this),
                         " برنامه منظم خواب = کاهش علائم ",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/adhd/page.js",
-                            lineNumber: 47,
+                            lineNumber: 48,
                             columnNumber: 71
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                             children: "مدیتیشن و یوگا: "
                         }, void 0, false, {
                             fileName: "[project]/src/pages/adhd/page.js",
-                            lineNumber: 48,
+                            lineNumber: 49,
                             columnNumber: 9
                         }, this),
                         " برای آرامش ذهن"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 43,
+                    lineNumber: 44,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/pages/adhd/page.js",
-            lineNumber: 31,
+            lineNumber: 32,
             columnNumber: 5
         }, this),
         // ستون 3
@@ -651,27 +679,29 @@ function Article() {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "mb-2",
                     children: "- زندگی با ADHD؛ سخت ولی شدنی"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 53,
+                    lineNumber: 54,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                     children: "با حمایت درست، افراد مبتلا به ADHD می‌توانند در مدرسه، شغل و زندگی اجتماعی موفق باشند. بسیاری از آن‌ها با شناخت بهتر خود و کمک تخصصی، به موفقیت‌های بزرگی دست یافته‌اند."
                 }, void 0, false, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 54,
+                    lineNumber: 55,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "mt-3 mb-2 pe-2",
                     children: "- حمایت؛ کلید موفقیت بلندمدت"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 59,
+                    lineNumber: 60,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -679,13 +709,13 @@ function Article() {
                     children: "ADHD نیاز به درک چندجانبه دارد. با درمان، آموزش، حمایت و سبک زندگی سالم، می‌توان کیفیت زندگی را به‌طور چشمگیری افزایش داد. آینده درمان این اختلال، در مسیر شخصی‌سازی و درک بهتر فردی است."
                 }, void 0, false, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 60,
+                    lineNumber: 61,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/pages/adhd/page.js",
-            lineNumber: 52,
+            lineNumber: 53,
             columnNumber: 5
         }, this)
     ];
@@ -698,7 +728,7 @@ function Article() {
                     children: "ADHD فقط ژنتیک نیست!"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 73,
+                    lineNumber: 74,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -708,36 +738,45 @@ function Article() {
                             children: content
                         }, i, false, {
                             fileName: "[project]/src/pages/adhd/page.js",
-                            lineNumber: 76,
+                            lineNumber: 77,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 74,
+                    lineNumber: 75,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "text-center mt-3",
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                        href: "https://www.braintest.ir",
-                        class: "site-link  text-decoration-none",
-                        target: "_blank",
-                        rel: "noopener noreferrer",
-                        children: "www.braintest.ir"
-                    }, void 0, false, {
-                        fileName: "[project]/src/pages/adhd/page.js",
-                        lineNumber: 82,
-                        columnNumber: 11
-                    }, this)
-                }, void 0, false, {
+                    className: "d-flex justify-content-between align-items-center px-3 text-center mt-3",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                            children: "تاریخ انتشار : ... "
+                        }, void 0, false, {
+                            fileName: "[project]/src/pages/adhd/page.js",
+                            lineNumber: 83,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            href: "https://www.braintest.ir",
+                            className: "site-link  text-decoration-none",
+                            target: "_blank",
+                            rel: "noopener noreferrer",
+                            children: "www.braintest.ir"
+                        }, void 0, false, {
+                            fileName: "[project]/src/pages/adhd/page.js",
+                            lineNumber: 84,
+                            columnNumber: 13
+                        }, this)
+                    ]
+                }, void 0, true, {
                     fileName: "[project]/src/pages/adhd/page.js",
-                    lineNumber: 81,
-                    columnNumber: 9
+                    lineNumber: 82,
+                    columnNumber: 10
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/pages/adhd/page.js",
-            lineNumber: 72,
+            lineNumber: 73,
             columnNumber: 7
         }, this)
     }, void 0, false);

@@ -1,18 +1,18 @@
 "use client";
 
-import InitScripts from '../components/InitScripts';
+import InitScripts from "../components/InitScripts";
 import "./globals.css";
 
 import { Provider } from "react-redux";
 import { store } from "../redux/store";
+import { CartProvider } from "../context/CartContext";
+import Script from "next/script";
 
-import { CartProvider } from "../context/CartContext"; // مسیر دقیق نسبت به پروژه شما
 
 export default function RootLayout({ children }) {
   return (
     <html lang="fa" dir="rtl">
       <head>
-        {/* CDNs */}
         <link
           href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
           rel="stylesheet"
@@ -34,7 +34,6 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
         />
         <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-
         <link rel="stylesheet" href="/auth/css/main.css" />
         <link rel="stylesheet" href="/auth/css/util.css" />
       </head>
@@ -42,6 +41,10 @@ export default function RootLayout({ children }) {
         <Provider store={store}>
           <CartProvider>
             {children}
+            {/* <Script
+              src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/bootstrap.bundle.min.js"
+              strategy="beforeInteractive"
+            /> */}
           </CartProvider>
         </Provider>
         <InitScripts />

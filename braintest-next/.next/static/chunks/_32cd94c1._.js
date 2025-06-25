@@ -11,6 +11,8 @@ __turbopack_context__.s({
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$dayjs$2f$dayjs$2e$min$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/dayjs/dayjs.min.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$jalaliday$2f$dist$2f$jalaliday$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/jalaliday/dist/jalaliday.esm.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
+;
 ;
 ;
 ;
@@ -21,17 +23,17 @@ function Header() {
         className: "text-center py-2 border-bottom",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "d-flex justify-content-between align-items-center px-3",
+                className: "d-flex justify-content-between px-3",
                 children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                         href: "https://www.braintest.ir",
-                        className: "site-link  text-decoration-none",
+                        className: "site-link text-decoration-none",
                         target: "_blank",
                         rel: "noopener noreferrer",
                         children: "www.braintest.ir"
                     }, void 0, false, {
                         fileName: "[project]/src/pages/ParentTitle/Header.js",
-                        lineNumber: 12,
+                        lineNumber: 13,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -43,52 +45,25 @@ function Header() {
                             }
                         }, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Header.js",
-                            lineNumber: 22,
+                            lineNumber: 23,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/pages/ParentTitle/Header.js",
-                        lineNumber: 21,
-                        columnNumber: 9
+                        lineNumber: 22,
+                        columnNumber: 13
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                         children: today
                     }, void 0, false, {
                         fileName: "[project]/src/pages/ParentTitle/Header.js",
-                        lineNumber: 29,
+                        lineNumber: 30,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/pages/ParentTitle/Header.js",
-                lineNumber: 11,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "d-flex justify-content-between px-3",
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                        href: "https://www.braintest.ir",
-                        className: "site-link text-decoration-none",
-                        target: "_blank",
-                        rel: "noopener noreferrer",
-                        children: "www.braintest.ir"
-                    }, void 0, false, {
-                        fileName: "[project]/src/pages/ParentTitle/Header.js",
-                        lineNumber: 32,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                        children: today
-                    }, void 0, false, {
-                        fileName: "[project]/src/pages/ParentTitle/Header.js",
-                        lineNumber: 41,
-                        columnNumber: 9
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/src/pages/ParentTitle/Header.js",
-                lineNumber: 31,
+                lineNumber: 12,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -98,21 +73,21 @@ function Header() {
                     style: {
                         fontSize: "40px"
                     },
-                    children: '"سبک‌های فرزندپروری و تأثیر آن بر شخصیت کودک"'
+                    children: `"سبک‌های فرزندپروری و تأثیر آن بر شخصیت کودک"`
                 }, void 0, false, {
                     fileName: "[project]/src/pages/ParentTitle/Header.js",
-                    lineNumber: 44,
+                    lineNumber: 36,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/pages/ParentTitle/Header.js",
-                lineNumber: 43,
+                lineNumber: 35,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/pages/ParentTitle/Header.js",
-        lineNumber: 10,
+        lineNumber: 11,
         columnNumber: 5
     }, this);
 }
@@ -457,6 +432,8 @@ __turbopack_context__.s({
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$Navbar$2f$NavbarTop$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/layout/Navbar/NavbarTop.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
+;
 ;
 ;
 ;
@@ -471,7 +448,7 @@ function Article() {
                     children: "سبک‌های فرزندپروری به شیوه‌ها، نگرش‌ها و فضای عاطفی گفته می‌شود که والدین در تربیت فرزندان خود به‌کار می‌گیرند. با اینکه شخصیت کودکان تنها از سبک تربیتی والدین شکل نمی‌گیرد، پژوهش‌ها نشان می‌دهد این سبک‌ها تأثیر چشمگیری بر رشد رفتاری و شخصیتی کودک — حتی در بزرگسالی — دارند."
                 }, void 0, false, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 9,
+                    lineNumber: 10,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -483,10 +460,11 @@ function Article() {
                             style: {
                                 fontWeight: "bold"
                             },
+                            className: " mb-2",
                             children: "- سبک‌های فرزندپروری در یک نگاه"
                         }, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 16,
+                            lineNumber: 17,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -494,26 +472,26 @@ function Article() {
                                 "1. مستبدانه (Authoritarian) ",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                                    lineNumber: 18,
+                                    lineNumber: 19,
                                     columnNumber: 39
                                 }, this),
                                 "والدین سخت‌گیر، قانون‌محور و کم‌انعطاف هستند. ",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                                    lineNumber: 19,
+                                    lineNumber: 20,
                                     columnNumber: 57
                                 }, this),
                                 "از کودک اطاعت کامل می‌خواهند، بدون توضیح دلیل قوانین ",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                                    lineNumber: 20,
+                                    lineNumber: 21,
                                     columnNumber: 64
                                 }, this),
                                 ". ویژگی‌ها: نظم شدید، تنبیه، عدم گفت‌وگو اثرات: اضطراب، اعتمادبه‌نفس پایین، دروغ‌گویی برای اجتناب از تنبیه"
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 17,
+                            lineNumber: 18,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -521,32 +499,32 @@ function Article() {
                                 "2. مقتدرانه (Authoritative)",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                                    lineNumber: 26,
+                                    lineNumber: 27,
                                     columnNumber: 11
                                 }, this),
                                 " والدین قاطع اما انعطاف‌پذیر هستند. هم قوانین دارند، هم به نیاز و احساس کودک پاسخ می‌دهند. ",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                                    lineNumber: 27,
+                                    lineNumber: 28,
                                     columnNumber: 38
                                 }, this),
                                 "ویژگی‌ها: ارتباط مؤثر، حمایت عاطفی، مرزهای روشن",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                                    lineNumber: 29,
+                                    lineNumber: 30,
                                     columnNumber: 11
                                 }, this),
                                 "اثرات: اعتماد‌به‌نفس بالا، خودکنترلی، موفقیت اجتماعی"
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 24,
+                            lineNumber: 25,
                             columnNumber: 9
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 15,
+                    lineNumber: 16,
                     columnNumber: 7
                 }, this)
             ]
@@ -562,20 +540,20 @@ function Article() {
                         "3. سهل‌گیرانه (Permissive)",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 42,
+                            lineNumber: 43,
                             columnNumber: 9
                         }, this),
                         " والدین بسیار مهربان‌اند اما حد و مرز مشخصی تعیین نمی‌کنند. بیشتر ویژگی‌ها: آزادی زیاد، عدم نظم و انضباط. ",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 43,
+                            lineNumber: 44,
                             columnNumber: 49
                         }, this),
                         "اثرات: ضعف در خودکنترلی، ناتوانی در پذیرش مسئولیت"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 40,
+                    lineNumber: 41,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -583,36 +561,37 @@ function Article() {
                         "4. غفلت‌گر (Neglectful)",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 48,
+                            lineNumber: 49,
                             columnNumber: 9
                         }, this),
                         " والدین بی‌تفاوت یا درگیر مشکلات شخصی هستند و توجهی به نیازهای عاطفی یا رفتاری کودک ندارند. ویژگی‌ها: آزادی زیاد، عدم نظم و انضباط",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 50,
+                            lineNumber: 51,
                             columnNumber: 9
                         }, this),
                         "ویژگی‌ها: بی‌توجهی، نبود نظارت یا راهنمایی",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 52,
+                            lineNumber: 53,
                             columnNumber: 9
                         }, this),
                         "اثرات: احساس طردشدگی، مشکلات رفتاری و تحصیلی"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 46,
+                    lineNumber: 47,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: " my-2",
                     children: "- فرزندپروری مقتدرانه | تعادل بین قاطعیت و مهربانی"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 56,
+                    lineNumber: 57,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -620,32 +599,43 @@ function Article() {
                         "والدین مقتدر، قاطع اما حمایت‌گرند. قانون‌گذاری می‌کنند اما گوش هم می‌دهند. ",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 61,
+                            lineNumber: 62,
                             columnNumber: 18
                         }, this),
                         "قوانین روشن + گفت‌وگوی سازنده ",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 62,
+                            lineNumber: 63,
                             columnNumber: 39
                         }, this),
                         "تشویق به استقلال و مسئولیت‌پذیری ",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 63,
+                            lineNumber: 64,
                             columnNumber: 42
                         }, this),
                         "نتیجه = فرزندانی شاد، مستقل، با اعتماد‌به‌نفس و موفق در روابط اجتماعی"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 59,
+                    lineNumber: 60,
                     columnNumber: 7
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
+                    style: {
+                        fontWeight: "bold"
+                    },
+                    className: " mt-2",
+                    children: "- فرزندپروری سهل‌گیرانه | آزادی بدون مرز"
+                }, void 0, false, {
+                    fileName: "[project]/src/pages/ParentTitle/Article.js",
+                    lineNumber: 68,
+                    columnNumber: 8
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/pages/ParentTitle/Article.js",
-            lineNumber: 35,
+            lineNumber: 36,
             columnNumber: 5
         }, this),
         // ستون 3
@@ -654,95 +644,87 @@ function Article() {
             tabIndex: -1,
             className: "text-end",
             children: [
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
-                    style: {
-                        fontWeight: "bold"
-                    },
-                    children: "- فرزندپروری سهل‌گیرانه | آزادی بدون مرز"
-                }, void 0, false, {
-                    fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 69,
-                    columnNumber: 7
-                }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                     children: [
                         "والدین سهل‌گیر دوست‌داشتنی‌اند، اما اغلب بدون چارچوب مشخص.",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 74,
+                            lineNumber: 77,
                             columnNumber: 9
                         }, this),
                         "قانون کم، آزادی زیاد",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 76,
+                            lineNumber: 79,
                             columnNumber: 9
                         }, this),
                         " بیشتر دوست‌اند تا والد ",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 76,
+                            lineNumber: 79,
                             columnNumber: 39
                         }, this),
                         " نتیجه = کودکانی با خودکنترلی ضعیف، عملکرد پایین در مدرسه، گرایش به رفتارهای پرخطر"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 72,
+                    lineNumber: 75,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "my-2 pe-2",
                     children: "- فرزندپروری بی‌تفاوت (غفلت‌گرا) | کم‌توجه، کم‌ارتباط"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 79,
+                    lineNumber: 82,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                    className: "border-end border-3 pe-5",
+                    className: "border-end border-3 pe-4",
                     children: [
                         "این والدین اغلب از نظر عاطفی یا فیزیکی غایب‌اند و نیازهای کودک را نادیده می‌گیرند.",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 85,
+                            lineNumber: 88,
                             columnNumber: 9
                         }, this),
                         "پاسخ‌گویی و نظارت بسیار پایین",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 87,
+                            lineNumber: 90,
                             columnNumber: 9
                         }, this),
                         " ارتباط حداقلی با کودک ",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 87,
+                            lineNumber: 90,
                             columnNumber: 38
                         }, this),
                         " در موارد شدید، حتی آزار عاطفی یا فیزیکی ",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 88,
+                            lineNumber: 91,
                             columnNumber: 16
                         }, this),
                         " نتیجه = اعتماد به نفس پایین، مشکلات احساسی، روابط اجتماعی ضعیف، عملکرد تحصیلی نامناسب"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 82,
+                    lineNumber: 85,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "pe-2 my-3",
                     children: " - سبک فرزندپروری‌تان را بشناسید"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 91,
+                    lineNumber: 94,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -750,13 +732,13 @@ function Article() {
                     children: "با آزمون سبک فرزندپروری بامریند می‌توانید درک دقیقی از روش تربیتی خود پیدا کرده و در صورت نیاز، تغییرات مثبتی ایجاد کنید."
                 }, void 0, false, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 92,
+                    lineNumber: 95,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/pages/ParentTitle/Article.js",
-            lineNumber: 68,
+            lineNumber: 73,
             columnNumber: 5
         }, this)
     ];
@@ -769,7 +751,7 @@ function Article() {
                     children: "کدام سبک فرزندپروری آینده بهتری برای کودکتان می‌سازد؟"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 104,
+                    lineNumber: 107,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -779,45 +761,36 @@ function Article() {
                             children: content
                         }, i, false, {
                             fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 109,
+                            lineNumber: 112,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 107,
+                    lineNumber: 110,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "d-flex justify-content-between align-items-center px-3 text-center mt-3",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                            children: "تاریخ انتشار : ... "
-                        }, void 0, false, {
-                            fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 115,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                            href: "https://www.braintest.ir",
-                            className: "site-link  text-decoration-none",
-                            target: "_blank",
-                            rel: "noopener noreferrer",
-                            children: "www.braintest.ir"
-                        }, void 0, false, {
-                            fileName: "[project]/src/pages/ParentTitle/Article.js",
-                            lineNumber: 116,
-                            columnNumber: 13
-                        }, this)
-                    ]
-                }, void 0, true, {
+                    className: "text-center mt-3",
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                        href: "https://www.braintest.ir",
+                        className: "site-link text-decoration-none",
+                        target: "_blank",
+                        rel: "noopener noreferrer",
+                        children: "www.braintest.ir"
+                    }, void 0, false, {
+                        fileName: "[project]/src/pages/ParentTitle/Article.js",
+                        lineNumber: 118,
+                        columnNumber: 11
+                    }, this)
+                }, void 0, false, {
                     fileName: "[project]/src/pages/ParentTitle/Article.js",
-                    lineNumber: 114,
+                    lineNumber: 117,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/pages/ParentTitle/Article.js",
-            lineNumber: 103,
+            lineNumber: 106,
             columnNumber: 7
         }, this)
     }, void 0, false);
