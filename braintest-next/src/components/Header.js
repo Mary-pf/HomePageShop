@@ -3,7 +3,7 @@ import NavbarBottom from "@/layout/Navbar/NavbarBottom";
 
 const Header = () => {
   return (
-    <header>
+    <header style={{backgroundColor: "#cad2c5"}}>
       <NavbarTop />
       <NavbarBottom />
     </header>

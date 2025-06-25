@@ -46,7 +46,18 @@ body {
 
 .navbar {
   background: var(--clr-primary-2);
+
+  width: calc(100vw - 40px) !important;  /* ۱۰ پیکسل کمتر از عرض کل ویوپورت */
+
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+
+  border-radius: 10px;
+  padding: 10px 20px;
+  box-sizing: border-box;
 }
+
 
 /* --- استایل پیش‌فرض دسکتاپ --- */
 .top {
@@ -153,13 +164,22 @@ body {
 }
 
 .navbar-bottom {
-  margin-top: 75px;
-  background: var(--clr-primary-2);
+  /* margin-top: 85px; */
   display: flex;
   justify-content: space-between;
+  padding-top: 15px;
+  align-items: center;
+  background: radial-gradient(ellipse at top, #2f727d 40%, #2c3e50);
+  padding-bottom: 10px;
+  width: 96%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 0 0 20px 20px;
+
   box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
-  padding-bottom: 20px;
 }
+
 
 .navbar-collapse {
   display: flex;
@@ -182,7 +202,17 @@ body {
 .nav-link {
   text-align: center;
   padding: 8px 12px;
-  color: var(--clr-white) !important;
+  color: white !important;
+  font-size: 18px !important;
+  font-weight: bold !important;
+}
+
+body.dark Header {
+  background-color: var(--clr-primary) !important;
+}
+
+body.dark .navbar-bottom{
+  background: linear-gradient(90deg, #9ca0a5, #4d4d4f);
 }
 
 .btn-login {
@@ -1243,7 +1273,7 @@ body.dark {
 /* برای نوار ناوبری */
 
 body.dark .navbar {
-  background-color: var(--clr-primary);
+  background-color: #34485f;
 }
 
 body.dark .btn-login button {
@@ -1360,7 +1390,7 @@ body.dark .dark-img {
 
 .nav-txt{
   font-size: 1.2rem !important;
-  color: white !important;
+  color: #333 !important;
   text-shadow: 1px 1px 0px rgb(255, 255, 255);
   font-weight: bold;
 
@@ -1873,6 +1903,8 @@ nav ul li a:hover {
   20%, 60% { transform: translateX(-5px) }
   40%, 80% { transform: translateX(5px) }
 }
+
+
 
 
 

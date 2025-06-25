@@ -15,7 +15,6 @@
     "bootstrap": "^5.3.7",
     "dayjs": "^1.11.13",
     "formik": "^2.4.6",
-    "framer-motion": "^12.19.1",
     "gsap": "^3.13.0",
     "jalaliday": "^2.3.0",
     "lodash-es": "^4.17.21",

@@ -1,7 +1,7 @@
 
 const NavbarBottom = () => {
   return (
-    <nav className="navbar-bottom navbar-expand-lg">
+    <nav className="navbar-bottom navbar-expand-lg" style={{paddingTop:"100px"}}>
       <div className="container">
         {/* <!-- دکمه همبرگری --> */}
         <button
@@ -24,12 +24,22 @@ const NavbarBottom = () => {
                 خانه
               </a>
             </li>
-            <li className="nav-item">
+            <li className="nav-item pe-4">
               <a className="nav-link" href="#">
                 نقشه شناخت
               </a>
             </li>
-            <li className="nav-item dropdown">
+            <li className="nav-item pe-4">
+              <a className="nav-link" href="#">
+                اشتراک VIP
+              </a>
+            </li>
+            <li className="nav-item pe-4">
+              <a className="nav-link" href="#">
+                آزمون‌ها
+              </a>
+            </li>
+            <li className="nav-item dropdown pe-4">
               <a
                 className="nav-link dropdown-toggle"
                 href="#"
@@ -83,7 +93,7 @@ const NavbarBottom = () => {
                 </li>
               </ul>
             </li>
-            <li className="nav-item">
+            <li className="nav-item pe-4">
               <a className="nav-link ms-2" href="#">
                 وبلاگ
               </a>

@@ -41,6 +41,13 @@ body {
 
 .navbar {
   background: var(--clr-primary-2);
+  box-sizing: border-box;
+  border-radius: 10px;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 10px 20px;
+  width: calc(100vw - 40px) !important;
 }
 
 .top {
@@ -160,10 +167,16 @@ body {
 }
 
 .navbar-bottom {
-  background: var(--clr-primary-2);
+  background: radial-gradient(at top, #2f727d 40%, #2c3e50);
+  border-radius: 0 0 20px 20px;
   justify-content: space-between;
-  margin-top: 75px;
-  padding-bottom: 20px;
+  align-items: center;
+  width: 96%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 15px;
+  padding-bottom: 10px;
   display: flex;
   box-shadow: 0 4px 8px #0003;
 }
@@ -189,7 +202,17 @@ body {
 .nav-link {
   text-align: center;
   padding: 8px 12px;
-  color: var(--clr-white) !important;
+  color: #fff !important;
+  font-size: 18px !important;
+  font-weight: bold !important;
+}
+
+body.dark Header {
+  background-color: var(--clr-primary) !important;
+}
+
+body.dark .navbar-bottom {
+  background: linear-gradient(90deg, #9ca0a5, #4d4d4f);
 }
 
 .btn-login {
@@ -1115,7 +1138,7 @@ body.dark {
 }
 
 body.dark .navbar {
-  background-color: var(--clr-primary);
+  background-color: #34485f;
 }
 
 body.dark .btn-login button {
@@ -1219,7 +1242,7 @@ body.dark .dark-img {
 .nav-txt {
   text-shadow: 1px 1px #fff;
   font-weight: bold;
-  color: #fff !important;
+  color: #333 !important;
   font-size: 1.2rem !important;
 }
 
