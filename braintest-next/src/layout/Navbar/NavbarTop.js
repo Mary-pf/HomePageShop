@@ -61,7 +61,7 @@ const NavbarTop = () => {
         <img
           className="navbar-brand ms-4"
           style={{width: "60px"}}
-          src="/assets/Images/1002832829.png"
+          src="/assets/Images/1002832919.png"
           alt="Logo"
         />
         <div className="centered-text">

@@ -76,7 +76,7 @@ const Login = () => {
           <div className="login100-form validate-form d-flex flex-column align-items-center justify-content-center">
             {step === 1 && (
               <>
-                <h2 className="mb-4">ورود / ثبت‌نام</h2>
+                <h2 className="txt-4 mb-4">ورود / ثبت‌نام</h2>
                 <Formik
                   initialValues={{ phone: "" }}
                   validationSchema={PhoneSchema}
@@ -164,7 +164,7 @@ const Login = () => {
               alignItems: "center",
             }}
           >
-            <img src="/assets/Images/logo (2).png" alt="IMG" />
+            <img src="/assets/Images/logo (2).png" alt="IMG" style={{width: "70%"}} />
             <p
               style={{
                 marginTop: "10px",

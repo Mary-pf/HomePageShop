@@ -211,9 +211,6 @@ body.dark Header {
   background-color: var(--clr-primary) !important;
 }
 
-body.dark .navbar-bottom{
-  background: linear-gradient(90deg, #9ca0a5, #4d4d4f);
-}
 
 .btn-login {
   position: absolute;
@@ -231,6 +228,10 @@ body.dark .navbar-bottom{
   cursor: pointer;
   text-align: center;
   margin-bottom: 100px !important;
+}
+
+.txt-4{
+  color: #333 !important;
 }
 
 @media (max-width: 600px) {
@@ -492,9 +493,9 @@ body.dark .dropdown-suggestions li {
     padding-top: 3px;
     margin: 0 10px;
     flex-grow: 1;
-    white-space: nowrap;        /* تک خطی */
-    overflow: hidden;           /* مخفی کردن اضافه */
-    text-overflow: ellipsis;    /* نمایش ... اگر متن طولانی بود */
+    white-space: nowrap;        
+    overflow: hidden;         
+    text-overflow: ellipsis;  
     text-align: center;
     text-shadow: none;
   }
@@ -1282,7 +1283,7 @@ body.dark .btn-login button {
 }
 
 body.dark .navbar-bottom {
-  background-color: var(--clr-primary);
+  /* background-color: var(--clr-primary); */
   color: var(--clr-white) !important;
 }
 
@@ -1902,6 +1903,11 @@ nav ul li a:hover {
   0%, 100% { transform: translateX(0px) }
   20%, 60% { transform: translateX(-5px) }
   40%, 80% { transform: translateX(5px) }
+}
+
+
+body.dark .navbar-bottom{
+  background: linear-gradient(ellipse at top, #844092, #4d4d4f) !important;
 }
 
 

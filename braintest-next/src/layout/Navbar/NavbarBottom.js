@@ -24,21 +24,6 @@ const NavbarBottom = () => {
                 خانه
               </a>
             </li>
-            <li className="nav-item pe-4">
-              <a className="nav-link" href="#">
-                نقشه شناخت
-              </a>
-            </li>
-            <li className="nav-item pe-4">
-              <a className="nav-link" href="#">
-                اشتراک VIP
-              </a>
-            </li>
-            <li className="nav-item pe-4">
-              <a className="nav-link" href="#">
-                آزمون‌ها
-              </a>
-            </li>
             <li className="nav-item dropdown pe-4">
               <a
                 className="nav-link dropdown-toggle"
@@ -94,8 +79,29 @@ const NavbarBottom = () => {
               </ul>
             </li>
             <li className="nav-item pe-4">
+              <a className="nav-link" href="#">
+                نقشه شناخت
+              </a>
+            </li>
+            <li className="nav-item pe-4">
+              <a className="nav-link" href="#">
+                اشتراک VIP
+              </a>
+            </li>
+            <li className="nav-item pe-4">
+              <a className="nav-link" href="#">
+                آزمون‌ها
+              </a>
+            </li>
+            
+            <li className="nav-item pe-4">
               <a className="nav-link ms-2" href="#">
                 وبلاگ
+              </a>
+            </li>
+            <li className="nav-item pe-4">
+              <a className="nav-link ms-2" href="#">
+                همکاری با ما
               </a>
             </li>
           </ul>

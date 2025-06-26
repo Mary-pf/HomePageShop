@@ -211,10 +211,6 @@ body.dark Header {
   background-color: var(--clr-primary) !important;
 }
 
-body.dark .navbar-bottom {
-  background: linear-gradient(90deg, #9ca0a5, #4d4d4f);
-}
-
 .btn-login {
   position: absolute;
   left: 5rem;
@@ -231,6 +227,10 @@ body.dark .navbar-bottom {
   font-size: 12px;
   font-weight: bold;
   margin-bottom: 100px !important;
+}
+
+.txt-4 {
+  color: #333 !important;
 }
 
 @media (width <= 600px) {
@@ -1146,12 +1146,7 @@ body.dark .btn-login button {
   background-color: #f0f8ff;
 }
 
-body.dark .navbar-bottom {
-  background-color: var(--clr-primary);
-  color: var(--clr-white) !important;
-}
-
-body.dark .nav-link {
+body.dark .navbar-bottom, body.dark .nav-link {
   color: var(--clr-white) !important;
 }
 
@@ -1696,6 +1691,10 @@ nav ul li a:hover {
   40%, 80% {
     transform: translateX(5px);
   }
+}
+
+body.dark .navbar-bottom {
+  background: linear-gradient(ellipse at top, #844092, #4d4d4f) !important;
 }
 
 

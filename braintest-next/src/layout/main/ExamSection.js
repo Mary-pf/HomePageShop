@@ -57,7 +57,7 @@ const exams = [
 const ExamSection = forwardRef((props, ref) => {
   return (
     <section className="exam" ref={ref}>
-      <div className="container py-5" style={{ marginRight: 0 }}>
+      <div className="container py-2" style={{ marginRight: 0 }}>
         <div className="d-flex justify-content-between mb-1 ms-3">
           <div className="d-flex items-center align-self-start">
             <svg
