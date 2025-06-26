@@ -1910,6 +1910,63 @@ body.dark .navbar-bottom{
   background: linear-gradient(ellipse at top, #844092, #4d4d4f) !important;
 }
 
+/*  */
+/* ---- Styles for 3D Cube ---- */
+.cube-wrapper {
+  perspective: 600px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.cube3d {
+  position: relative;
+  width: 250px;
+  height: 50px;
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease;
+}
+
+.cube3d .face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+}
+
+.cube3d .face.front {
+  background: #ffffff;
+  border-radius: 8px;
+  transform: translateZ(25px);
+}
+
+/* وقتی اینپوت فوکوس شده */
+.cube3d.focused {
+  transform: rotateX(10deg);
+}
+
+/* وقتی روی دکمه کلیک شده یا در حال لود هست */
+.cube3d.submitting {
+  transform: rotateX(180deg);
+}
+
+
+.invalid-feedback-icon {
+  position: absolute;
+  right: 10px;
+  top: 40%;
+  transform: translateY(-50%);
+  color: red;
+}
+
+.invalid-feedback-tooltip {
+  font-size: 0.8rem;
+  color: #ff0000;
+  text-align: center;
+  margin-top: 5px;
+}
+
+
 
 
 

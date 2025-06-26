@@ -1697,5 +1697,56 @@ body.dark .navbar-bottom {
   background: linear-gradient(ellipse at top, #844092, #4d4d4f) !important;
 }
 
+.cube-wrapper {
+  perspective: 600px;
+  justify-content: center;
+  margin-bottom: 1rem;
+  display: flex;
+}
+
+.cube3d {
+  width: 250px;
+  height: 50px;
+  transform-style: preserve-3d;
+  transition: transform .5s;
+  position: relative;
+}
+
+.cube3d .face {
+  backface-visibility: hidden;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+
+.cube3d .face.front {
+  background: #fff;
+  border-radius: 8px;
+  transform: translateZ(25px);
+}
+
+.cube3d.focused {
+  transform: rotateX(10deg);
+}
+
+.cube3d.submitting {
+  transform: rotateX(180deg);
+}
+
+.invalid-feedback-icon {
+  color: red;
+  position: absolute;
+  top: 40%;
+  right: 10px;
+  transform: translateY(-50%);
+}
+
+.invalid-feedback-tooltip {
+  color: red;
+  text-align: center;
+  margin-top: 5px;
+  font-size: .8rem;
+}
+
 
 /*# sourceMappingURL=src_app_globals_b805903d.css.map*/

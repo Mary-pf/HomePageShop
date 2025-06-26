@@ -17,6 +17,7 @@ const Login = () => {
   const [step, setStep] = useState(1);
   const [phone, setPhone] = useState("");
   const [loading, setLoading] = useState(false);
+  const [isFocused, setIsFocused] = useState(false);
 
   const API_BASE = process.env.NEXT_PUBLIC_API_URL;
 
@@ -26,7 +27,6 @@ const Login = () => {
       const res = await axios.get(`${API_BASE}/auth`, {
         params: { mobile: values.phone },
       });
-
       if (res.status === 200) {
         setPhone(values.phone);
         setStep(2);
@@ -48,11 +48,9 @@ const Login = () => {
         mobile: phone,
         code: values.otp,
       });
-
       if (res.status === 200) {
         const { token, user } = res.data;
         localStorage.setItem("token", token);
-
         if (user.hasCompletedProfile) {
           window.location.href = "/dashboard";
         } else {
@@ -73,6 +71,7 @@ const Login = () => {
     <div className="limiter">
       <div className="container-login100">
         <div className="wrap-login100">
+
           <div className="login100-form validate-form d-flex flex-column align-items-center justify-content-center">
             {step === 1 && (
               <>
@@ -84,23 +83,30 @@ const Login = () => {
                 >
                   {({ isSubmitting, errors, touched }) => (
                     <Form>
-                      <div className="mb-3 position-relative">
-                        <Field
-                          name="phone"
-                          className={`form-control ${
-                            errors.phone && touched.phone ? "is-invalid" : ""
-                          }`}
-                          placeholder="شماره موبایل"
-                        />
-                        {errors.phone && touched.phone && (
-                          <>
-                            <i className="fa fa-exclamation-circle invalid-feedback-icon"></i>
-                            <div className="invalid-feedback-tooltip">
-                              {errors.phone}
-                            </div>
-                          </>
-                        )}
-                      </div>
+                      <div className="cube-wrapper position-relative">
+  <div
+    className={`cube3d ${isFocused ? "focused" : ""} ${loading ? "submitting" : ""}`}
+  >
+    <div className="face front">
+      <Field
+        name="phone"
+        className={`form-control rounded-4 ${errors.phone && touched.phone ? "is-invalid" : ""}`}
+        placeholder="شماره موبایل"
+        onFocus={() => setIsFocused(true)}
+        onBlur={() => setIsFocused(false)}
+      />
+      {errors.phone && touched.phone && (
+        <>
+          <i className="fa fa-exclamation-circle invalid-feedback-icon"></i>
+        </>
+      )}
+    </div>
+  </div>
+</div>
+{errors.phone && touched.phone && (
+  <div className="invalid-feedback-tooltip">{errors.phone}</div>
+)}
+
                       <button
                         className="login100-form-btn"
                         type="submit"
@@ -127,17 +133,13 @@ const Login = () => {
                       <div className="mb-3 position-relative">
                         <Field
                           name="otp"
-                          className={`form-control ${
-                            errors.otp && touched.otp ? "is-invalid" : ""
-                          }`}
+                          className={`form-control ${errors.otp && touched.otp ? "is-invalid" : ""}`}
                           placeholder="کد تأیید"
                         />
                         {errors.otp && touched.otp && (
                           <>
                             <i className="fa fa-exclamation-circle invalid-feedback-icon"></i>
-                            <div className="invalid-feedback-tooltip">
-                              {errors.otp}
-                            </div>
+                            <div className="invalid-feedback-tooltip">{errors.otp}</div>
                           </>
                         )}
                       </div>
@@ -164,7 +166,11 @@ const Login = () => {
               alignItems: "center",
             }}
           >
-            <img src="/assets/Images/logo (2).png" alt="IMG" style={{width: "70%"}} />
+            <img
+              src="/assets/Images/logo (2).png"
+              alt="IMG"
+              style={{ width: "70%" }}
+            />
             <p
               style={{
                 marginTop: "10px",

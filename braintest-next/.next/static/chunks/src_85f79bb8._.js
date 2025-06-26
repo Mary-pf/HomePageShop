@@ -32,6 +32,7 @@ const Login = ()=>{
     const [step, setStep] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(1);
     const [phone, setPhone] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
     const [loading, setLoading] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [isFocused, setIsFocused] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     const API_BASE = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$polyfills$2f$process$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].env.NEXT_PUBLIC_API_URL;
     const handleSendOtp = async (values, { setSubmitting, setErrors })=>{
         setLoading(true);
@@ -104,7 +105,7 @@ const Login = ()=>{
                                         children: "ورود / ثبت‌نام"
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/auth/Login.js",
-                                        lineNumber: 79,
+                                        lineNumber: 78,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Formik"], {
@@ -116,41 +117,55 @@ const Login = ()=>{
                                         children: ({ isSubmitting, errors, touched })=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Form"], {
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "mb-3 position-relative",
-                                                        children: [
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Field"], {
-                                                                name: "phone",
-                                                                className: `form-control ${errors.phone && touched.phone ? "is-invalid" : ""}`,
-                                                                placeholder: "شماره موبایل"
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/src/pages/auth/Login.js",
-                                                                lineNumber: 88,
-                                                                columnNumber: 25
-                                                            }, this),
-                                                            errors.phone && touched.phone && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
+                                                        className: "cube-wrapper position-relative",
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: `cube3d ${isFocused ? "focused" : ""} ${loading ? "submitting" : ""}`,
+                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                className: "face front",
                                                                 children: [
-                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
-                                                                        className: "fa fa-exclamation-circle invalid-feedback-icon"
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Field"], {
+                                                                        name: "phone",
+                                                                        className: `form-control rounded-4 ${errors.phone && touched.phone ? "is-invalid" : ""}`,
+                                                                        placeholder: "شماره موبایل",
+                                                                        onFocus: ()=>setIsFocused(true),
+                                                                        onBlur: ()=>setIsFocused(false)
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/auth/Login.js",
-                                                                        lineNumber: 97,
-                                                                        columnNumber: 29
+                                                                        lineNumber: 91,
+                                                                        columnNumber: 7
                                                                     }, this),
-                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                        className: "invalid-feedback-tooltip",
-                                                                        children: errors.phone
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/src/pages/auth/Login.js",
-                                                                        lineNumber: 98,
-                                                                        columnNumber: 29
-                                                                    }, this)
+                                                                    errors.phone && touched.phone && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
+                                                                            className: "fa fa-exclamation-circle invalid-feedback-icon"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/src/pages/auth/Login.js",
+                                                                            lineNumber: 100,
+                                                                            columnNumber: 11
+                                                                        }, this)
+                                                                    }, void 0, false)
                                                                 ]
-                                                            }, void 0, true)
-                                                        ]
-                                                    }, void 0, true, {
+                                                            }, void 0, true, {
+                                                                fileName: "[project]/src/pages/auth/Login.js",
+                                                                lineNumber: 90,
+                                                                columnNumber: 5
+                                                            }, this)
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/auth/Login.js",
+                                                            lineNumber: 87,
+                                                            columnNumber: 3
+                                                        }, this)
+                                                    }, void 0, false, {
                                                         fileName: "[project]/src/pages/auth/Login.js",
-                                                        lineNumber: 87,
+                                                        lineNumber: 86,
                                                         columnNumber: 23
+                                                    }, this),
+                                                    errors.phone && touched.phone && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        className: "invalid-feedback-tooltip",
+                                                        children: errors.phone
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/pages/auth/Login.js",
+                                                        lineNumber: 107,
+                                                        columnNumber: 3
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                         className: "login100-form-btn",
@@ -159,18 +174,18 @@ const Login = ()=>{
                                                         children: loading ? "در حال ارسال..." : "ارسال کد"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/auth/Login.js",
-                                                        lineNumber: 104,
+                                                        lineNumber: 110,
                                                         columnNumber: 23
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/auth/Login.js",
-                                                lineNumber: 86,
+                                                lineNumber: 85,
                                                 columnNumber: 21
                                             }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/auth/Login.js",
-                                        lineNumber: 80,
+                                        lineNumber: 79,
                                         columnNumber: 17
                                     }, this)
                                 ]
@@ -182,7 +197,7 @@ const Login = ()=>{
                                         children: "کد تأیید"
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/auth/Login.js",
-                                        lineNumber: 119,
+                                        lineNumber: 125,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Formik"], {
@@ -202,7 +217,7 @@ const Login = ()=>{
                                                                 placeholder: "کد تأیید"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/auth/Login.js",
-                                                                lineNumber: 128,
+                                                                lineNumber: 134,
                                                                 columnNumber: 25
                                                             }, this),
                                                             errors.otp && touched.otp && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -211,7 +226,7 @@ const Login = ()=>{
                                                                         className: "fa fa-exclamation-circle invalid-feedback-icon"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/auth/Login.js",
-                                                                        lineNumber: 137,
+                                                                        lineNumber: 141,
                                                                         columnNumber: 29
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -219,7 +234,7 @@ const Login = ()=>{
                                                                         children: errors.otp
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/auth/Login.js",
-                                                                        lineNumber: 138,
+                                                                        lineNumber: 142,
                                                                         columnNumber: 29
                                                                     }, this)
                                                                 ]
@@ -227,7 +242,7 @@ const Login = ()=>{
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/auth/Login.js",
-                                                        lineNumber: 127,
+                                                        lineNumber: 133,
                                                         columnNumber: 23
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -237,18 +252,18 @@ const Login = ()=>{
                                                         children: loading ? "در حال بررسی..." : "تأیید کد"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/auth/Login.js",
-                                                        lineNumber: 144,
+                                                        lineNumber: 146,
                                                         columnNumber: 23
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/auth/Login.js",
-                                                lineNumber: 126,
+                                                lineNumber: 132,
                                                 columnNumber: 21
                                             }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/auth/Login.js",
-                                        lineNumber: 120,
+                                        lineNumber: 126,
                                         columnNumber: 17
                                     }, this)
                                 ]
@@ -256,7 +271,7 @@ const Login = ()=>{
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/pages/auth/Login.js",
-                        lineNumber: 76,
+                        lineNumber: 75,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -276,7 +291,7 @@ const Login = ()=>{
                                 }
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/auth/Login.js",
-                                lineNumber: 167,
+                                lineNumber: 169,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -288,33 +303,33 @@ const Login = ()=>{
                                 children: "BrainTest"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/auth/Login.js",
-                                lineNumber: 168,
+                                lineNumber: 174,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/pages/auth/Login.js",
-                        lineNumber: 158,
+                        lineNumber: 160,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/pages/auth/Login.js",
-                lineNumber: 75,
+                lineNumber: 73,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/pages/auth/Login.js",
-            lineNumber: 74,
+            lineNumber: 72,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/pages/auth/Login.js",
-        lineNumber: 73,
+        lineNumber: 71,
         columnNumber: 5
     }, this);
 };
-_s(Login, "dfgvnRxLLZ2yHeLQFLZeD+hzSlY=");
+_s(Login, "AouQSyYdlfCBIJIsVikOr7eLKOE=");
 _c = Login;
 const __TURBOPACK__default__export__ = Login;
 var _c;
