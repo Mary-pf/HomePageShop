@@ -164,7 +164,7 @@ const timelineItems = [
 const TimeLine = () => {
   return (
     <>
-      <h5 className="ms-4 text-center">نقشه‌های شناختی ذهنی</h5>
+      <h5 className="ms-4 text-center" style={{fontWeight: "bold"}}>نقشه‌های شناختی ذهنی</h5>
  <hr className="hr mx-auto"/>
 
       
@@ -187,7 +187,9 @@ const TimeLine = () => {
                       aria-expanded="false"
                       aria-controls={`collapse-${item.number}`}
                     >
+                      <span style={{fontSize:"19px"}}>
                       {item.title}
+                      </span>
                     </button>
                   </h2>
 
@@ -213,12 +215,12 @@ const TimeLine = () => {
                               }}
                             />
                           </div>
-                          <p className="mb-0 timeline-text">{item.text}</p>
+                          <p className="mb-0 timeline-text" style={{fontSize:"16px"}}>{item.text}</p>
                         </>
                       ) : (
                         <>
                           {/* زوج - عکس سمت چپ */}
-                          <p className="mb-0 timeline-text">{item.text}</p>
+                          <p className="mb-0 timeline-text" style={{fontSize:"16px"}}>{item.text}</p>
                           <div className="timeline-image">
                             <img
                               src={item.image}

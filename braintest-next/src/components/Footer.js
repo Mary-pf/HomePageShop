@@ -7,7 +7,7 @@ const Footer = () => {
         <div className="row">
           <div className="about col-md-4 text-light">
             <h4 className="mb-2">درباره ما</h4>
-            <p className="mb-4">
+            <p className="mb-4" style={{fontSize:"15px"}}>
               مجموعه تست مغز ارائه‌دهنده تست‌های روانشناسی و شناختی به صورت
               آنلاین در بستر وب است. ما با گسترش و توسعه مداوم این تست‌ها، امکان
               ارزیابی هرچه دقیق‌تر شاخصه‌های شناختی را فراهم می‌کنیم. هدف ما
@@ -19,7 +19,7 @@ const Footer = () => {
           <div className="col-md-7 offset-md-1">
             <div className="row">
               <div className="col-md-4">
-                <h6 className="fw-bold footer-header text-light w-75 mb-2">
+                <h6 className="fw-bold footer-header text-light w-75 mb-3">
                   بخش های وبسایت
                 </h6>
                 <ul className="text-light">
@@ -34,14 +34,14 @@ const Footer = () => {
                     </Link> */}
                   </li>
                   <li className="mt-2 mb-3">
-                    <Link href="#" passHref className="footer-link no-underline text-nowrap">
+                    <Link href="privacy" passHref className="footer-link no-underline text-nowrap">
                     سیاست حفاظت از اطلاعات شخصی
                     </Link>
                   </li>
                 </ul>
               </div>
               <div className="col-md-4">
-                <h6 className="fw-bold footer-header text-light w-75 mb-2">
+                <h6 className="fw-bold footer-header text-light w-75 mb-3">
                   شرکای تجاری ما
                 </h6>
                 <ul className="text-light work">
@@ -78,7 +78,7 @@ const Footer = () => {
                 </ul>
               </div>
               <div className="col-md-4 mt-3">
-                <h6 className="fw-bold footer-header text-light w-75 mb-2">
+                <h6 className="fw-bold footer-header text-light w-75 mb-3">
                   ارتباط با ما
                 </h6>
                 <ul className="list-unstyled text-muted">

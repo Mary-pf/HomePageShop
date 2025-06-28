@@ -2,12 +2,13 @@
 
 import React, { useState } from "react";
 import { useCart } from "@/context/CartContext";
-import { FaPlus, FaMinus, FaSyncAlt } from "react-icons/fa";
+import { FaPlus, FaMinus, FaLightbulb } from "react-icons/fa";
 import "./cognitiveMap.css"
 import 'bootstrap/dist/css/bootstrap.min.css';
+import { TbArrowBackUpDouble } from "react-icons/tb";
 import Shop from "./shop";
 
-// لیست آزمون‌ها با دسته‌بندی اضافه شده
+// لیست آزمون‌ها با دسته‌بندی
 const initialExams = [
   {
     id: 1,
@@ -321,14 +322,15 @@ const CognitiveMap = () => {
                                           <p className="card-text small mb-2">{exam.description}</p>
                                         </div>
               
-                                        <button
-                                          className="btn btn-sm btn-light ms-1 mt-1"
-                                          style={{ borderRadius: "50%" }}
-                                          onClick={() => toggleFlip(exam.id)}
-                                          aria-label="چرخش کارت"
-                                        >
-                                          <FaSyncAlt />
-                                        </button>
+                                    <button
+                                        className="btn btn-sm btn-light ms-1 mt-1"
+                                        style={{ borderRadius: "50%", color: "#f39c12" }}
+                                        onClick={() => toggleFlip(exam.id)}
+                                        aria-label="چرخش کارت"
+                                    >
+                                        <FaLightbulb className="swinging-icon" style={{fontSize:"16px"}} />
+                                    </button>
+
                                       </div>
                   <p className="card-text fw-bold small">
                     قیمت: {toPersianDigits(exam.price.toLocaleString())} تومان
@@ -355,10 +357,19 @@ const CognitiveMap = () => {
                         style={{ width: "100px" }}
                         onClick={() => handleAddClick(exam.id, exam)}
                         >
-                        سبد خرید
+     <a
+  href="https://braintest.ir/authentication/form/?u=consumer"
+  className="txt2"
+  target="_blank"
+  rel="noopener noreferrer"
+  style={{ color: "white", textDecoration: "none" }}
+>
+  ورود به پنل
+</a>
+
                       </button>
 
-                      <button
+                      {/* <button
                         className="btn btn-outline-danger btn-sm d-flex align-items-center justify-content-center"
                         onClick={() => handleRemoveClick(exam.id)}
                         disabled={quantity === 0}
@@ -370,9 +381,9 @@ const CognitiveMap = () => {
                         aria-label="کاهش تعداد"
                         >
                         <FaMinus />
-                      </button>
+                      </button> */}
 
-                      <input
+                      {/* <input
                         type="text"
                         dir="rtl"
                         min={0}
@@ -401,7 +412,7 @@ const CognitiveMap = () => {
                         aria-label="افزایش تعداد"
                         >
                         <FaPlus />
-                      </button>
+                      </button> */}
                     </div>
                     {/* <div
                     className="d-flex align-items-center gap-2 mt-2 justify-content-end"
@@ -438,11 +449,13 @@ const CognitiveMap = () => {
                     <button className="btn btn-light btn-sm">                      معرفی آزمون</button>
 
                     <button
-                      className="btn btn-outline-light btn-sm mt-2"
-                      onClick={() => toggleFlip(exam.id)}
-                    >
-                      بازگشت
-                    </button>
+  className="btn btn-sm mt-2"
+  onClick={() => toggleFlip(exam.id)}
+  style={{ transform: "rotateX(180deg)", transition: "transform 0.6s ease" }}
+>
+  <TbArrowBackUpDouble size={32} color="#fff" />
+</button>
+
                   </div>
             </div>
             </div>

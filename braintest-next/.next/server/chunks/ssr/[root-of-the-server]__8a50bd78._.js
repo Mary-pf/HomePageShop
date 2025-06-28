@@ -351,7 +351,10 @@ const NavbarTop = ()=>{
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                     className: "navbar-brand ms-4",
-                    src: "/assets/Images/logo.png",
+                    style: {
+                        width: "60px"
+                    },
+                    src: "/assets/Images/1002832919.png",
                     alt: "Logo"
                 }, void 0, false, {
                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
@@ -365,12 +368,12 @@ const NavbarTop = ()=>{
                         children: "مجموعه تست مغز: آغاز فصل نوینی در مسیر تخصص روانشناسی"
                     }, void 0, false, {
                         fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                        lineNumber: 67,
+                        lineNumber: 68,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                    lineNumber: 66,
+                    lineNumber: 67,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -386,17 +389,17 @@ const NavbarTop = ()=>{
                                     children: "ثبت نام / ورود"
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                    lineNumber: 74,
+                                    lineNumber: 75,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                lineNumber: 73,
+                                lineNumber: 74,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                            lineNumber: 72,
+                            lineNumber: 73,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -406,27 +409,27 @@ const NavbarTop = ()=>{
                                 className: `toggle-circle ${theme === "dark" ? "move-right" : ""}`,
                                 children: theme === "dark" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(MoonIcon, {}, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                    lineNumber: 90,
+                                    lineNumber: 91,
                                     columnNumber: 35
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(SunIcon, {}, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                    lineNumber: 90,
+                                    lineNumber: 91,
                                     columnNumber: 50
                                 }, this)
                             }, theme, false, {
                                 fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                lineNumber: 86,
+                                lineNumber: 87,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                            lineNumber: 82,
+                            lineNumber: 83,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                    lineNumber: 71,
+                    lineNumber: 72,
                     columnNumber: 9
                 }, this)
             ]

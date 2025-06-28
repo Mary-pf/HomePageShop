@@ -923,6 +923,10 @@ body.dark .number {
   text-align: center;
 }
 
+.bg-light{
+  background-color: #f8f9fa !important;
+}
+
 @media (max-width: 768px) {
   .has-image p {
     display: none;
@@ -1141,6 +1145,7 @@ body.dark .dropdown-item:hover {
 /* Home Articles */
 .txt {
   text-align: start !important;
+  font-size: 14.6px !important;
 }
 
 .no-underline {
@@ -1283,8 +1288,12 @@ body.dark .btn-login button {
 }
 
 body.dark .navbar-bottom {
-  /* background-color: var(--clr-primary); */
+  background-color: var(--clr-primary) !important;
   color: var(--clr-white) !important;
+}
+
+body.dark .navBot{
+  background: linear-gradient(90deg, "#fff", "#333");
 }
 
 body.dark .nav-link {
@@ -1906,9 +1915,7 @@ nav ul li a:hover {
 }
 
 
-body.dark .navbar-bottom{
-  background: linear-gradient(ellipse at top, #844092, #4d4d4f) !important;
-}
+
 
 /*  */
 /* ---- Styles for 3D Cube ---- */
@@ -1965,6 +1972,61 @@ body.dark .navbar-bottom{
   text-align: center;
   margin-top: 5px;
 }
+
+/*  */
+.cube-wrapper {
+  perspective: 1000px;
+}
+
+.cube3d {
+  width: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+  position: relative;
+}
+
+.cube3d .face {
+  backface-visibility: hidden;
+  position: absolute;
+  width: 100%;
+  height: auto;
+  top: 0;
+  left: 0;
+}
+
+.cube3d .front {
+  transform: rotateX(0deg);
+  width: 120px !important;
+}
+
+.cube3d .back {
+  transform: rotateX(180deg);
+  width: 120px !important;
+}
+
+.cube3d.rotated {
+  transform: rotateX(180deg);
+}
+
+/*  */
+@keyframes swing {
+  0%   { transform: rotate(0deg); }
+  25%  { transform: rotate(15deg); }
+  50%  { transform: rotate(0deg); }
+  75%  { transform: rotate(-15deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.swinging-icon {
+  display: inline-block !important;
+  animation: swing 1.5s ease-in-out infinite !important;
+  transform-origin: bottom center !important;
+  will-change: transform !important;
+}
+
+
+
+
 
 
 

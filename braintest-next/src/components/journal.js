@@ -22,7 +22,7 @@ const Journal = () => {
                         سبک‌های فرزندپروری و نقش آن‌ها در شکل‌گیری شخصیت و رفتار
                         کودک
                       </h6>
-                      <p className="card-text small text-muted txt">
+                      <p className="card-text text-muted txt">
                         محققان اظهار کرده‌اند که بین سبک‌های فرزندپروری و
                         تأثیراتی که این سبک‌ها بر کودکان می‌گذارد، پیوندهایی
                         وجود دارد. و همچنین معتقدند که بر رفتار آنها در بزرگسالی
@@ -36,7 +36,7 @@ const Journal = () => {
                         className="d-flex align-items-center text-muted"
                         style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
                       >
-                        <i className="bi bi-clock me-1"></i>۴ دقیقه
+                        <i className="bi bi-clock me-1 mt-1 ps-1"></i>۴ دقیقه
                       </span>
 
                       {/* دکمه مشاهده مقاله */}
@@ -79,7 +79,7 @@ const Journal = () => {
                       <h6 className="card-title mb-2">
                         روان‌شناسی عشق؛ چرا عاشق می‌شویم و چگونه عاشق می‌مانیم؟
                       </h6>
-                      <p className="card-text small text-muted txt">
+                      <p className="card-text text-muted txt">
                         عشق فراتر از احساسات رمانتیک است؛ یک نیروی پیچیده
                         روان‌شناختی که عمیقاً بر روح و روان فرد تاثیر می‌گذارد.
                       </p>
@@ -90,7 +90,7 @@ const Journal = () => {
                         className="card-i"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="card-i bi bi-clock"></i> ۴ دقیقه
+                        <i className="card-i bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
                       <Link
                         href="/2"
@@ -132,7 +132,7 @@ const Journal = () => {
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="bi bi-clock"></i> ۴ دقیقه
+                        <i className="bi bi-clock me-1 mt-2 ps-1"></i>۴ دقیقه
                       </span>
                       <Link href="/3" className="btn btn-primary btn-sm">
                         مشاهده مقاله
@@ -164,7 +164,7 @@ const Journal = () => {
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="bi bi-clock"></i> ۴ دقیقه
+                        <i className="bi bi-clock me-1 mt-2 ps-1"></i>۴ دقیقه
                       </span>
                       <Link href="/4" className="btn btn-primary btn-sm">
                         مشاهده مقاله
@@ -196,7 +196,7 @@ const Journal = () => {
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="bi bi-clock"></i> ۴ دقیقه
+                        <i className="bi bi-clock me-1 mt-2 ps-1"></i>۴ دقیقه
                       </span>
                       <Link href="/5" className="btn btn-primary btn-sm">
                         مشاهده مقاله
@@ -222,7 +222,7 @@ const Journal = () => {
                       <h6 className="card-title mb-2">
                         ضرورت شناسایی اختلالات شخصیت در درمان‌های روانشناختی
                       </h6>
-                      <p className="card-text small text-muted txt">
+                      <p className="card-text text-muted txt">
                         تشخیص به‌موقع اختلالات شخصیت برای جلوگیری از تأثیرات
                         منفی آن‌ها بر زندگی فردی و اجتماعی ضروری است.
                       </p>
@@ -233,7 +233,7 @@ const Journal = () => {
                         className="card-i"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="card-i bi bi-clock"></i> ۴ دقیقه
+                        <i className="bi bi-clock me-1 mt-2 ps-1"></i>۴ دقیقه
                       </span>
                       <Link
                         href="/6"
@@ -258,7 +258,7 @@ const Journal = () => {
                       <h6 className="card-title mb-2">
                         اوتیسم چیست و چگونه درمان می‌شود؟
                       </h6>
-                      <p className="card-text small text-muted txt">
+                      <p className="card-text text-muted txt">
                         اختلال طیف اوتیسم (ASD) یک اختلال رشد عصبی است که
                         معمولاً در سال‌های اول کودکی تشخیص داده می‌شود و بر نحوه
                         تعامل فرد با دیگران تأثیر می‌گذارد.
@@ -271,7 +271,7 @@ const Journal = () => {
                         className="d-flex align-items-center text-muted"
                         style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
                       >
-                        <i className="bi bi-clock me-1"></i>۴ دقیقه
+                        <i className="bi bi-clock me-1 mt-2 ps-1"></i>۴ دقیقه
                       </span>
 
                       {/* دکمه مشاهده مقاله */}

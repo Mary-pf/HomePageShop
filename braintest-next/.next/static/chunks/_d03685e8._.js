@@ -11,6 +11,8 @@ __turbopack_context__.s({
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$dayjs$2f$dayjs$2e$min$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/dayjs/dayjs.min.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$jalaliday$2f$dist$2f$jalaliday$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/jalaliday/dist/jalaliday.esm.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
+;
 ;
 ;
 ;
@@ -21,30 +23,47 @@ function Header() {
         className: "text-center py-2 border-bottom",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "d-flex justify-content-between px-3",
+                className: "d-flex justify-content-between align-items-center px-3",
                 children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                         href: "https://www.braintest.ir",
-                        class: "site-link  text-decoration-none",
+                        className: "site-link text-decoration-none",
                         target: "_blank",
                         rel: "noopener noreferrer",
                         children: "www.braintest.ir"
                     }, void 0, false, {
                         fileName: "[project]/src/pages/happyArticle/Header.js",
-                        lineNumber: 12,
+                        lineNumber: 13,
                         columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                            src: "/assets/Images/logo (2).png",
+                            alt: "logo",
+                            style: {
+                                width: "90px"
+                            }
+                        }, void 0, false, {
+                            fileName: "[project]/src/pages/happyArticle/Header.js",
+                            lineNumber: 23,
+                            columnNumber: 11
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "[project]/src/pages/happyArticle/Header.js",
+                        lineNumber: 22,
+                        columnNumber: 3
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                         children: today
                     }, void 0, false, {
                         fileName: "[project]/src/pages/happyArticle/Header.js",
-                        lineNumber: 21,
+                        lineNumber: 30,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/pages/happyArticle/Header.js",
-                lineNumber: 11,
+                lineNumber: 12,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -54,21 +73,21 @@ function Header() {
                     style: {
                         fontSize: "30px"
                     },
-                    children: '"شادی، از همین امروز شروع می‌شود"'
+                    children: `"شادی، از همین امروز شروع می‌شود"`
                 }, void 0, false, {
                     fileName: "[project]/src/pages/happyArticle/Header.js",
-                    lineNumber: 24,
+                    lineNumber: 35,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/pages/happyArticle/Header.js",
-                lineNumber: 23,
+                lineNumber: 34,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/pages/happyArticle/Header.js",
-        lineNumber: 10,
+        lineNumber: 11,
         columnNumber: 5
     }, this);
 }
@@ -89,6 +108,8 @@ __turbopack_context__.s({
     "default": (()=>__TURBOPACK__default__export__)
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
+;
 ;
 function MainImage() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -109,7 +130,7 @@ function MainImage() {
                         }
                     }, void 0, false, {
                         fileName: "[project]/src/pages/happyArticle/MainImage.js",
-                        lineNumber: 5,
+                        lineNumber: 7,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -124,55 +145,55 @@ function MainImage() {
                                 children: "سفر آموزشی ما از اینجا آغاز می‌شود:"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/happyArticle/MainImage.js",
-                                lineNumber: 23,
+                                lineNumber: 25,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 href: "#section1",
                                 className: "fs-6 text-decoration-none hover-underline",
                                 children: "- چرا این همکاری فرصت طلایی شماست؟"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/happyArticle/MainImage.js",
-                                lineNumber: 27,
+                                lineNumber: 29,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 href: "#section2",
                                 className: "fs-6 text-decoration-none hover-underline",
                                 children: "- عضویت در شبکه پیشرو روانشناسان ایران"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/happyArticle/MainImage.js",
-                                lineNumber: 33,
+                                lineNumber: 35,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 href: "#section3",
                                 className: "fs-6 text-decoration-none hover-underline",
                                 children: "- دسترسی به آزمون‌های معتبر و اقتصادی"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/happyArticle/MainImage.js",
-                                lineNumber: 39,
+                                lineNumber: 41,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 href: "#section4",
                                 className: "fs-6 text-decoration-none hover-underline",
                                 children: "- همکاری ویژه و استثنایی با BRAINTEST!"
                             }, void 0, false, {
                                 fileName: "[project]/src/pages/happyArticle/MainImage.js",
-                                lineNumber: 45,
+                                lineNumber: 47,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/pages/happyArticle/MainImage.js",
-                        lineNumber: 19,
+                        lineNumber: 21,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/pages/happyArticle/MainImage.js",
-                lineNumber: 4,
+                lineNumber: 6,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("hr", {
@@ -182,7 +203,7 @@ function MainImage() {
                 }
             }, void 0, false, {
                 fileName: "[project]/src/pages/happyArticle/MainImage.js",
-                lineNumber: 54,
+                lineNumber: 56,
                 columnNumber: 7
             }, this)
         ]
@@ -207,12 +228,11 @@ __turbopack_context__.s({
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$redux$2f$dist$2f$react$2d$redux$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-redux/dist/react-redux.mjs [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$redux$2f$themeSlice$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/redux/themeSlice.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
 ;
 var _s = __turbopack_context__.k.signature();
 ;
 ;
-;
+// import Link from "next/link";
 const SunIcon = ()=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
         id: "theme-toggle-light-icon",
         className: "w-4 h-4",
@@ -301,7 +321,10 @@ const NavbarTop = ()=>{
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                     className: "navbar-brand ms-4",
-                    src: "/assets/Images/logo.png",
+                    style: {
+                        width: "60px"
+                    },
+                    src: "/assets/Images/1002832919.png",
                     alt: "Logo"
                 }, void 0, false, {
                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
@@ -315,12 +338,12 @@ const NavbarTop = ()=>{
                         children: "مجموعه تست مغز: آغاز فصل نوینی در مسیر تخصص روانشناسی"
                     }, void 0, false, {
                         fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                        lineNumber: 67,
+                        lineNumber: 68,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                    lineNumber: 66,
+                    lineNumber: 67,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -330,23 +353,25 @@ const NavbarTop = ()=>{
                             className: "btn-login",
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                 className: "ms-2",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                    href: "/login",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                    href: "https://braintest.ir/authentication/form/?u=consumer",
                                     className: "txt2 no-underline",
+                                    target: "_blank",
+                                    rel: "noopener noreferrer",
                                     children: "ثبت نام / ورود"
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                    lineNumber: 74,
+                                    lineNumber: 75,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                lineNumber: 73,
+                                lineNumber: 74,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                            lineNumber: 72,
+                            lineNumber: 73,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -356,27 +381,27 @@ const NavbarTop = ()=>{
                                 className: `toggle-circle ${theme === "dark" ? "move-right" : ""}`,
                                 children: theme === "dark" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(MoonIcon, {}, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                    lineNumber: 90,
+                                    lineNumber: 97,
                                     columnNumber: 35
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(SunIcon, {}, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                    lineNumber: 90,
+                                    lineNumber: 97,
                                     columnNumber: 50
                                 }, this)
                             }, theme, false, {
                                 fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                lineNumber: 86,
+                                lineNumber: 93,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                            lineNumber: 82,
+                            lineNumber: 89,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                    lineNumber: 71,
+                    lineNumber: 72,
                     columnNumber: 9
                 }, this)
             ]
@@ -417,6 +442,8 @@ __turbopack_context__.s({
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$Navbar$2f$NavbarTop$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/layout/Navbar/NavbarTop.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
+;
 ;
 ;
 ;
@@ -431,7 +458,7 @@ function Article() {
                     children: "چرا برخی افراد همیشه احساس رضایت و شادی دارند، اما دیگران همچنان به دنبال خوشبختی‌اند؟ پاسخ این پرسش در نیازهای اساسی انسان‌ها نهفته است. این مقاله به بررسی تئوری نیازهای گلاسر می‌پردازد و نشان می‌دهد چگونه شناخت این نیازها می‌تواند به درک بهتر رفتار و روابط انسانی کمک کند."
                 }, void 0, false, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 9,
+                    lineNumber: 10,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -443,27 +470,29 @@ function Article() {
                             style: {
                                 fontWeight: "bold"
                             },
+                            className: "mb-2",
                             children: "- چگونه در زندگی روزمره احساس شادی و رضایت بیشتری کنیم؟"
                         }, void 0, false, {
                             fileName: "[project]/src/pages/happyArticle/Article.js",
-                            lineNumber: 16,
+                            lineNumber: 17,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                             children: "تمام رفتارهای انسان ناشی از تلاش برای برآورده کردن پنج نیاز ذاتی است و کیفیت زندگی ما به‌طور مستقیم به نحوه تأمین این نیازها بستگی دارد."
                         }, void 0, false, {
                             fileName: "[project]/src/pages/happyArticle/Article.js",
-                            lineNumber: 19,
+                            lineNumber: 20,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                             style: {
                                 fontWeight: "bold"
                             },
+                            className: "my-2",
                             children: "- نیاز به محبت و تعلق"
                         }, void 0, false, {
                             fileName: "[project]/src/pages/happyArticle/Article.js",
-                            lineNumber: 23,
+                            lineNumber: 24,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -471,26 +500,26 @@ function Article() {
                                 "نیاز به ایجاد و حفظ ارتباطات عاطفی با دیگران",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                                    lineNumber: 26,
+                                    lineNumber: 27,
                                     columnNumber: 11
                                 }, this),
                                 "کمبود این نیاز → تنهایی، اضطراب.",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                                    lineNumber: 28,
+                                    lineNumber: 29,
                                     columnNumber: 11
                                 }, this),
                                 "تأمین آن → رضایت و خوشبختی."
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/pages/happyArticle/Article.js",
-                            lineNumber: 24,
+                            lineNumber: 25,
                             columnNumber: 9
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 15,
+                    lineNumber: 16,
                     columnNumber: 7
                 }, this)
             ]
@@ -505,10 +534,11 @@ function Article() {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "mb-2",
                     children: "- نیاز به قدرت"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 35,
+                    lineNumber: 36,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -516,30 +546,31 @@ function Article() {
                         "احساس ارزشمندی، کنترل بر انتخاب‌ها و قدرت تصمیم‌گیری.",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/happyArticle/Article.js",
-                            lineNumber: 38,
+                            lineNumber: 39,
                             columnNumber: 9
                         }, this),
                         "در محیط کار و رابطه شخصی اهمیت دارد",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/happyArticle/Article.js",
-                            lineNumber: 40,
+                            lineNumber: 41,
                             columnNumber: 9
                         }, this),
                         "مشارکت در تصمیم‌گیری، به رسمیت شناختن موفقیت‌ها → تأمین این نیاز."
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 36,
+                    lineNumber: 37,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "mt-3 mb-2",
                     children: "- نیاز به آزادی"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 43,
+                    lineNumber: 44,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -547,30 +578,31 @@ function Article() {
                         "امکان تصمیم‌گیری آزادانه، خودمختاری و ابراز وجود",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/happyArticle/Article.js",
-                            lineNumber: 46,
+                            lineNumber: 47,
                             columnNumber: 9
                         }, this),
                         "در محیط‌های خلاقانه و آموزشی اهمیت دارد",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/happyArticle/Article.js",
-                            lineNumber: 48,
+                            lineNumber: 49,
                             columnNumber: 9
                         }, this),
                         "آزادی → افزایش انگیزه، نوآوری و رضایت"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 44,
+                    lineNumber: 45,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "mt-3 mb-2",
                     children: "- نیاز به تفریح"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 51,
+                    lineNumber: 52,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -578,26 +610,26 @@ function Article() {
                         "لذت بردن از زندگی و کاهش استرس",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/happyArticle/Article.js",
-                            lineNumber: 54,
+                            lineNumber: 55,
                             columnNumber: 9
                         }, this),
                         " روش‌ها: فعالیت هنری، ورزشی، تفریح با دوستان",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/happyArticle/Article.js",
-                            lineNumber: 55,
+                            lineNumber: 56,
                             columnNumber: 9
                         }, this),
                         " در محل کار: جشن‌ها، فعالیت‌های گروهی → افزایش روحیه"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 52,
+                    lineNumber: 53,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/pages/happyArticle/Article.js",
-            lineNumber: 34,
+            lineNumber: 35,
             columnNumber: 5
         }, this),
         // ستون 3
@@ -610,10 +642,11 @@ function Article() {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "mb-2",
                     children: "- نیاز به بقا"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 60,
+                    lineNumber: 61,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -621,44 +654,45 @@ function Article() {
                         "تأمین نیازهای اولیه فیزیکی و امنیت",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/happyArticle/Article.js",
-                            lineNumber: 63,
+                            lineNumber: 64,
                             columnNumber: 9
                         }, this),
                         "در جوامع امروزی با درآمد، خدمات درمانی و امنیت تأمین می‌شود",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/pages/happyArticle/Article.js",
-                            lineNumber: 65,
+                            lineNumber: 66,
                             columnNumber: 9
                         }, this),
                         "پایه‌ای‌ترین نیاز که بر سایر نیازها تأثیر دارد"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 61,
+                    lineNumber: 62,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                     style: {
                         fontWeight: "bold"
                     },
+                    className: "mt-3 mb-2 pe-2",
                     children: "- چگونه تئوری گلاسر به ما کمک می‌کند؟"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 68,
+                    lineNumber: 69,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                    className: "border-end border-3 pe-4",
+                    className: "border-end border-3 pe-3",
                     children: "تئوری گلاسر با شناسایی پنج نیاز اساسی، به ما در خودشناسی، بهبود روابط، رضایت شغلی و انگیزش تحصیلی کمک می‌کند. توجه به این نیازها در روابط، محیط کار و آموزش باعث افزایش بهره‌وری، ثبات عاطفی و رشد فردی می‌شود."
                 }, void 0, false, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 71,
+                    lineNumber: 72,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/pages/happyArticle/Article.js",
-            lineNumber: 59,
+            lineNumber: 60,
             columnNumber: 5
         }, this)
     ];
@@ -671,7 +705,7 @@ function Article() {
                     children: "مقدمه‌ای بر تئوری نیازهای گلاسر"
                 }, void 0, false, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 84,
+                    lineNumber: 85,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -681,36 +715,45 @@ function Article() {
                             children: content
                         }, i, false, {
                             fileName: "[project]/src/pages/happyArticle/Article.js",
-                            lineNumber: 87,
+                            lineNumber: 88,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 85,
+                    lineNumber: 86,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "text-center mt-3",
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                        href: "https://www.braintest.ir",
-                        class: "site-link  text-decoration-none",
-                        target: "_blank",
-                        rel: "noopener noreferrer",
-                        children: "www.braintest.ir"
-                    }, void 0, false, {
-                        fileName: "[project]/src/pages/happyArticle/Article.js",
-                        lineNumber: 93,
-                        columnNumber: 11
-                    }, this)
-                }, void 0, false, {
+                    className: "d-flex justify-content-between align-items-center px-3 text-center mt-3",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                            children: "تاریخ انتشار : ... "
+                        }, void 0, false, {
+                            fileName: "[project]/src/pages/happyArticle/Article.js",
+                            lineNumber: 94,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            href: "https://www.braintest.ir",
+                            className: "site-link  text-decoration-none",
+                            target: "_blank",
+                            rel: "noopener noreferrer",
+                            children: "www.braintest.ir"
+                        }, void 0, false, {
+                            fileName: "[project]/src/pages/happyArticle/Article.js",
+                            lineNumber: 95,
+                            columnNumber: 13
+                        }, this)
+                    ]
+                }, void 0, true, {
                     fileName: "[project]/src/pages/happyArticle/Article.js",
-                    lineNumber: 92,
-                    columnNumber: 9
+                    lineNumber: 93,
+                    columnNumber: 10
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/pages/happyArticle/Article.js",
-            lineNumber: 83,
+            lineNumber: 84,
             columnNumber: 7
         }, this)
     }, void 0, false);

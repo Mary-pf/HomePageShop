@@ -1,9 +1,15 @@
 
+import { useEffect } from "react";
+import 'bootstrap/dist/js/bootstrap.bundle.min.js';
+
 const NavbarBottom = () => {
+  useEffect(() => {
+    import('bootstrap/dist/js/bootstrap.bundle.min.js');
+  }, []);
   return (
-    <nav className="navbar-bottom navbar-expand-lg" style={{paddingTop:"100px"}}>
+    <nav className="navbar-bottom navBot navbar-expand-lg" style={{paddingTop:"100px"}}>
       <div className="container">
-        {/* <!-- دکمه همبرگری --> */}
+
         <button
           className="navbar-toggler"
           type="button"
@@ -95,15 +101,21 @@ const NavbarBottom = () => {
             </li>
             
             <li className="nav-item pe-4">
-              <a className="nav-link ms-2" href="#">
+              <a className="nav-link ms-2" href="/blog">
                 وبلاگ
               </a>
             </li>
             <li className="nav-item pe-4">
-              <a className="nav-link ms-2" href="#">
-                همکاری با ما
-              </a>
-            </li>
+  <a
+    className="nav-link ms-2 d-flex align-items-center gap-1"
+    href="#"
+    style={{ pointerEvents: "none", cursor: "default", color: "#6c757d" }}
+  >
+    همکاری با ما
+    <span className="badge bg-warning text-dark">بزودی</span>
+  </a>
+</li>
+
           </ul>
         </div>
       </div>

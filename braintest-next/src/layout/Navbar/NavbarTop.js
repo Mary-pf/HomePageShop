@@ -1,6 +1,6 @@
 import { useSelector, useDispatch } from "react-redux";
 import { toggleTheme } from "@/redux/themeSlice.js";
-import Link from "next/link";
+// import Link from "next/link";
 
 const SunIcon = () => (
   <svg
@@ -72,9 +72,15 @@ const NavbarTop = () => {
         <div className="btn-container">
           <div className="btn-login">
             <button className="ms-2">
-            <Link href="/login" className="txt2 no-underline">
+            <a
+  href="https://braintest.ir/authentication/form/?u=consumer"
+  className="txt2 no-underline"
+  target="_blank"
+  rel="noopener noreferrer"
+>
   ثبت نام / ورود
-</Link>
+</a>
+
 
 
             </button>

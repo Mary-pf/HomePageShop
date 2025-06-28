@@ -98,7 +98,9 @@ var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$run
 var __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react [external] (react, cjs)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$context$2f$CartContext$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/context/CartContext.js [ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/fa/index.mjs [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$tb$2f$index$2e$mjs__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/tb/index.mjs [ssr] (ecmascript)");
 "use client";
+;
 ;
 ;
 ;
@@ -412,7 +414,7 @@ const Courses = ()=>{
                 children: "آزمون‌های روانشناختی"
             }, void 0, false, {
                 fileName: "[project]/src/pages/Courses.js",
-                lineNumber: 118,
+                lineNumber: 119,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -431,12 +433,12 @@ const Courses = ()=>{
                         children: category
                     }, category, false, {
                         fileName: "[project]/src/pages/Courses.js",
-                        lineNumber: 126,
+                        lineNumber: 127,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/src/pages/Courses.js",
-                lineNumber: 121,
+                lineNumber: 122,
                 columnNumber: 4
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -469,7 +471,7 @@ const Courses = ()=>{
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/Courses.js",
-                                                lineNumber: 170,
+                                                lineNumber: 171,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -488,7 +490,7 @@ const Courses = ()=>{
                                                                         children: exam.title
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/Courses.js",
-                                                                        lineNumber: 188,
+                                                                        lineNumber: 189,
                                                                         columnNumber: 29
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
@@ -496,28 +498,36 @@ const Courses = ()=>{
                                                                         children: exam.description
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/Courses.js",
-                                                                        lineNumber: 189,
+                                                                        lineNumber: 190,
                                                                         columnNumber: 29
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/Courses.js",
-                                                                lineNumber: 187,
+                                                                lineNumber: 188,
                                                                 columnNumber: 27
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
-                                                                className: "btn btn-sm btn-light ms-1 mt-1",
-                                                                style: {
-                                                                    borderRadius: "50%"
-                                                                },
+                                                                className: "btn btn-sm btn-light ms-1 mt-1 d-flex align-items-center gap-1",
                                                                 onClick: ()=>toggleFlip(exam.id),
-                                                                "aria-label": "چرخش کارت",
-                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$ssr$5d$__$28$ecmascript$29$__["FaLightbulb"], {}, void 0, false, {
-                                                                    fileName: "[project]/src/pages/Courses.js",
-                                                                    lineNumber: 198,
-                                                                    columnNumber: 29
-                                                                }, this)
-                                                            }, void 0, false, {
+                                                                style: {
+                                                                    borderRadius: "12px",
+                                                                    color: "#f39c12",
+                                                                    fontWeight: "bold"
+                                                                },
+                                                                children: [
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$ssr$5d$__$28$ecmascript$29$__["FaLightbulb"], {
+                                                                        style: {
+                                                                            fontSize: "16px"
+                                                                        }
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/pages/Courses.js",
+                                                                        lineNumber: 197,
+                                                                        columnNumber: 3
+                                                                    }, this),
+                                                                    "راهنما"
+                                                                ]
+                                                            }, void 0, true, {
                                                                 fileName: "[project]/src/pages/Courses.js",
                                                                 lineNumber: 192,
                                                                 columnNumber: 27
@@ -525,7 +535,7 @@ const Courses = ()=>{
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/Courses.js",
-                                                        lineNumber: 186,
+                                                        lineNumber: 187,
                                                         columnNumber: 22
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
@@ -537,7 +547,7 @@ const Courses = ()=>{
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/Courses.js",
-                                                        lineNumber: 202,
+                                                        lineNumber: 204,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -545,95 +555,47 @@ const Courses = ()=>{
                                                         style: {
                                                             minHeight: "32px"
                                                         },
-                                                        children: [
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
-                                                                className: "btn btn-primary btn-sm",
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
+                                                            className: "btn btn-primary btn-sm",
+                                                            style: {
+                                                                width: "100px"
+                                                            },
+                                                            onClick: ()=>handleAddClick(exam.id, exam),
+                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("a", {
+                                                                href: "https://braintest.ir/authentication/form/?u=consumer",
+                                                                className: "txt2",
+                                                                target: "_blank",
+                                                                rel: "noopener noreferrer",
                                                                 style: {
-                                                                    width: "100px"
+                                                                    color: "white",
+                                                                    textDecoration: "none"
                                                                 },
-                                                                onClick: ()=>handleAddClick(exam.id, exam),
-                                                                children: "سبد خرید"
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/src/pages/Courses.js",
-                                                                lineNumber: 210,
-                                                                columnNumber: 21
-                                                            }, this),
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
-                                                                className: "btn btn-outline-danger btn-sm d-flex align-items-center justify-content-center",
-                                                                onClick: ()=>handleRemoveClick(exam.id),
-                                                                disabled: quantity === 0,
-                                                                style: {
-                                                                    width: "20px",
-                                                                    height: "25px",
-                                                                    borderRadius: "6px"
-                                                                },
-                                                                "aria-label": "کاهش تعداد",
-                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$ssr$5d$__$28$ecmascript$29$__["FaMinus"], {}, void 0, false, {
-                                                                    fileName: "[project]/src/pages/Courses.js",
-                                                                    lineNumber: 228,
-                                                                    columnNumber: 23
-                                                                }, this)
+                                                                children: "ورود به پنل"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/Courses.js",
                                                                 lineNumber: 217,
-                                                                columnNumber: 21
-                                                            }, this),
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("input", {
-                                                                type: "text",
-                                                                dir: "rtl",
-                                                                min: 0,
-                                                                value: customAmounts[exam.id] ?? 0,
-                                                                onChange: (e)=>handleCustomAmountChange(e, exam.id),
-                                                                className: "form-control",
-                                                                style: {
-                                                                    width: "44px",
-                                                                    height: "25px",
-                                                                    textAlign: "center",
-                                                                    fontSize: "1rem",
-                                                                    borderRadius: "6px",
-                                                                    borderColor: "#ced4da"
-                                                                },
-                                                                "aria-label": "تعداد"
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/src/pages/Courses.js",
-                                                                lineNumber: 231,
-                                                                columnNumber: 21
-                                                            }, this),
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
-                                                                className: "btn btn-outline-primary btn-sm d-flex align-items-center justify-content-center",
-                                                                onClick: ()=>handleAddClick(exam.id, exam),
-                                                                style: {
-                                                                    width: "25px",
-                                                                    height: "25px",
-                                                                    borderRadius: "6px"
-                                                                },
-                                                                "aria-label": "افزایش تعداد",
-                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$ssr$5d$__$28$ecmascript$29$__["FaPlus"], {}, void 0, false, {
-                                                                    fileName: "[project]/src/pages/Courses.js",
-                                                                    lineNumber: 259,
-                                                                    columnNumber: 23
-                                                                }, this)
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/src/pages/Courses.js",
-                                                                lineNumber: 249,
-                                                                columnNumber: 21
+                                                                columnNumber: 7
                                                             }, this)
-                                                        ]
-                                                    }, void 0, true, {
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/pages/Courses.js",
+                                                            lineNumber: 212,
+                                                            columnNumber: 21
+                                                        }, this)
+                                                    }, void 0, false, {
                                                         fileName: "[project]/src/pages/Courses.js",
-                                                        lineNumber: 206,
+                                                        lineNumber: 208,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/Courses.js",
-                                                lineNumber: 182,
+                                                lineNumber: 183,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/pages/Courses.js",
-                                        lineNumber: 165,
+                                        lineNumber: 166,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -648,12 +610,12 @@ const Courses = ()=>{
                                                     children: exam.desc
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/Courses.js",
-                                                    lineNumber: 286,
+                                                    lineNumber: 297,
                                                     columnNumber: 23
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/Courses.js",
-                                                lineNumber: 285,
+                                                lineNumber: 296,
                                                 columnNumber: 21
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
@@ -661,50 +623,61 @@ const Courses = ()=>{
                                                 children: "                      معرفی آزمون"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/Courses.js",
-                                                lineNumber: 290,
+                                                lineNumber: 301,
                                                 columnNumber: 21
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
-                                                className: "btn btn-outline-light btn-sm mt-2",
+                                                className: "btn btn-sm mt-2",
                                                 onClick: ()=>toggleFlip(exam.id),
-                                                children: "بازگشت"
+                                                style: {
+                                                    transform: "rotateX(180deg)",
+                                                    transition: "transform 0.6s ease"
+                                                },
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$tb$2f$index$2e$mjs__$5b$ssr$5d$__$28$ecmascript$29$__["TbArrowBackUpDouble"], {
+                                                    size: 32,
+                                                    color: "#fff"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/pages/Courses.js",
+                                                    lineNumber: 308,
+                                                    columnNumber: 19
+                                                }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/pages/Courses.js",
-                                                lineNumber: 292,
-                                                columnNumber: 21
+                                                lineNumber: 303,
+                                                columnNumber: 28
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/pages/Courses.js",
-                                        lineNumber: 284,
+                                        lineNumber: 295,
                                         columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/Courses.js",
-                                lineNumber: 160,
+                                lineNumber: 161,
                                 columnNumber: 17
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/pages/Courses.js",
-                            lineNumber: 159,
+                            lineNumber: 160,
                             columnNumber: 15
                         }, this)
                     }, exam.id, false, {
                         fileName: "[project]/src/pages/Courses.js",
-                        lineNumber: 157,
+                        lineNumber: 158,
                         columnNumber: 13
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/src/pages/Courses.js",
-                lineNumber: 147,
+                lineNumber: 148,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/pages/Courses.js",
-        lineNumber: 117,
+        lineNumber: 118,
         columnNumber: 5
     }, this);
 };

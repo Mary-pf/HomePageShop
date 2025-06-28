@@ -1,7 +1,7 @@
 "use client";
 
 import React, { forwardRef } from "react";
-import Link from "next/link";
+// import Link from "next/link";
 
 const exams = [
   {
@@ -101,11 +101,19 @@ const ExamSection = forwardRef((props, ref) => {
                 <i
                   className={`${exam.icon} icon-style ${exam.icon === 'fas fa-user-md' ? 'pb-3' : ''}`}
                 ></i>
-                <h5 className="mt-3">{exam.title}</h5>
-                <p className="text-muted my-2">{exam.desc}</p>
-                <Link href="/login" className="btn btn-outline btn-sm">
-                  ورود به پنل
-                </Link>
+                <h5 className="mt-3" style={{fontWeight: "bold"}}>{exam.title}</h5>
+                <p className="text-muted my-3" style={{fontSize:"18px"}}>{exam.desc}</p>
+                
+                <a
+  href="https://braintest.ir/authentication/"
+  className="btn btn-outline btn-sm"
+  style={{ fontSize: "18px" }}
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  ورود به پنل
+</a>
+
               </div>
             </div>
           ))}

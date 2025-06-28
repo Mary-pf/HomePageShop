@@ -11,12 +11,11 @@ __turbopack_context__.s({
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$redux$2f$dist$2f$react$2d$redux$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-redux/dist/react-redux.mjs [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$redux$2f$themeSlice$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/redux/themeSlice.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
 ;
 var _s = __turbopack_context__.k.signature();
 ;
 ;
-;
+// import Link from "next/link";
 const SunIcon = ()=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
         id: "theme-toggle-light-icon",
         className: "w-4 h-4",
@@ -137,9 +136,11 @@ const NavbarTop = ()=>{
                             className: "btn-login",
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                 className: "ms-2",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                    href: "/login",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                    href: "https://braintest.ir/authentication/form/?u=consumer",
                                     className: "txt2 no-underline",
+                                    target: "_blank",
+                                    rel: "noopener noreferrer",
                                     children: "ثبت نام / ورود"
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
@@ -163,21 +164,21 @@ const NavbarTop = ()=>{
                                 className: `toggle-circle ${theme === "dark" ? "move-right" : ""}`,
                                 children: theme === "dark" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(MoonIcon, {}, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                    lineNumber: 91,
+                                    lineNumber: 97,
                                     columnNumber: 35
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(SunIcon, {}, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                    lineNumber: 91,
+                                    lineNumber: 97,
                                     columnNumber: 50
                                 }, this)
                             }, theme, false, {
                                 fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                                lineNumber: 87,
+                                lineNumber: 93,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/layout/Navbar/NavbarTop.js",
-                            lineNumber: 83,
+                            lineNumber: 89,
                             columnNumber: 11
                         }, this)
                     ]
@@ -223,10 +224,21 @@ __turbopack_context__.s({
     "default": (()=>__TURBOPACK__default__export__)
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$bootstrap$2f$dist$2f$js$2f$bootstrap$2e$bundle$2e$min$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
+;
 ;
 const NavbarBottom = ()=>{
+    _s();
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "NavbarBottom.useEffect": ()=>{
+            __turbopack_context__.r("[project]/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js [app-client] (ecmascript, async loader)")(__turbopack_context__.i);
+        }
+    }["NavbarBottom.useEffect"], []);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-        className: "navbar-bottom navbar-expand-lg",
+        className: "navbar-bottom navBot navbar-expand-lg",
         style: {
             paddingTop: "100px"
         },
@@ -245,12 +257,12 @@ const NavbarBottom = ()=>{
                         className: "navbar-toggler-icon"
                     }, void 0, false, {
                         fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                        lineNumber: 16,
+                        lineNumber: 22,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                    lineNumber: 7,
+                    lineNumber: 13,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -267,12 +279,12 @@ const NavbarBottom = ()=>{
                                     children: "خانه"
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                    lineNumber: 23,
+                                    lineNumber: 29,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                lineNumber: 22,
+                                lineNumber: 28,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -287,7 +299,7 @@ const NavbarBottom = ()=>{
                                         children: "دسته‌بندی‌ها"
                                     }, void 0, false, {
                                         fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                        lineNumber: 28,
+                                        lineNumber: 34,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -302,19 +314,19 @@ const NavbarBottom = ()=>{
                                                             className: "bi bi-book"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                            lineNumber: 40,
+                                                            lineNumber: 46,
                                                             columnNumber: 21
                                                         }, this),
                                                         " مدرسه"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                    lineNumber: 39,
+                                                    lineNumber: 45,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                lineNumber: 38,
+                                                lineNumber: 44,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -326,19 +338,19 @@ const NavbarBottom = ()=>{
                                                             className: "bi bi-hospital"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                            lineNumber: 45,
+                                                            lineNumber: 51,
                                                             columnNumber: 21
                                                         }, this),
                                                         " کلینیک روانشناسی"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                    lineNumber: 44,
+                                                    lineNumber: 50,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                lineNumber: 43,
+                                                lineNumber: 49,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -350,34 +362,10 @@ const NavbarBottom = ()=>{
                                                             className: "fas fa-user-md"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                            lineNumber: 50,
-                                                            columnNumber: 21
-                                                        }, this),
-                                                        " روانشناس"
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                    lineNumber: 49,
-                                                    columnNumber: 19
-                                                }, this)
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                lineNumber: 48,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                    className: "dropdown-item",
-                                                    href: "#",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
-                                                            className: "bi bi-activity"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
                                                             lineNumber: 56,
                                                             columnNumber: 21
                                                         }, this),
-                                                        " روانپزشک"
+                                                        " روانشناس"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
@@ -395,22 +383,46 @@ const NavbarBottom = ()=>{
                                                     href: "#",
                                                     children: [
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
+                                                            className: "bi bi-activity"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
+                                                            lineNumber: 62,
+                                                            columnNumber: 21
+                                                        }, this),
+                                                        " روانپزشک"
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
+                                                    lineNumber: 61,
+                                                    columnNumber: 19
+                                                }, this)
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
+                                                lineNumber: 60,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                    className: "dropdown-item",
+                                                    href: "#",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
                                                             className: "bi bi-search"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                            lineNumber: 61,
+                                                            lineNumber: 67,
                                                             columnNumber: 21
                                                         }, this),
                                                         " پژوهشگر"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                    lineNumber: 60,
+                                                    lineNumber: 66,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                lineNumber: 59,
+                                                lineNumber: 65,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -422,19 +434,19 @@ const NavbarBottom = ()=>{
                                                             className: "bi bi-people"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                            lineNumber: 66,
+                                                            lineNumber: 72,
                                                             columnNumber: 21
                                                         }, this),
                                                         " پدر و مادر"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                    lineNumber: 65,
+                                                    lineNumber: 71,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                lineNumber: 64,
+                                                lineNumber: 70,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -446,19 +458,19 @@ const NavbarBottom = ()=>{
                                                             className: "bi bi-person-check"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                            lineNumber: 71,
+                                                            lineNumber: 77,
                                                             columnNumber: 21
                                                         }, this),
                                                         " آزمون‌دهنده"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                    lineNumber: 70,
+                                                    lineNumber: 76,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                lineNumber: 69,
+                                                lineNumber: 75,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -470,31 +482,31 @@ const NavbarBottom = ()=>{
                                                             className: "bi bi-graph-up-arrow"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                            lineNumber: 76,
+                                                            lineNumber: 82,
                                                             columnNumber: 21
                                                         }, this),
                                                         " پایگاه سنجش"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                    lineNumber: 75,
+                                                    lineNumber: 81,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                                lineNumber: 74,
+                                                lineNumber: 80,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                        lineNumber: 37,
+                                        lineNumber: 43,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                lineNumber: 27,
+                                lineNumber: 33,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -505,12 +517,12 @@ const NavbarBottom = ()=>{
                                     children: "نقشه شناخت"
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                    lineNumber: 82,
+                                    lineNumber: 88,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                lineNumber: 81,
+                                lineNumber: 87,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -521,12 +533,12 @@ const NavbarBottom = ()=>{
                                     children: "اشتراک VIP"
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                    lineNumber: 87,
+                                    lineNumber: 93,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                lineNumber: 86,
+                                lineNumber: 92,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -535,22 +547,6 @@ const NavbarBottom = ()=>{
                                     className: "nav-link",
                                     href: "#",
                                     children: "آزمون‌ها"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                    lineNumber: 92,
-                                    columnNumber: 15
-                                }, this)
-                            }, void 0, false, {
-                                fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                lineNumber: 91,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                className: "nav-item pe-4",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                    className: "nav-link ms-2",
-                                    href: "#",
-                                    children: "وبلاگ"
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
                                     lineNumber: 98,
@@ -565,41 +561,73 @@ const NavbarBottom = ()=>{
                                 className: "nav-item pe-4",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                     className: "nav-link ms-2",
-                                    href: "#",
-                                    children: "همکاری با ما"
+                                    href: "/blog",
+                                    children: "وبلاگ"
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                    lineNumber: 103,
+                                    lineNumber: 104,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                                lineNumber: 102,
+                                lineNumber: 103,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                                className: "nav-item pe-4",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                    className: "nav-link ms-2 d-flex align-items-center gap-1",
+                                    href: "#",
+                                    style: {
+                                        pointerEvents: "none",
+                                        cursor: "default",
+                                        color: "#6c757d"
+                                    },
+                                    children: [
+                                        "همکاری با ما",
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                            className: "badge bg-warning text-dark",
+                                            children: "بزودی"
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
+                                            lineNumber: 115,
+                                            columnNumber: 5
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
+                                    lineNumber: 109,
+                                    columnNumber: 3
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
+                                lineNumber: 108,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                        lineNumber: 21,
+                        lineNumber: 27,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-                    lineNumber: 20,
+                    lineNumber: 26,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-            lineNumber: 5,
+            lineNumber: 11,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/layout/Navbar/NavbarBottom.js",
-        lineNumber: 4,
+        lineNumber: 10,
         columnNumber: 5
     }, this);
 };
+_s(NavbarBottom, "OD7bBpZva5O2jO+Puf00hKivP7c=");
 _c = NavbarBottom;
 const __TURBOPACK__default__export__ = NavbarBottom;
 var _c;
@@ -663,11 +691,10 @@ __turbopack_context__.s({
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
 "use client";
 ;
 ;
-;
+// import Link from "next/link";
 const exams = [
     {
         icon: "bi bi-book",
@@ -815,6 +842,9 @@ const ExamSection = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h5", {
                                         className: "mt-3",
+                                        style: {
+                                            fontWeight: "bold"
+                                        },
                                         children: exam.title
                                     }, void 0, false, {
                                         fileName: "[project]/src/layout/main/ExamSection.js",
@@ -822,20 +852,28 @@ const ExamSection = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "text-muted my-2",
+                                        className: "text-muted my-3",
+                                        style: {
+                                            fontSize: "18px"
+                                        },
                                         children: exam.desc
                                     }, void 0, false, {
                                         fileName: "[project]/src/layout/main/ExamSection.js",
                                         lineNumber: 105,
                                         columnNumber: 17
                                     }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                        href: "/login",
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                        href: "https://braintest.ir/authentication/",
                                         className: "btn btn-outline btn-sm",
+                                        style: {
+                                            fontSize: "18px"
+                                        },
+                                        target: "_blank",
+                                        rel: "noopener noreferrer",
                                         children: "ورود به پنل"
                                     }, void 0, false, {
                                         fileName: "[project]/src/layout/main/ExamSection.js",
-                                        lineNumber: 106,
+                                        lineNumber: 107,
                                         columnNumber: 17
                                     }, this)
                                 ]
@@ -1120,6 +1158,10 @@ const TopMain = ({ onScrollClick })=>{
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                className: "text-center",
+                                style: {
+                                    fontSize: "18px"
+                                },
                                 children: "مجموعه ما یک بستر هوشمند و آنلاین است که آزمون‌ها و نقشه‌های شناختی را برگزار می‌کند و با بهره‌گیری از هوش مصنوعی، گزارش‌هایی دقیق و شخصی‌سازی‌شده ارائه می‌دهد. این پلتفرم امکان تعامل مؤثر میان متخصصان، مدارس، والدین و آزمون‌دهنده‌ها را فراهم می‌سازد تا شناختی روشن از وضعیت فعلی و مسیر بهبود شکل گیرد. همه‌جا، همیشه و به‌سادگی در دسترس."
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/main/TopMain.js",
@@ -1131,7 +1173,8 @@ const TopMain = ({ onScrollClick })=>{
                                 style: {
                                     position: "relative",
                                     zIndex: 9999,
-                                    cursor: "pointer"
+                                    cursor: "pointer",
+                                    fontSize: "18px"
                                 },
                                 onClick: onScrollClick,
                                 children: "از کجا شروع کنم"
@@ -1150,12 +1193,12 @@ const TopMain = ({ onScrollClick })=>{
                         className: "center-container",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$main$2f$SearchBox$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                             fileName: "[project]/src/layout/main/TopMain.js",
-                            lineNumber: 44,
+                            lineNumber: 45,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/layout/main/TopMain.js",
-                        lineNumber: 43,
+                        lineNumber: 44,
                         columnNumber: 11
                     }, this)
                 ]
@@ -1703,7 +1746,9 @@ const Test = ()=>{
                                                         zIndex: 2,
                                                         position: "relative"
                                                     },
-                                                    onClick: ()=>router.push("/login")
+                                                    onClick: ()=>{
+                                                        window.open("https://braintest.ir/authentication/", "_blank", "noopener,noreferrer");
+                                                    }
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/main/Test.js",
                                                     lineNumber: 197,
@@ -1726,7 +1771,7 @@ const Test = ()=>{
                                             children: texts[idx]
                                         }, void 0, false, {
                                             fileName: "[project]/src/layout/main/Test.js",
-                                            lineNumber: 215,
+                                            lineNumber: 218,
                                             columnNumber: 19
                                         }, this)
                                     ]
@@ -1757,7 +1802,7 @@ const Test = ()=>{
                         children: "❯"
                     }, void 0, false, {
                         fileName: "[project]/src/layout/main/Test.js",
-                        lineNumber: 232,
+                        lineNumber: 235,
                         columnNumber: 9
                     }, this)
                 ]
@@ -1807,7 +1852,7 @@ const MindMap = ()=>{
                 className: "plan row align-items-center px-2",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "col-md-6",
+                        className: "col-md-7",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
                                 className: "fw-bold mb-2",
@@ -1818,6 +1863,9 @@ const MindMap = ()=>{
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                style: {
+                                    fontSize: "16px"
+                                },
                                 children: "نقشه‌های شناختی ابزارهای پیشرفته‌ای هستند که با استفاده از هوش مصنوعی و آزمون‌های معتبر روانشناسی، به تحلیل عمیق و دقیق وضعیت شناختی و روانی افراد می‌پردازند. این نقشه‌ها به‌طور شخصی‌سازی‌شده برای کمک به کلینیک‌ها، مدارس، والدین و متخصصان طراحی شده‌اند تا بتوانند نقاط قوت و چالش‌های هر فرد را شفاف‌سازی کنند و مسیرهای بهبود و رشد را هموار سازند. هدف ما ایجاد درکی عمیق‌تر از خود و دیگران است تا با بهره‌برداری از پتانسیل‌های واقعی، به تحول و ارتقای کیفیت زندگی دست یابیم."
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/main/MindMap.js",
@@ -1827,7 +1875,7 @@ const MindMap = ()=>{
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 href: "/CognitiveMap",
                                 passHref: true,
-                                className: "d-flex justify-content-end no-underline",
+                                className: "d-flex justify-content-end no-underline mt-3",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     className: "btn btn-primary mt-2",
                                     children: "نقشه های شناخت ذهنی"
@@ -1848,7 +1896,7 @@ const MindMap = ()=>{
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "col-md-6 mt-5 pe-2",
+                        className: "col-md-5 mt-5 pe-2",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "plan-pic rounded-4",
                             role: "img",
@@ -2064,6 +2112,9 @@ const TimeLine = ()=>{
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h5", {
                 className: "ms-4 text-center",
+                style: {
+                    fontWeight: "bold"
+                },
                 children: "نقشه‌های شناختی ذهنی"
             }, void 0, false, {
                 fileName: "[project]/src/layout/main/TimeLine.js",
@@ -2107,7 +2158,16 @@ const TimeLine = ()=>{
                                                         "data-bs-target": `#collapse-${item.number}`,
                                                         "aria-expanded": "false",
                                                         "aria-controls": `collapse-${item.number}`,
-                                                        children: item.title
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                            style: {
+                                                                fontSize: "19px"
+                                                            },
+                                                            children: item.title
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/layout/main/TimeLine.js",
+                                                            lineNumber: 190,
+                                                            columnNumber: 23
+                                                        }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/layout/main/TimeLine.js",
                                                         lineNumber: 182,
@@ -2140,20 +2200,23 @@ const TimeLine = ()=>{
                                                                         }
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/layout/main/TimeLine.js",
-                                                                        lineNumber: 204,
+                                                                        lineNumber: 206,
                                                                         columnNumber: 29
                                                                     }, this)
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/layout/main/TimeLine.js",
-                                                                    lineNumber: 203,
+                                                                    lineNumber: 205,
                                                                     columnNumber: 27
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                     className: "mb-0 timeline-text",
+                                                                    style: {
+                                                                        fontSize: "16px"
+                                                                    },
                                                                     children: item.text
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/layout/main/TimeLine.js",
-                                                                    lineNumber: 216,
+                                                                    lineNumber: 218,
                                                                     columnNumber: 27
                                                                 }, this)
                                                             ]
@@ -2161,10 +2224,13 @@ const TimeLine = ()=>{
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                     className: "mb-0 timeline-text",
+                                                                    style: {
+                                                                        fontSize: "16px"
+                                                                    },
                                                                     children: item.text
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/layout/main/TimeLine.js",
-                                                                    lineNumber: 221,
+                                                                    lineNumber: 223,
                                                                     columnNumber: 27
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2181,24 +2247,24 @@ const TimeLine = ()=>{
                                                                         }
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/layout/main/TimeLine.js",
-                                                                        lineNumber: 223,
+                                                                        lineNumber: 225,
                                                                         columnNumber: 29
                                                                     }, this)
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/layout/main/TimeLine.js",
-                                                                    lineNumber: 222,
+                                                                    lineNumber: 224,
                                                                     columnNumber: 27
                                                                 }, this)
                                                             ]
                                                         }, void 0, true)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/layout/main/TimeLine.js",
-                                                        lineNumber: 199,
+                                                        lineNumber: 201,
                                                         columnNumber: 21
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/main/TimeLine.js",
-                                                    lineNumber: 194,
+                                                    lineNumber: 196,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
@@ -2212,7 +2278,7 @@ const TimeLine = ()=>{
                                             children: item.number
                                         }, void 0, false, {
                                             fileName: "[project]/src/layout/main/TimeLine.js",
-                                            lineNumber: 240,
+                                            lineNumber: 242,
                                             columnNumber: 17
                                         }, this)
                                     ]
@@ -2294,7 +2360,7 @@ const MindTest = ()=>{
                 className: "plan row align-items-center px-2",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "col-md-6 mt-5",
+                        className: "col-md-5 mt-5",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "plan-pic1 rounded-4",
                             "aria-label": "تصویر آزمون شناختی"
@@ -2309,7 +2375,7 @@ const MindTest = ()=>{
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "col-md-6",
+                        className: "col-md-7",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
                                 className: "fw-bold mb-2",
@@ -2320,6 +2386,9 @@ const MindTest = ()=>{
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                style: {
+                                    fontSize: "16px"
+                                },
                                 children: "ما آزمون‌های شناختی و روانشناسی شخصی‌سازی‌شده و بومی‌سازی‌شده‌ای ارائه می‌دهیم که وضعیت روانی و شناختی هر فرد را به‌دقت ارزیابی می‌کنند. این تست‌ها با استفاده از هوش مصنوعی تحلیل شده و گزارشی جامع از نقاط قوت و چالش‌های فردی ارائه می‌دهند. این اطلاعات به متخصصان کمک می‌کند تا تصمیمات بهتری بگیرند و راهکارهای مؤثری برای بهبود وضعیت روانی و شناختی افراد ارائه دهند. هدف ما ارتقای کیفیت زندگی افراد از طریق شناخت عمیق‌تر از خود و رشد فردی است."
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/main/MindTest.js",
@@ -2329,7 +2398,7 @@ const MindTest = ()=>{
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 href: "/Courses",
                                 passHref: true,
-                                className: "d-flex justify-content-end no-underline",
+                                className: "d-flex justify-content-end no-underline mt-3",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     className: "btn btn-primary mt-2",
                                     children: "شروع سفر ذهنی من"
@@ -2441,7 +2510,7 @@ const Journal = ()=>{
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                    className: "card-text small text-muted txt",
+                                                                    className: "card-text text-muted txt",
                                                                     children: "محققان اظهار کرده‌اند که بین سبک‌های فرزندپروری و تأثیراتی که این سبک‌ها بر کودکان می‌گذارد، پیوندهایی وجود دارد. و همچنین معتقدند که بر رفتار آنها در بزرگسالی نیز تاثیر می‌گذارد."
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/journal.js",
@@ -2465,7 +2534,7 @@ const Journal = ()=>{
                                                                     },
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
-                                                                            className: "bi bi-clock me-1"
+                                                                            className: "bi bi-clock me-1 mt-1 ps-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/journal.js",
                                                                             lineNumber: 39,
@@ -2560,7 +2629,7 @@ const Journal = ()=>{
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                className: "card-text small text-muted txt",
+                                                                className: "card-text text-muted txt",
                                                                 children: "عشق فراتر از احساسات رمانتیک است؛ یک نیروی پیچیده روان‌شناختی که عمیقاً بر روح و روان فرد تاثیر می‌گذارد."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/journal.js",
@@ -2583,7 +2652,7 @@ const Journal = ()=>{
                                                                 },
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
-                                                                        className: "card-i bi bi-clock"
+                                                                        className: "card-i bi bi-clock pt-1"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/journal.js",
                                                                         lineNumber: 93,
@@ -2686,13 +2755,13 @@ const Journal = ()=>{
                                                                     },
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
-                                                                            className: "bi bi-clock"
+                                                                            className: "bi bi-clock me-1 mt-2 ps-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/journal.js",
                                                                             lineNumber: 135,
                                                                             columnNumber: 25
                                                                         }, this),
-                                                                        " ۴ دقیقه"
+                                                                        "۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/components/journal.js",
@@ -2774,13 +2843,13 @@ const Journal = ()=>{
                                                                     },
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
-                                                                            className: "bi bi-clock"
+                                                                            className: "bi bi-clock me-1 mt-2 ps-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/journal.js",
                                                                             lineNumber: 167,
                                                                             columnNumber: 25
                                                                         }, this),
-                                                                        " ۴ دقیقه"
+                                                                        "۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/components/journal.js",
@@ -2862,13 +2931,13 @@ const Journal = ()=>{
                                                                     },
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
-                                                                            className: "bi bi-clock"
+                                                                            className: "bi bi-clock me-1 mt-2 ps-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/journal.js",
                                                                             lineNumber: 199,
                                                                             columnNumber: 25
                                                                         }, this),
-                                                                        " ۴ دقیقه"
+                                                                        "۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/components/journal.js",
@@ -2942,7 +3011,7 @@ const Journal = ()=>{
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                className: "card-text small text-muted txt",
+                                                                className: "card-text text-muted txt",
                                                                 children: "تشخیص به‌موقع اختلالات شخصیت برای جلوگیری از تأثیرات منفی آن‌ها بر زندگی فردی و اجتماعی ضروری است."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/journal.js",
@@ -2965,13 +3034,13 @@ const Journal = ()=>{
                                                                 },
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
-                                                                        className: "card-i bi bi-clock"
+                                                                        className: "bi bi-clock me-1 mt-2 ps-1"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/journal.js",
                                                                         lineNumber: 236,
                                                                         columnNumber: 25
                                                                     }, this),
-                                                                    " ۴ دقیقه"
+                                                                    "۴ دقیقه"
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/journal.js",
@@ -3034,7 +3103,7 @@ const Journal = ()=>{
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                    className: "card-text small text-muted txt",
+                                                                    className: "card-text text-muted txt",
                                                                     children: "اختلال طیف اوتیسم (ASD) یک اختلال رشد عصبی است که معمولاً در سال‌های اول کودکی تشخیص داده می‌شود و بر نحوه تعامل فرد با دیگران تأثیر می‌گذارد."
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/journal.js",
@@ -3058,7 +3127,7 @@ const Journal = ()=>{
                                                                     },
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
-                                                                            className: "bi bi-clock me-1"
+                                                                            className: "bi bi-clock me-1 mt-2 ps-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/journal.js",
                                                                             lineNumber: 274,
@@ -3299,6 +3368,9 @@ const Footer = ()=>{
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 className: "mb-4",
+                                style: {
+                                    fontSize: "15px"
+                                },
                                 children: "مجموعه تست مغز ارائه‌دهنده تست‌های روانشناسی و شناختی به صورت آنلاین در بستر وب است. ما با گسترش و توسعه مداوم این تست‌ها، امکان ارزیابی هرچه دقیق‌تر شاخصه‌های شناختی را فراهم می‌کنیم. هدف ما تشخیص وضعیت فعلی، ارتقا و رشد شاخصه‌ها و بهبود فرآیندهای شناختی افراد از طریق فراهم سازی ارتباط موثر میان کلینیک‌ها، متخصصین، مدیران مجموعه‌ها و مراجعان است."
                             }, void 0, false, {
                                 fileName: "[project]/src/components/Footer.js",
@@ -3320,7 +3392,7 @@ const Footer = ()=>{
                                     className: "col-md-4",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
-                                            className: "fw-bold footer-header text-light w-75 mb-2",
+                                            className: "fw-bold footer-header text-light w-75 mb-3",
                                             children: "بخش های وبسایت"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/Footer.js",
@@ -3356,7 +3428,7 @@ const Footer = ()=>{
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
                                                     className: "mt-2 mb-3",
                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                                        href: "#",
+                                                        href: "privacy",
                                                         passHref: true,
                                                         className: "footer-link no-underline text-nowrap",
                                                         children: "سیاست حفاظت از اطلاعات شخصی"
@@ -3386,7 +3458,7 @@ const Footer = ()=>{
                                     className: "col-md-4",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
-                                            className: "fw-bold footer-header text-light w-75 mb-2",
+                                            className: "fw-bold footer-header text-light w-75 mb-3",
                                             children: "شرکای تجاری ما"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/Footer.js",
@@ -3494,7 +3566,7 @@ const Footer = ()=>{
                                     className: "col-md-4 mt-3",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
-                                            className: "fw-bold footer-header text-light w-75 mb-2",
+                                            className: "fw-bold footer-header text-light w-75 mb-3",
                                             children: "ارتباط با ما"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/Footer.js",

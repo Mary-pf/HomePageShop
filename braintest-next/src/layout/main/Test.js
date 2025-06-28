@@ -209,7 +209,10 @@ const Test = () => {
                         zIndex: 2,
                         position: "relative",
                       }}
-                      onClick={() => router.push("/login")}
+                      onClick={() => {
+                        window.open("https://braintest.ir/authentication/", "_blank", "noopener,noreferrer");
+                      }}
+                      
                     />
                   </div>
                   <div

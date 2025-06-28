@@ -1,160 +1,87 @@
 "use client";
 
 import React, { useState } from "react";
-import axios from "axios";
 import { Formik, Form, Field } from "formik";
-import * as Yup from "yup";
-
-const PhoneSchema = Yup.object({
-  phone: Yup.string().required("شماره موبایل الزامی است"),
-});
-
-const OtpSchema = Yup.object({
-  otp: Yup.string().required("کد تأیید الزامی است"),
-});
 
 const Login = () => {
   const [step, setStep] = useState(1);
-  const [phone, setPhone] = useState("");
   const [loading, setLoading] = useState(false);
   const [isFocused, setIsFocused] = useState(false);
 
-  const API_BASE = process.env.NEXT_PUBLIC_API_URL;
-
-  const handleSendOtp = async (values, { setSubmitting, setErrors }) => {
+  const handleSubmit = async (values, { setSubmitting }) => {
     setLoading(true);
-    try {
-      const res = await axios.get(`${API_BASE}/auth`, {
-        params: { mobile: values.phone },
-      });
-      if (res.status === 200) {
-        setPhone(values.phone);
-        setStep(2);
+    setTimeout(() => {
+      if (step === 1) {
+        setStep(2); // چرخش مکعب
       } else {
-        setErrors({ phone: "خطا در ارسال کد تأیید" });
-      }
-    } catch (error) {
-      setErrors({ phone: "خطا در ارسال کد تأیید" });
-    } finally {
-      setSubmitting(false);
-      setLoading(false);
-    }
-  };
-
-  const handleVerifyOtp = async (values, { setSubmitting, setErrors }) => {
-    setLoading(true);
-    try {
-      const res = await axios.post(`${API_BASE}/auth/login-or-register`, {
-        mobile: phone,
-        code: values.otp,
-      });
-      if (res.status === 200) {
-        const { token, user } = res.data;
-        localStorage.setItem("token", token);
+        // شبیه‌سازی لاگین موفق
+        localStorage.setItem("token", "fake_token_test");
+        const user = { hasCompletedProfile: false };
         if (user.hasCompletedProfile) {
           window.location.href = "/dashboard";
         } else {
           window.location.href = "/complete-profile";
         }
-      } else {
-        setErrors({ otp: "کد وارد شده اشتباه است" });
       }
-    } catch (error) {
-      setErrors({ otp: "کد وارد شده اشتباه است" });
-    } finally {
       setSubmitting(false);
       setLoading(false);
-    }
+    }, 1000);
   };
 
   return (
     <div className="limiter">
       <div className="container-login100">
         <div className="wrap-login100">
-
           <div className="login100-form validate-form d-flex flex-column align-items-center justify-content-center">
-            {step === 1 && (
-              <>
-                <h2 className="txt-4 mb-4">ورود / ثبت‌نام</h2>
-                <Formik
-                  initialValues={{ phone: "" }}
-                  validationSchema={PhoneSchema}
-                  onSubmit={handleSendOtp}
-                >
-                  {({ isSubmitting, errors, touched }) => (
-                    <Form>
-                      <div className="cube-wrapper position-relative">
-  <div
-    className={`cube3d ${isFocused ? "focused" : ""} ${loading ? "submitting" : ""}`}
-  >
-    <div className="face front">
-      <Field
-        name="phone"
-        className={`form-control rounded-4 ${errors.phone && touched.phone ? "is-invalid" : ""}`}
-        placeholder="شماره موبایل"
-        onFocus={() => setIsFocused(true)}
-        onBlur={() => setIsFocused(false)}
-      />
-      {errors.phone && touched.phone && (
-        <>
-          <i className="fa fa-exclamation-circle invalid-feedback-icon"></i>
-        </>
-      )}
-    </div>
-  </div>
-</div>
-{errors.phone && touched.phone && (
-  <div className="invalid-feedback-tooltip">{errors.phone}</div>
-)}
+            <h2 className="txt-4 mb-4">ورود / ثبت‌نام</h2>
+            <Formik
+              initialValues={{ phone: "", otp: "" }}
+              onSubmit={handleSubmit}
+            >
+              {({ isSubmitting }) => (
+                <Form>
+                  <div className="cube-wrapper position-relative mb-3">
+                    <div
+                      className={`cube3d ${isFocused ? "focused" : ""} ${step === 2 ? "rotated" : ""}`}
+                    >
+                      {/* Front: شماره موبایل */}
+                      <div className="face front">
+                        <Field
+                          name="phone"
+                          className="form-control rounded-1"
+                          placeholder="شماره موبایل"
+                          onFocus={() => setIsFocused(true)}
+                          onBlur={() => setIsFocused(false)}
+                        />
+                      </div>
 
-                      <button
-                        className="login100-form-btn"
-                        type="submit"
-                        disabled={isSubmitting || loading}
-                      >
-                        {loading ? "در حال ارسال..." : "ارسال کد"}
-                      </button>
-                    </Form>
-                  )}
-                </Formik>
-              </>
-            )}
-
-            {step === 2 && (
-              <>
-                <h2 className="mb-4">کد تأیید</h2>
-                <Formik
-                  initialValues={{ otp: "" }}
-                  validationSchema={OtpSchema}
-                  onSubmit={handleVerifyOtp}
-                >
-                  {({ isSubmitting, errors, touched }) => (
-                    <Form>
-                      <div className="mb-3 position-relative">
+                      {/* Back: کد تأیید */}
+                      <div className="face back">
                         <Field
                           name="otp"
-                          className={`form-control ${errors.otp && touched.otp ? "is-invalid" : ""}`}
+                          className="form-control rounded-1"
                           placeholder="کد تأیید"
                         />
-                        {errors.otp && touched.otp && (
-                          <>
-                            <i className="fa fa-exclamation-circle invalid-feedback-icon"></i>
-                            <div className="invalid-feedback-tooltip">{errors.otp}</div>
-                          </>
-                        )}
                       </div>
-                      <button
-                        className="login100-form-btn"
-                        type="submit"
-                        disabled={isSubmitting || loading}
-                      >
-                        {loading ? "در حال بررسی..." : "تأیید کد"}
-                      </button>
-                    </Form>
-                  )}
-                </Formik>
-              </>
-            )}
+                    </div>
+                  </div>
+
+                  <button
+                    className="login100-form-btn"
+                    type="submit"
+                    disabled={isSubmitting || loading}
+                  >
+                    {loading
+                      ? step === 1
+                        ? "در حال ارسال..."
+                        : "در حال بررسی..."
+                      : step === 1
+                      ? "ارسال کد"
+                      : "تأیید کد"}
+                  </button>
+                </Form>
+              )}
+            </Formik>
           </div>
 
           <div

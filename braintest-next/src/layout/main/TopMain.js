@@ -14,7 +14,7 @@ const TopMain = ({ onScrollClick }) => {
         <div className="align-items-center pt-2 px-4 padd">
           <div>
             <h4 className="fw-bold mb-2 mt-5">آینده را از امروز آغاز کنید</h4>
-            <p>
+            <p className="text-center" style={{fontSize:"18px"}}>
               مجموعه ما یک بستر هوشمند و آنلاین است که آزمون‌ها و نقشه‌های
               شناختی را برگزار می‌کند و با بهره‌گیری از هوش مصنوعی، گزارش‌هایی
               دقیق و شخصی‌سازی‌شده ارائه می‌دهد. این پلتفرم امکان تعامل مؤثر
@@ -30,6 +30,7 @@ const TopMain = ({ onScrollClick }) => {
     position: "relative",
     zIndex: 9999,
     cursor: "pointer",
+    fontSize: "18px"
 
   }}
    onClick={onScrollClick}
