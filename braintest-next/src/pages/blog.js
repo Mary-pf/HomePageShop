@@ -19,7 +19,7 @@ const blog = () => {
                   className="card card-p shadow d-flex flex-row-reverse p-0"
                   style={{ height: "180px" }}
                 >
-                  {/* متن و دکمه سمت چپ */}
+ 
                   <div className="p-3 d-flex flex-column has-image justify-content-between w-100 text-end">
                     <div>
                       <h6 className="card-title mb-2">
@@ -35,7 +35,7 @@ const blog = () => {
                     </div>
 
                     <div className="d-flex justify-content-between align-items-center flex-wrap">
-                      {/* زمان خواندن */}
+ 
                       <span
                         className="d-flex align-items-center text-muted"
                         style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
@@ -43,7 +43,7 @@ const blog = () => {
                         <i className="bi bi-clock me-1 ms-1 pt-1"></i>۴ دقیقه
                       </span>
 
-                      {/* دکمه مشاهده مقاله */}
+ 
                       <Link
                         href="/parentTitle"
                         className="btn btn-primary btn-sm text-nowrap"
@@ -54,7 +54,7 @@ const blog = () => {
                     </div>
                   </div>
 
-                  {/* عکس سمت راست */}
+ 
                   <div
                     className="d-flex align-items-center pe-2"
                     style={{ width: "200px", justifyContent: "center" }}
@@ -77,7 +77,7 @@ const blog = () => {
                   className="card card-p shadow bg-card d-flex flex-row-reverse p-0"
                   style={{ height: "180px", backgroundColor: "#84a98c" }}
                 >
-                  {/* متن و دکمه سمت چپ */}
+ 
                   <div className="p-3 d-flex flex-column justify-content-between card-white w-100 text-end">
                     <div>
                       <h6 className="card-title mb-2">
@@ -89,7 +89,7 @@ const blog = () => {
                       </p>
                     </div>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="card-i"
                         style={{ fontSize: "0.9rem" }}
@@ -131,7 +131,7 @@ const blog = () => {
                       بزرگسال، سه نفر (29٪) و ...
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
@@ -163,7 +163,7 @@ const blog = () => {
                       عمق نیازهای اساسی انسانی نهفته باشد.
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
@@ -195,7 +195,7 @@ const blog = () => {
                       بزرگسالان تأثیر می‌گذارد.
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
@@ -220,7 +220,7 @@ const blog = () => {
                   className="card card-p bg-card shadow d-flex flex-row-reverse p-0"
                   style={{ height: "180px", backgroundColor: "#84a98c" }}
                 >
-                  {/* متن و دکمه سمت چپ */}
+ 
                   <div className="p-3 d-flex flex-column justify-content-between card-white w-100 text-end">
                     <div>
                       <h6 className="card-title mb-2">
@@ -232,7 +232,7 @@ const blog = () => {
                       </p>
                     </div>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="card-i"
                         style={{ fontSize: "0.9rem" }}
@@ -256,7 +256,7 @@ const blog = () => {
                   className="card card-p shadow d-flex flex-row-reverse p-0"
                   style={{ height: "180px" }}
                 >
-                  {/* متن و دکمه سمت چپ */}
+ 
                   <div className="p-3 d-flex flex-column has-image justify-content-between w-100 text-end">
                     <div>
                       <h6 className="card-title mb-2">
@@ -270,7 +270,7 @@ const blog = () => {
                     </div>
 
                     <div className="d-flex justify-content-between align-items-center flex-wrap">
-                      {/* زمان خواندن */}
+ 
                       <span
                         className="d-flex align-items-center text-muted"
                         style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
@@ -278,7 +278,7 @@ const blog = () => {
                         <i className="bi bi-clock me-1 mt-1 ps-1"></i>۴ دقیقه
                       </span>
 
-                      {/* دکمه مشاهده مقاله */}
+ 
                       <Link
                         href="/7"
                         className="btn btn-primary btn-sm text-nowrap"
@@ -289,7 +289,7 @@ const blog = () => {
                     </div>
                   </div>
 
-                  {/* عکس سمت راست */}
+ 
                   <div
                     className="d-flex align-items-center pe-2"
                     style={{ width: "200px", justifyContent: "center" }}
@@ -320,7 +320,7 @@ const blog = () => {
                     className="card-img-top p-2"
                     alt="..."
                   />
-                  <div className="card-body pb-4">
+                  <div className="card-body pb-4" style={{height: "200px"}}>
                     <h6 className="card-title">
                     زندگی در آغوش آرامش: خداحافظی با اضطراب مرگ
                     </h6>
@@ -328,14 +328,14 @@ const blog = () => {
                     اضطراب مرگ یا «تاناتوفوبیا» از رایج‌ترین ترس‌هایی است که می‌تواند زندگی ذهنی ما را تحت‌تأثیر قرار دهد. این اضطراب در هر سنی ظاهر می‌شود و ...
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/3" className="btn btn-primary btn-sm">
+                      <Link href="/death" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -349,7 +349,7 @@ const blog = () => {
                     className="card-img-top p-2"
                     alt="..."
                   />
-                  <div className="card-body pb-4">
+                  <div className="card-body pb-4" style={{height: "200px"}}>
                     <h6 className="card-title">
                     افکار خودکشی؛ زنگ خطر خاموش ذهن
                     </h6>
@@ -357,14 +357,14 @@ const blog = () => {
                     افکار خودکشی می‌توانند در اثر فشارهای روحی، مشکلات روانی یا بحران‌های احساسی شکل بگیرند. شناخت علت‌ها و نشانه‌ها، گامی مهم برای پیشگیری و حمایت از افراد آسیب‌پذیر است.
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/4" className="btn btn-primary btn-sm">
+                      <Link href="/suicide" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -386,14 +386,14 @@ const blog = () => {
 موفقیت در کارآفرینی تا حد زیادی به ویژگی‌های شخصیتی بستگی دارد. این مقاله با نگاهی روانشناسانه، به بررسی این ویژگی‌ها و معرفی آزمون شخصیت کارآفرین EPT به عنوان ابزار سنجش می‌پردازد.
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/5" className="btn btn-primary btn-sm">
+                      <Link href="/entrepreneur" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -408,7 +408,7 @@ const blog = () => {
                   className="card card-p shadow d-flex flex-row-reverse p-0"
                   style={{ height: "180px" }}
                 >
-                  {/* متن و دکمه سمت چپ */}
+ 
                   <div className="p-3 d-flex flex-column has-image justify-content-between w-100 text-end">
                     <div>
                       <h6 className="card-title mb-2">
@@ -420,7 +420,7 @@ const blog = () => {
                     </div>
 
                     <div className="d-flex justify-content-between align-items-center flex-wrap">
-                      {/* زمان خواندن */}
+ 
                       <span
                         className="d-flex align-items-center text-muted"
                         style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
@@ -428,9 +428,9 @@ const blog = () => {
                         <i className="bi bi-clock me-1 mt-1 ps-1"></i>۴ دقیقه
                       </span>
 
-                      {/* دکمه مشاهده مقاله */}
+ 
                       <Link
-                        href="/parentTitle"
+                        href="/marriage"
                         className="btn btn-primary btn-sm text-nowrap"
                         style={{ whiteSpace: "nowrap" }}
                       >
@@ -439,7 +439,7 @@ const blog = () => {
                     </div>
                   </div>
 
-                  {/* عکس سمت راست */}
+ 
                   <div
                     className="d-flex align-items-center pe-2"
                     style={{ width: "200px", justifyContent: "center" }}
@@ -462,18 +462,18 @@ const blog = () => {
                   className="card card-p shadow bg-card d-flex flex-row-reverse p-0"
                   style={{ height: "180px", backgroundColor: "#84a98c" }}
                 >
-                  {/* متن و دکمه سمت چپ */}
+ 
                   <div className="p-3 d-flex flex-column justify-content-between card-white w-100 text-end">
                     <div>
                       <h6 className="card-title mb-2">
 فهم و مواجهه با اضطراب ازدواج، راهی به سوی آرامش ذهنی
                       </h6>
                       <p className="card-text small text-muted txt">
-                        ازدواج تصمیم بزرگی است که اعلب با ترس و نگرانی همراه است. این مقاله به بررسی ترس‌های رایج بیش از ازدواج و راهکارهای موثر برای مدیریت آن‌ها می‌پردازد تا تصمیمی آگاهانه و مطمئن ‌تر گرفته شود.
+                        ازدواج تصمیم بزرگی است که اعلب با ترس و نگرانی همراه است. این مقاله به بررسی ترس‌های رایج ...
                       </p>
                     </div>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="card-i"
                         style={{ fontSize: "0.9rem" }}
@@ -481,7 +481,7 @@ const blog = () => {
                         <i className="card-i bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
                       <Link
-                        href="/2"
+                        href="/peace"
                         className="btn btn-primary bg-light btn-sm btn-white"
                         style={{ color: "#84a98c" }}
                       >
@@ -504,7 +504,7 @@ const blog = () => {
                     className="card-img-top p-2"
                     alt="..."
                   />
-                  <div className="card-body pb-4">
+                  <div className="card-body pb-4" style={{height: "200px"}}>
                     <h6 className="card-title">
 چگونه هوش کودک خود را تقویت کنیم؟
                     </h6>
@@ -512,14 +512,14 @@ const blog = () => {
 هوش کودکان موضوعی مهم برای والدین و متخصصان است. این مقاله تعریف هوش، عوامل موثر بر آن، روش‌های تقویت و معرفی ابزاری کاربردی برای سنجش هوش کودکان را بررسی می‌کند
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/3" className="btn btn-primary btn-sm">
+                      <Link href="/child" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -541,14 +541,14 @@ const blog = () => {
                       هوش یک ویژگی متغیر است که با سن تغییر می‌کند، اما برخلاف تصور رایج، با فعالیت‌های ذهنی می‌توان آن را در بزرگسالی و سالمندی تقویت کرد. این مقاله سن و تمرین ذهنی در حفظ و بهبود هوش می‌پردازد.
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/4" className="btn btn-primary btn-sm">
+                      <Link href="/brain" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -570,14 +570,14 @@ const blog = () => {
                       از گذشته تاکنون بحث‌های زیادی درباره تفاوت هوش زنان و مردان مطرح شده است، اما علم چه نظری دارد؟ در این مقاله با زبانی ساده، تفاوت‌های واقعی و یافته‌های علمی در این زمینه را بررسی می‌کنیم.
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/5" className="btn btn-primary btn-sm">
+                      <Link href="/difference" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -595,18 +595,18 @@ const blog = () => {
                   className="card card-p bg-card shadow d-flex flex-row-reverse p-0"
                   style={{ height: "180px", backgroundColor: "#84a98c" }}
                 >
-                  {/* متن و دکمه سمت چپ */}
+ 
                   <div className="p-3 d-flex flex-column justify-content-between card-white w-100 text-end">
                     <div>
                       <h6 className="card-title mb-2">
-راه پیدا کردن علاقه‌ات در دنیای شغل‌ها
+راه پیدا کردن علاقه‌ خود در دنیای شغل‌ها
                       </h6>
                       <p className="card-text small text-muted txt">
                         شناخت علاقه شغلی، کلید موفقیت و انگیزه در کار است. این مقاله روش‌هایی برای پیدا کردن علاقه واقعی‌تان و گام برداشتن در مسیر حرفه‌ای مناسب را معرفی می‌کند.
                       </p>
                     </div>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="card-i"
                         style={{ fontSize: "0.9rem" }}
@@ -614,7 +614,7 @@ const blog = () => {
                         <i className="card-i bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
                       <Link
-                        href="/6"
+                        href="/interest"
                         className="btn btn-primary bg-light btn-sm btn-white"
                         style={{ color: "#84a98c" }}
                       >
@@ -630,7 +630,7 @@ const blog = () => {
                   className="card card-p shadow d-flex flex-row-reverse p-0"
                   style={{ height: "180px" }}
                 >
-                  {/* متن و دکمه سمت چپ */}
+ 
                   <div className="p-3 d-flex flex-column has-image justify-content-between w-100 text-end">
                     <div>
                       <h6 className="card-title mb-2">
@@ -642,7 +642,7 @@ const blog = () => {
                     </div>
 
                     <div className="d-flex justify-content-between align-items-center flex-wrap">
-                      {/* زمان خواندن */}
+ 
                       <span
                         className="d-flex align-items-center text-muted"
                         style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
@@ -650,9 +650,9 @@ const blog = () => {
                         <i className="bi bi-clock me-1 mt-1 ps-1"></i>۴ دقیقه
                       </span>
 
-                      {/* دکمه مشاهده مقاله */}
+ 
                       <Link
-                        href="/7"
+                        href="/emotion"
                         className="btn btn-primary btn-sm text-nowrap"
                         style={{ whiteSpace: "nowrap" }}
                       >
@@ -661,7 +661,7 @@ const blog = () => {
                     </div>
                   </div>
 
-                  {/* عکس سمت راست */}
+ 
                   <div
                     className="d-flex align-items-center pe-2"
                     style={{ width: "200px", justifyContent: "center" }}
@@ -681,7 +681,7 @@ const blog = () => {
               </div>
             </div>
 
-            <div
+            {/* <div
               className="row"
               style={{ paddingRight: "1rem", paddingLeft: "1rem" }}
             >
@@ -700,14 +700,14 @@ const blog = () => {
 تعهد سازمانی نشان‌دهنده علاقه و وفاداری کارکنان به سازمان است که نقش مهمی در انگیزه و موفقیت آن‌ها دارد. این مقاله به زبانی ساده مفهوم تعهد سازمانی و اهمیت آن را بررسی می‌کند.
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+                      آیکون ساعت (Bootstrap Icons)
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/3" className="btn btn-primary btn-sm">
+                      <Link href="/organization" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -726,17 +726,17 @@ const blog = () => {
 از به تعویق انداختن کارها تا انجام به موقع
                     </h6>
                     <p className="card-text txt">
-اهمال کاری یعنی به تعویق انداختن کارها که بهره‌وری را کم و استرس را زیاد می‌کند. این مقاله علل اهمال‌کاری، راهکارهای مقابله با آن و معرفی ابزاری برای سنجش این رفتار را بررسی می‌کند.
+اهمال کاری یعنی به تعویق انداختن کارها که بهره‌وری را کم و استرس را زیاد می‌کند. این مقاله علل اهمال‌کاری، راهکارهای مقابله با آن و معرفی ابزاری برای سنجش ...
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/4" className="btn btn-primary btn-sm">
+                      <Link href="/neglect" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -755,51 +755,43 @@ const blog = () => {
 امید: نیروی محرکه‌ای برای زندگی بهتر و پرانرژی تر
                     </h6>
                     <p className="card-text txt">
-                      اختلال نقص توجه/ بیش‌فعالی (ADHD) یک اختلال عصبی رشدی است
-                      که با الگوهای مداوم بی‌توجهی، بیش‌فعالی و تکانش‌گری مشخص
-                      می‌شود. این بیماری بر عملکرد روزانه و کیفیت زندگی کودکان و
-                      بزرگسالان تأثیر می‌گذارد.
+امید به زندگی یعنی باور به آینده‌ای بهتر، حتی در سخت‌ترین شرایط. این نگرش مثبت، نیرویی برای ادامه مسیر، مقابله با چالش‌ها و بهبود سلامت روان و جسم است.
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/5" className="btn btn-primary btn-sm">
+                      <Link href="/hope" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
 
-            <div className="row g-0 bottom m-0">
+            {/* <div className="row g-0 bottom m-0">
               <div className="col-md-9 mb-2">
                 <div
                   className="card card-p shadow d-flex flex-row-reverse p-0"
                   style={{ height: "180px" }}
                 >
-                  {/* متن و دکمه سمت چپ */}
+ 
                   <div className="p-3 d-flex flex-column has-image justify-content-between w-100 text-end">
                     <div>
                       <h6 className="card-title mb-2">
-                        سبک‌های فرزندپروری و نقش آن‌ها در شکل‌گیری شخصیت و رفتار
-                        کودک
-                      </h6>
+تاثیرات هوش مصنوعی بر زندگی انسان                      </h6>
                       <p className="card-text small text-muted txt">
-                        محققان اظهار کرده‌اند که بین سبک‌های فرزندپروری و
-                        تأثیراتی که این سبک‌ها بر کودکان می‌گذارد، پیوندهایی
-                        وجود دارد. و همچنین معتقدند که بر رفتار آنها در بزرگسالی
-                        نیز تاثیر می‌گذارد.
+هوش مصنوعی فقط یک فناوری نیست؛ تأثیر آن بر ذهن، احساسات و رفتار انسان‌ عمیق‌تر از آن چیزی است که تصور می‌کنیم. این مقاله به بررسی اثرات روانشناختی AI بر زندگی ما می‌پردازد.
                       </p>
                     </div>
 
                     <div className="d-flex justify-content-between align-items-center flex-wrap">
-                      {/* زمان خواندن */}
+ 
                       <span
                         className="d-flex align-items-center text-muted"
                         style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
@@ -807,9 +799,9 @@ const blog = () => {
                         <i className="bi bi-clock me-1 mt-1 ps-1"></i>۴ دقیقه
                       </span>
 
-                      {/* دکمه مشاهده مقاله */}
+ 
                       <Link
-                        href="/parentTitle"
+                        href="/ai"
                         className="btn btn-primary btn-sm text-nowrap"
                         style={{ whiteSpace: "nowrap" }}
                       >
@@ -818,7 +810,7 @@ const blog = () => {
                     </div>
                   </div>
 
-                  {/* عکس سمت راست */}
+ 
                   <div
                     className="d-flex align-items-center pe-2"
                     style={{ width: "200px", justifyContent: "center" }}
@@ -841,19 +833,18 @@ const blog = () => {
                   className="card card-p shadow bg-card d-flex flex-row-reverse p-0"
                   style={{ height: "180px", backgroundColor: "#84a98c" }}
                 >
-                  {/* متن و دکمه سمت چپ */}
+ 
                   <div className="p-3 d-flex flex-column justify-content-between card-white w-100 text-end">
                     <div>
                       <h6 className="card-title mb-2">
-                        روان‌شناسی عشق؛ چرا عاشق می‌شویم و چگونه عاشق می‌مانیم؟
+از دل تنهایی تا آغوش ارتباط؛ سفر به‌سوی حال بهتر
                       </h6>
                       <p className="card-text small text-muted txt">
-                        عشق فراتر از احساسات رمانتیک است؛ یک نیروی پیچیده
-                        روان‌شناختی که عمیقاً بر روح و روان فرد تاثیر می‌گذارد.
+احساس تنهایی تجربه‌ای رایج اما گذراست. این مقاله با ارائه راهکارهای کاربردی، به شما کمک می‌کند تا ...
                       </p>
                     </div>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="card-i"
                         style={{ fontSize: "0.9rem" }}
@@ -861,7 +852,7 @@ const blog = () => {
                         <i className="card-i bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
                       <Link
-                        href="/2"
+                        href="/loneliness"
                         className="btn btn-primary bg-light btn-sm btn-white"
                         style={{ color: "#84a98c" }}
                       >
@@ -871,9 +862,9 @@ const blog = () => {
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
 
-            <div
+            {/* <div
               className="row"
               style={{ paddingRight: "1rem", paddingLeft: "1rem" }}
             >
@@ -886,23 +877,20 @@ const blog = () => {
                   />
                   <div className="card-body pb-4">
                     <h6 className="card-title">
-                      افسردگی چیست؟ علائم، نحوه تشخیص و روش‌های موثر درمان
+آیا فقط ریاضی‌دان‌ها باهوش‌اند؟ نگاهی به انواع هوش!
                     </h6>
                     <p className="card-text txt">
-                      اختلال افسردگی اساسی یک اختلال روانی شایع و جدی است که بر
-                      احساس، تفکر، عمل و درک شما از جهان تأثیر منفی می‌گذارد.
-                      طبق یک نظرسنجی جهاني در سال 2023، تقریباً از هر ده
-                      بزرگسال، سه نفر (29٪) و ...
+هوش تنها به یک مهارت محدود نیست؛ هر کسی می‌تواند در زمینه‌ای خاص باهوش باشد. شناخت انواع هوش، راهی برای کشف ...
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/3" className="btn btn-primary btn-sm">
+                      <Link href="/8" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -916,25 +904,22 @@ const blog = () => {
                     className="card-img-top p-2"
                     alt="..."
                   />
-                  <div className="card-body pb-4">
+                  <div className="card-body pb-4" style={{height:"180px"}}>
                     <h6 className="card-title">
-                      چگونه در زندگی روزمره احساس شادی و رضایت بیشتری کنیم؟
+اضطراب چیست؟ علائم، دلایل و موثرترین روش‌های درمان
                     </h6>
                     <p className="card-text txt">
-                      آیا تا به حال از خود پرسیده‌اید که چرا بعضی از افراد
-                      به‌طور مداوم احساس رضایت و شادی می‌کنند در حالی که دیگران
-                      به‌دنبال خوشبختی می‌گردند؟ پاسخ به این پرسش ممکن است در
-                      عمق نیازهای اساسی انسانی نهفته باشد.
+اضطراب حالتی روانی است که از نگرانی تا ترس شدید را دربر می‌گیرد. در این مقاله، با علل و راه‌های درمان آن آشنا می‌شوید.
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/4" className="btn btn-primary btn-sm">
+                      <Link href="/anxiety" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -950,33 +935,124 @@ const blog = () => {
                   />
                   <div className="card-body pb-4">
                     <h6 className="card-title">
-                      ADHD در کودکان: علائم، تشخیص و بهترین روش‌های درمان
+چطوری از کارت لذت ببری؟ رازهای رضایت شغلی ساده و واقعی
                     </h6>
                     <p className="card-text txt">
-                      اختلال نقص توجه/ بیش‌فعالی (ADHD) یک اختلال عصبی رشدی است
-                      که با الگوهای مداوم بی‌توجهی، بیش‌فعالی و تکانش‌گری مشخص
-                      می‌شود. این بیماری بر عملکرد روزانه و کیفیت زندگی کودکان و
-                      بزرگسالان تأثیر می‌گذارد.
+رضایت شغلی فراتر از محل کار است؛ وقتی از کارت راضی باشی، زندگی شخصی‌ات هم بهتر می‌شود. در این مقاله ...
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
-                      {/* آیکون ساعت (Bootstrap Icons) */}
+ 
                       <span
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/5" className="btn btn-primary btn-sm">
+                      <Link href="/satisfaction" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
+{/* 
+            <div
+              className="row"
+              style={{ paddingRight: "1rem", paddingLeft: "1rem" }}
+            >
+              <div className="col-md-3 mb-4 g-0">
+                <div
+                  className="card card-p bg-card shadow d-flex flex-row-reverse p-0"
+                  style={{ height: "180px", backgroundColor: "#84a98c" }}
+                >
+ 
+                  <div className="p-3 d-flex flex-column justify-content-between card-white w-100 text-end">
+                    <div>
+                      <h6 className="card-title mb-2">
+چگونه عزت نفس خود را بسازیم و حفظ کنیم؟
+                      </h6>
+                      <p className="card-text small text-muted txt">
+عزت نفس یعنی احساس ارزشمندی که تأثیر مستقیم روی موفقیت، سلامت روان و روابط ما دارد.
+                      </p>
+                    </div>
+                    <div className="d-flex justify-content-between align-items-center">
+ 
+                      <span
+                        className="card-i"
+                        style={{ fontSize: "0.9rem" }}
+                      >
+                        <i className="card-i bi bi-clock pt-1"></i> ۴ دقیقه
+                      </span>
+                      <Link
+                        href="/selfEsteem"
+                        className="btn btn-primary bg-light btn-sm btn-white"
+                        style={{ color: "#84a98c" }}
+                      >
+                        مشاهده مقاله
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="col-md-9 mb-4 g-0">
+                <div
+                  className="card card-p shadow d-flex flex-row-reverse p-0"
+                  style={{ height: "180px" }}
+                >
+ 
+                  <div className="p-3 d-flex flex-column has-image justify-content-between w-100 text-end">
+                    <div>
+                      <h6 className="card-title mb-2">
+راز آرامش درون: معنویت و تاثیر شگفت‌انگیز آن بر سلامت روان
+                      </h6>
+                      <p className="card-text small text-muted txt">
+معنویت یعنی ارتباط عمیق با درون و پیرامون برای یافتن معنا و هدفی فراتر از خود که زندگی را معنادار و متعادل می‌کند.
+                      </p>
+                    </div>
+
+                    <div className="d-flex justify-content-between align-items-center flex-wrap">
+ 
+                      <span
+                        className="d-flex align-items-center text-muted"
+                        style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
+                      >
+                        <i className="bi bi-clock me-1 mt-1 ps-1"></i>۴ دقیقه
+                      </span>
+
+ 
+                      <Link
+                        href="/spirituality"
+                        className="btn btn-primary btn-sm text-nowrap"
+                        style={{ whiteSpace: "nowrap" }}
+                      >
+                        مشاهده مقاله
+                      </Link>
+                    </div>
+                  </div>
+
+ 
+                  <div
+                    className="d-flex align-items-center pe-2"
+                    style={{ width: "200px", justifyContent: "center" }}
+                  >
+                    <img
+                      src="/assets/Images/0006.jpeg"
+                      alt="..."
+                      style={{
+                        width: "150px",
+                        height: "90%",
+                        objectFit: "cover",
+                        borderRadius: "10px",
+                      }}
+                    />
+                  </div>
+                </div>
+              </div>
+            </div> */}
 
             
-
           </div>
         </div>
       </div>

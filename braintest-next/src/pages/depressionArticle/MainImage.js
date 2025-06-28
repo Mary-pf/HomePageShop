@@ -4,15 +4,14 @@ function MainImage() {
   return (
     <>
       <div className="position-relative">
-        <img
-          src="/assets/Images/journal6.jpeg"
-          alt="..."
-          className="img-fluid"
+        <div
           style={{
+            width: "100%",
             maxHeight: "30rem",
-            // opacity: 0.8,
+            height: "30rem",
+            backgroundColor: "#f5f1e9", // رنگ کرم روشن
             display: "block",
-            marginLeft: "auto",
+            marginRight: "auto",
           }}
         />
 

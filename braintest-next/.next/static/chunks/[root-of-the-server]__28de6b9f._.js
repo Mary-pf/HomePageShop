@@ -1405,7 +1405,7 @@ const initialExams = [
         image: "/assets/dash/1.png",
         comingSoon: true,
         category: "مدرسه",
-        desc: ""
+        desc: "«مسیر شناخت آینده ساز» به دانش‌آموزان دهم تا دوازدهم کمک می‌کند استعداد و علایق‌شان را بشناسند و انتخاب رشته‌ای آگاهانه و هدفمند داشته باشند."
     },
     {
         id: 9,
@@ -1415,7 +1415,7 @@ const initialExams = [
         image: "/assets/dash/a7.png",
         comingSoon: true,
         category: "خانواده",
-        desc: ""
+        desc: "پکیج «آینده خانواده» به بهبود روابط و افزایش تفاهم و صمیمیت در خانواده‌ها کمک می‌کند."
     },
     {
         id: 10,
@@ -1425,7 +1425,7 @@ const initialExams = [
         image: "/assets/dash/part-7.jpeg",
         comingSoon: true,
         category: "خانواده",
-        desc: ""
+        desc: "پکیج «شروع آگاهانه» به زوج‌ها کمک می‌کند با آمادگی کامل جسمی و روانی وارد فرزندآوری شوند، نگرانی‌ها را برطرف کنند و آینده‌ای سالم‌تر برای خانواده بسازند."
     },
     {
         id: 11,
@@ -1435,7 +1435,7 @@ const initialExams = [
         image: "/assets/dash/part-3.jpeg",
         comingSoon: true,
         category: "مدرسه",
-        desc: ""
+        desc: "پکیج «مسیر طلایی کنکور» به دانش‌آموزان کنکوری کمک می‌کند با تحلیل استعدادها و علایق، رشته مناسب را انتخاب کنند و با اطمینان مسیر موفقیت تحصیلی و شغلی خود را بسازند."
     },
     {
         id: 12,
@@ -1445,7 +1445,7 @@ const initialExams = [
         image: "/assets/dash/EPT.png",
         comingSoon: true,
         category: "بزرگسال",
-        desc: ""
+        desc: "پکیج «ستاره‌های سازمان» به سازمان‌ها کمک می‌کند بهترین نیروها را با ارزیابی علمی انتخاب و جذب کنند. مناسب مدیران منابع انسانی است."
     },
     {
         id: 13,
@@ -1455,7 +1455,7 @@ const initialExams = [
         image: "/assets/dash/WhatsApp Image 2025-05-31 at 5.17.42 PM.jpeg",
         comingSoon: true,
         category: "بزرگسال",
-        desc: ""
+        desc: "پکیج «همسفر زندگی» راهنمای پیش از ازدواج برای ساختن رابطه‌ای مستحکم و آگاهانه است که مهارت‌های ارتباطی و سازگاری را به زوج‌ها می‌آموزد."
     },
     {
         id: 14,
@@ -1465,7 +1465,7 @@ const initialExams = [
         image: "/assets/dash/part-4.jpeg",
         comingSoon: true,
         category: "خانواده",
-        desc: ""
+        desc: "پکیج «سفر به دنیای والدین» به کودکان کمک می‌کند والدین‌شان را بهتر بفهمند و ارتباط بهتری با آنها داشته باشند."
     },
     {
         id: 15,
@@ -1475,7 +1475,7 @@ const initialExams = [
         image: "/assets/dash/part-2.jpeg",
         comingSoon: true,
         category: "بزرگسال",
-        desc: ""
+        desc: "پکیج «سفر به دنیای عشق» به شما کمک می‌کند روابط عاشقانه‌تان را بهتر بفهمید، مهارت‌های ارتباطی را یاد بگیرید و با افزایش تفاهم و اعتماد، رابطه‌ای پایدار و پرمحبت بسازید."
     }
 ];
 const toPersianDigits = (num)=>num.toString().replace(/\d/g, (d)=>"۰۱۲۳۴۵۶۷۸۹"[d]);

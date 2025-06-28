@@ -24,7 +24,7 @@ const Footer = () => {
                 </h6>
                 <ul className="text-light">
                   <li>
-                    <Link className="footer-link no-underline" href="#" passHref>
+                    <Link className="footer-link no-underline" href="/rules" passHref>
                       قوانین و مقررات
                     </Link>
                   </li>

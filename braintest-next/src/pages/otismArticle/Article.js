@@ -85,7 +85,7 @@ function Article() {
           ))}
         </div>
          <div className="d-flex justify-content-between align-items-center px-3 text-center mt-3">
-          <p>تاریخ انتشار : ... </p>
+            
             <a
               href="https://www.braintest.ir"
               className="site-link  text-decoration-none"

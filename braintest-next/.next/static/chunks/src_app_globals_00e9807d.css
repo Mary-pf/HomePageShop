@@ -856,6 +856,10 @@ body.dark .number {
   text-align: center;
 }
 
+.bg-light {
+  background-color: #f8f9fa !important;
+}
+
 @media (width <= 768px) {
   .has-image p {
     display: none;
@@ -1049,6 +1053,7 @@ body.dark .dropdown-item:hover {
 
 .txt {
   text-align: start !important;
+  font-size: 14.6px !important;
 }
 
 .no-underline {
@@ -1146,7 +1151,16 @@ body.dark .btn-login button {
   background-color: #f0f8ff;
 }
 
-body.dark .navbar-bottom, body.dark .nav-link {
+body.dark .navbar-bottom {
+  background-color: var(--clr-primary) !important;
+  color: var(--clr-white) !important;
+}
+
+body.dark .navBot {
+  background: linear-gradient(90deg, "#fff", "#333");
+}
+
+body.dark .nav-link {
   color: var(--clr-white) !important;
 }
 
@@ -1693,10 +1707,6 @@ nav ul li a:hover {
   }
 }
 
-body.dark .navbar-bottom {
-  background: linear-gradient(ellipse at top, #844092, #4d4d4f) !important;
-}
-
 .cube-wrapper {
   perspective: 600px;
   justify-content: center;
@@ -1809,6 +1819,66 @@ body.dark .navbar-bottom {
   will-change: transform !important;
   animation: 1.5s ease-in-out infinite swing !important;
   display: inline-block !important;
+}
+
+.bg-color {
+  background-color: #f6efec !important;
+}
+
+.text1 {
+  text-shadow: 0 10px 6px #0006;
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+  font-size: 1.4rem;
+}
+
+.list-group {
+  background-color: none;
+}
+
+.list-group-item {
+  background: none !important;
+}
+
+.border-custom {
+  border-color: var(--clr-primary-3) !important;
+}
+
+.bg-custom {
+  background-color: var(--clr-primary-5) !important;
+}
+
+body.dark .bg-custom {
+  background-color: #50677a;
+}
+
+.flip-card {
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform .6s;
+  position: relative;
+}
+
+.flip-card.flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  backface-visibility: hidden;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
 }
 
 

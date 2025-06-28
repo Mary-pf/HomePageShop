@@ -10,8 +10,8 @@
     --clr-grey-2: #617d98;
     --clr-grey-3: rgb(241, 245, 248);
     --clr-white: #fff;
-    /* --ff-primary: "vazir", sans-serif; */
-    --ff-primary: "iransans", sans-serif;
+    --ff-primary: "vazir", sans-serif;
+    /* --ff-primary: "iransans", sans-serif; */
     --transition: all 0.3s linear;
     --radius: 0.5rem;
     --light-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);

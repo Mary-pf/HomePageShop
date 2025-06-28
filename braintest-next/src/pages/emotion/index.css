@@ -1,0 +1,39 @@
+body {
+  /* font-family: 'Tahoma', sans-serif; */
+  /* background-color: #f4f4f4; */
+  direction: rtl;
+  text-align: right;
+}
+.magazine-container {
+  max-width: 900px;
+  margin: auto;
+  /* background: white; */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+body.dark .magazine-container{
+  background-color: #333 !important;
+}
+
+body.dark .bg-light{
+  background-color: #333 !important;
+}
+
+.typewriter {
+  overflow: hidden; 
+  border-left: .15em solid black;
+  white-space: nowrap;
+  margin: 0 auto;
+  letter-spacing: .05em;
+  animation: typing 4s steps(40, end), blink-caret .75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: black; }
+}

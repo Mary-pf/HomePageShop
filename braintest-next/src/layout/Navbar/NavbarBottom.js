@@ -1,6 +1,7 @@
 
 import { useEffect } from "react";
 import 'bootstrap/dist/js/bootstrap.bundle.min.js';
+import Link from "next/link";
 
 const NavbarBottom = () => {
   useEffect(() => {
@@ -26,12 +27,12 @@ const NavbarBottom = () => {
         <div className="collapse navbar-collapse" id="navbarSupportedContent">
           <ul className="navbar-nav mx-auto mb-2 mb-lg-0 justify-content-center">
             <li className="nav-item">
-              <a className="nav-link pe-5" href="#">
+              <Link className="nav-link pe-5" href="#">
                 خانه
-              </a>
+              </Link>
             </li>
             <li className="nav-item dropdown pe-4">
-              <a
+              <Link
                 className="nav-link dropdown-toggle"
                 href="#"
                 role="button"
@@ -39,81 +40,81 @@ const NavbarBottom = () => {
                 aria-expanded="false"
               >
                 دسته‌بندی‌ها
-              </a>
+              </Link>
               <ul className="dropdown-menu">
                 <li>
-                  <a className="dropdown-item" href="#">
+                  <Link className="dropdown-item" href="#">
                     <i className="bi bi-book"></i> مدرسه
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a className="dropdown-item" href="#">
+                  <Link className="dropdown-item" href="#">
                     <i className="bi bi-hospital"></i> کلینیک روانشناسی
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a className="dropdown-item" href="#">
+                  <Link className="dropdown-item" href="#">
                     <i className="fas fa-user-md"></i> روانشناس
-                  </a>
+                  </Link>
                 </li>
 
                 <li>
-                  <a className="dropdown-item" href="#">
+                  <Link className="dropdown-item" href="#">
                     <i className="bi bi-activity"></i> روانپزشک
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a className="dropdown-item" href="#">
+                  <Link className="dropdown-item" href="#">
                     <i className="bi bi-search"></i> پژوهشگر
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a className="dropdown-item" href="#">
+                  <Link className="dropdown-item" href="#">
                     <i className="bi bi-people"></i> پدر و مادر
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a className="dropdown-item" href="#">
+                  <Link className="dropdown-item" href="#">
                     <i className="bi bi-person-check"></i> آزمون‌دهنده
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a className="dropdown-item" href="#">
+                  <Link className="dropdown-item" href="#">
                     <i className="bi bi-graph-up-arrow"></i> پایگاه سنجش
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </li>
             <li className="nav-item pe-4">
-              <a className="nav-link" href="#">
+              <Link className="nav-link" href="/CognitiveMap">
                 نقشه شناخت
-              </a>
+              </Link>
             </li>
             <li className="nav-item pe-4">
-              <a className="nav-link" href="#">
+              <Link className="nav-link" href="/Vip">
                 اشتراک VIP
-              </a>
+              </Link>
             </li>
             <li className="nav-item pe-4">
-              <a className="nav-link" href="#">
+              <Link className="nav-link" href="/Courses">
                 آزمون‌ها
-              </a>
+              </Link>
             </li>
             
             <li className="nav-item pe-4">
-              <a className="nav-link ms-2" href="/blog">
+              <Link className="nav-link ms-2" href="/blog">
                 وبلاگ
-              </a>
+              </Link>
             </li>
             <li className="nav-item pe-4">
-  <a
+  <Link
     className="nav-link ms-2 d-flex align-items-center gap-1"
     href="#"
     style={{ pointerEvents: "none", cursor: "default", color: "#6c757d" }}
   >
     همکاری با ما
     <span className="badge bg-warning text-dark">بزودی</span>
-  </a>
+  </Link>
 </li>
 
           </ul>
