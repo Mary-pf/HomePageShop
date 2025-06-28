@@ -1262,7 +1262,7 @@ const blog = ()=>{
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                             className: "card-text txt",
-                                                            children: "اضطراب مرگ یا «تاناتوفوبیا» از رایج‌ترین ترس‌هایی است که می‌تواند زندگی ذهنی ما را تحت‌تأثیر قرار دهد. این اضطراب در هر سنی ظاهر می‌شود و اگر کنترل نشود، سلامت روان و کیفیت زندگی را کاهش می‌دهد. در این مقاله ..."
+                                                            children: "اضطراب مرگ یا «تاناتوفوبیا» از رایج‌ترین ترس‌هایی است که می‌تواند زندگی ذهنی ما را تحت‌تأثیر قرار دهد. این اضطراب در هر سنی ظاهر می‌شود و ..."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
                                                             lineNumber: 327,
@@ -1438,7 +1438,7 @@ const blog = ()=>{
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                             className: "card-text txt",
-                                                            children: "اختلال نقص توجه/ بیش‌فعالی (ADHD) یک اختلال عصبی رشدی است که با الگوهای مداوم بی‌توجهی، بیش‌فعالی و تکانش‌گری مشخص می‌شود. این بیماری بر عملکرد روزانه و کیفیت زندگی کودکان و بزرگسالان تأثیر می‌گذارد."
+                                                            children: "موفقیت در کارآفرینی تا حد زیادی به ویژگی‌های شخصیتی بستگی دارد. این مقاله با نگاهی روانشناسانه، به بررسی این ویژگی‌ها و معرفی آزمون شخصیت کارآفرین EPT به عنوان ابزار سنجش می‌پردازد."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
                                                             lineNumber: 385,
@@ -1457,14 +1457,14 @@ const blog = ()=>{
                                                                             className: "bi bi-clock pt-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/blog.js",
-                                                                            lineNumber: 397,
+                                                                            lineNumber: 394,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         " ۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 393,
+                                                                    lineNumber: 390,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1473,13 +1473,13 @@ const blog = ()=>{
                                                                     children: "مشاهده مقاله"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 399,
+                                                                    lineNumber: 396,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 391,
+                                                            lineNumber: 388,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
@@ -1523,24 +1523,24 @@ const blog = ()=>{
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                                                                     className: "card-title mb-2",
-                                                                    children: "سبک‌های فرزندپروری و نقش آن‌ها در شکل‌گیری شخصیت و رفتار کودک"
+                                                                    children: "از حرف تا تفاهم: مسیر رضایت در روابط زناشویی"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 417,
+                                                                    lineNumber: 414,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                     className: "card-text small text-muted txt",
-                                                                    children: "محققان اظهار کرده‌اند که بین سبک‌های فرزندپروری و تأثیراتی که این سبک‌ها بر کودکان می‌گذارد، پیوندهایی وجود دارد. و همچنین معتقدند که بر رفتار آنها در بزرگسالی نیز تاثیر می‌گذارد."
+                                                                    children: "رضایت زناشویی نقش مهمی در سلامت روان، کاهش استرس و بهبود کیفیت زندگی دارد. شناخت عوامل موثر بر این رضایت و راه‌های تقویت آن، می‌تواند به زوج‌ها کک کند رابطه‌ای سالم‌تر و شادتر بسازند."
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 421,
+                                                                    lineNumber: 417,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 416,
+                                                            lineNumber: 413,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1557,14 +1557,14 @@ const blog = ()=>{
                                                                             className: "bi bi-clock me-1 mt-1 ps-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/blog.js",
-                                                                            lineNumber: 435,
+                                                                            lineNumber: 428,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         "۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 431,
+                                                                    lineNumber: 424,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1576,19 +1576,19 @@ const blog = ()=>{
                                                                     children: "مشاهده مقاله"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 439,
+                                                                    lineNumber: 432,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 429,
+                                                            lineNumber: 422,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 415,
+                                                    lineNumber: 412,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1608,23 +1608,23 @@ const blog = ()=>{
                                                         }
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/blog.js",
-                                                        lineNumber: 454,
+                                                        lineNumber: 447,
                                                         columnNumber: 21
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 450,
+                                                    lineNumber: 443,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 410,
+                                            lineNumber: 407,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 409,
+                                        lineNumber: 406,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1642,24 +1642,24 @@ const blog = ()=>{
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h6", {
                                                                 className: "card-title mb-2",
-                                                                children: "روان‌شناسی عشق؛ چرا عاشق می‌شویم و چگونه عاشق می‌مانیم؟"
+                                                                children: "فهم و مواجهه با اضطراب ازدواج، راهی به سوی آرامش ذهنی"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/blog.js",
-                                                                lineNumber: 475,
+                                                                lineNumber: 468,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                 className: "card-text small text-muted txt",
-                                                                children: "عشق فراتر از احساسات رمانتیک است؛ یک نیروی پیچیده روان‌شناختی که عمیقاً بر روح و روان فرد تاثیر می‌گذارد."
+                                                                children: "ازدواج تصمیم بزرگی است که اعلب با ترس و نگرانی همراه است. این مقاله به بررسی ترس‌های رایج بیش از ازدواج و راهکارهای موثر برای مدیریت آن‌ها می‌پردازد تا تصمیمی آگاهانه و مطمئن ‌تر گرفته شود."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/blog.js",
-                                                                lineNumber: 478,
+                                                                lineNumber: 471,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/blog.js",
-                                                        lineNumber: 474,
+                                                        lineNumber: 467,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1675,14 +1675,14 @@ const blog = ()=>{
                                                                         className: "card-i bi bi-clock pt-1"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/blog.js",
-                                                                        lineNumber: 489,
+                                                                        lineNumber: 481,
                                                                         columnNumber: 25
                                                                     }, this),
                                                                     " ۴ دقیقه"
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/blog.js",
-                                                                lineNumber: 485,
+                                                                lineNumber: 477,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1694,35 +1694,35 @@ const blog = ()=>{
                                                                 children: "مشاهده مقاله"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/blog.js",
-                                                                lineNumber: 491,
+                                                                lineNumber: 483,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/blog.js",
-                                                        lineNumber: 483,
+                                                        lineNumber: 475,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/blog.js",
-                                                lineNumber: 473,
+                                                lineNumber: 466,
                                                 columnNumber: 19
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 468,
+                                            lineNumber: 461,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 467,
+                                        lineNumber: 460,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/blog.js",
-                                lineNumber: 408,
+                                lineNumber: 405,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1743,7 +1743,7 @@ const blog = ()=>{
                                                     alt: "..."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 510,
+                                                    lineNumber: 502,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1754,7 +1754,7 @@ const blog = ()=>{
                                                             children: "افسردگی چیست؟ علائم، نحوه تشخیص و روش‌های موثر درمان"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 516,
+                                                            lineNumber: 508,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1762,7 +1762,7 @@ const blog = ()=>{
                                                             children: "اختلال افسردگی اساسی یک اختلال روانی شایع و جدی است که بر احساس، تفکر، عمل و درک شما از جهان تأثیر منفی می‌گذارد. طبق یک نظرسنجی جهاني در سال 2023، تقریباً از هر ده بزرگسال، سه نفر (29٪) و ..."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 519,
+                                                            lineNumber: 511,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1778,14 +1778,14 @@ const blog = ()=>{
                                                                             className: "bi bi-clock pt-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/blog.js",
-                                                                            lineNumber: 531,
+                                                                            lineNumber: 523,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         " ۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 527,
+                                                                    lineNumber: 519,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1794,30 +1794,30 @@ const blog = ()=>{
                                                                     children: "مشاهده مقاله"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 533,
+                                                                    lineNumber: 525,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 525,
+                                                            lineNumber: 517,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 515,
+                                                    lineNumber: 507,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 509,
+                                            lineNumber: 501,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 508,
+                                        lineNumber: 500,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1831,7 +1831,7 @@ const blog = ()=>{
                                                     alt: "..."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 542,
+                                                    lineNumber: 534,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1842,7 +1842,7 @@ const blog = ()=>{
                                                             children: "چگونه در زندگی روزمره احساس شادی و رضایت بیشتری کنیم؟"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 548,
+                                                            lineNumber: 540,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1850,7 +1850,7 @@ const blog = ()=>{
                                                             children: "آیا تا به حال از خود پرسیده‌اید که چرا بعضی از افراد به‌طور مداوم احساس رضایت و شادی می‌کنند در حالی که دیگران به‌دنبال خوشبختی می‌گردند؟ پاسخ به این پرسش ممکن است در عمق نیازهای اساسی انسانی نهفته باشد."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 551,
+                                                            lineNumber: 543,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1866,14 +1866,14 @@ const blog = ()=>{
                                                                             className: "bi bi-clock pt-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/blog.js",
-                                                                            lineNumber: 563,
+                                                                            lineNumber: 555,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         " ۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 559,
+                                                                    lineNumber: 551,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1882,30 +1882,30 @@ const blog = ()=>{
                                                                     children: "مشاهده مقاله"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 565,
+                                                                    lineNumber: 557,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 557,
+                                                            lineNumber: 549,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 547,
+                                                    lineNumber: 539,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 541,
+                                            lineNumber: 533,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 540,
+                                        lineNumber: 532,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1919,7 +1919,7 @@ const blog = ()=>{
                                                     alt: "..."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 574,
+                                                    lineNumber: 566,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1930,7 +1930,7 @@ const blog = ()=>{
                                                             children: "ADHD در کودکان: علائم، تشخیص و بهترین روش‌های درمان"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 580,
+                                                            lineNumber: 572,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1938,7 +1938,7 @@ const blog = ()=>{
                                                             children: "اختلال نقص توجه/ بیش‌فعالی (ADHD) یک اختلال عصبی رشدی است که با الگوهای مداوم بی‌توجهی، بیش‌فعالی و تکانش‌گری مشخص می‌شود. این بیماری بر عملکرد روزانه و کیفیت زندگی کودکان و بزرگسالان تأثیر می‌گذارد."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 583,
+                                                            lineNumber: 575,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1954,14 +1954,14 @@ const blog = ()=>{
                                                                             className: "bi bi-clock pt-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/blog.js",
-                                                                            lineNumber: 595,
+                                                                            lineNumber: 587,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         " ۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 591,
+                                                                    lineNumber: 583,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1970,36 +1970,36 @@ const blog = ()=>{
                                                                     children: "مشاهده مقاله"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 597,
+                                                                    lineNumber: 589,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 589,
+                                                            lineNumber: 581,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 579,
+                                                    lineNumber: 571,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 573,
+                                            lineNumber: 565,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 572,
+                                        lineNumber: 564,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/blog.js",
-                                lineNumber: 504,
+                                lineNumber: 496,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2027,7 +2027,7 @@ const blog = ()=>{
                                                                 children: "ضرورت شناسایی اختلالات شخصیت در درمان‌های روانشناختی"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/blog.js",
-                                                                lineNumber: 618,
+                                                                lineNumber: 610,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2035,13 +2035,13 @@ const blog = ()=>{
                                                                 children: "تشخیص به‌موقع اختلالات شخصیت برای جلوگیری از تأثیرات منفی آن‌ها بر زندگی فردی و اجتماعی ضروری است."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/blog.js",
-                                                                lineNumber: 621,
+                                                                lineNumber: 613,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/blog.js",
-                                                        lineNumber: 617,
+                                                        lineNumber: 609,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2057,14 +2057,14 @@ const blog = ()=>{
                                                                         className: "card-i bi bi-clock pt-1"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/blog.js",
-                                                                        lineNumber: 632,
+                                                                        lineNumber: 624,
                                                                         columnNumber: 25
                                                                     }, this),
                                                                     " ۴ دقیقه"
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/blog.js",
-                                                                lineNumber: 628,
+                                                                lineNumber: 620,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -2076,29 +2076,29 @@ const blog = ()=>{
                                                                 children: "مشاهده مقاله"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/blog.js",
-                                                                lineNumber: 634,
+                                                                lineNumber: 626,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/blog.js",
-                                                        lineNumber: 626,
+                                                        lineNumber: 618,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/blog.js",
-                                                lineNumber: 616,
+                                                lineNumber: 608,
                                                 columnNumber: 19
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 611,
+                                            lineNumber: 603,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 610,
+                                        lineNumber: 602,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2119,7 +2119,7 @@ const blog = ()=>{
                                                                     children: "اوتیسم چیست و چگونه درمان می‌شود؟"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 654,
+                                                                    lineNumber: 646,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2127,13 +2127,13 @@ const blog = ()=>{
                                                                     children: "اختلال طیف اوتیسم (ASD) یک اختلال رشد عصبی است که معمولاً در سال‌های اول کودکی تشخیص داده می‌شود و بر نحوه تعامل فرد با دیگران تأثیر می‌گذارد."
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 657,
+                                                                    lineNumber: 649,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 653,
+                                                            lineNumber: 645,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2150,14 +2150,14 @@ const blog = ()=>{
                                                                             className: "bi bi-clock me-1 mt-1 ps-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/blog.js",
-                                                                            lineNumber: 670,
+                                                                            lineNumber: 662,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         "۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 666,
+                                                                    lineNumber: 658,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -2169,19 +2169,19 @@ const blog = ()=>{
                                                                     children: "مشاهده مقاله"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 674,
+                                                                    lineNumber: 666,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 664,
+                                                            lineNumber: 656,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 652,
+                                                    lineNumber: 644,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2201,29 +2201,29 @@ const blog = ()=>{
                                                         }
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/blog.js",
-                                                        lineNumber: 689,
+                                                        lineNumber: 681,
                                                         columnNumber: 21
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 685,
+                                                    lineNumber: 677,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 647,
+                                            lineNumber: 639,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 646,
+                                        lineNumber: 638,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/blog.js",
-                                lineNumber: 606,
+                                lineNumber: 598,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2244,7 +2244,7 @@ const blog = ()=>{
                                                     alt: "..."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 710,
+                                                    lineNumber: 702,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2255,7 +2255,7 @@ const blog = ()=>{
                                                             children: "افسردگی چیست؟ علائم، نحوه تشخیص و روش‌های موثر درمان"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 716,
+                                                            lineNumber: 708,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2263,7 +2263,7 @@ const blog = ()=>{
                                                             children: "اختلال افسردگی اساسی یک اختلال روانی شایع و جدی است که بر احساس، تفکر، عمل و درک شما از جهان تأثیر منفی می‌گذارد. طبق یک نظرسنجی جهاني در سال 2023، تقریباً از هر ده بزرگسال، سه نفر (29٪) و ..."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 719,
+                                                            lineNumber: 711,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2279,14 +2279,14 @@ const blog = ()=>{
                                                                             className: "bi bi-clock pt-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/blog.js",
-                                                                            lineNumber: 731,
+                                                                            lineNumber: 723,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         " ۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 727,
+                                                                    lineNumber: 719,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -2295,30 +2295,30 @@ const blog = ()=>{
                                                                     children: "مشاهده مقاله"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 733,
+                                                                    lineNumber: 725,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 725,
+                                                            lineNumber: 717,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 715,
+                                                    lineNumber: 707,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 709,
+                                            lineNumber: 701,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 708,
+                                        lineNumber: 700,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2332,7 +2332,7 @@ const blog = ()=>{
                                                     alt: "..."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 742,
+                                                    lineNumber: 734,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2343,7 +2343,7 @@ const blog = ()=>{
                                                             children: "چگونه در زندگی روزمره احساس شادی و رضایت بیشتری کنیم؟"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 748,
+                                                            lineNumber: 740,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2351,7 +2351,7 @@ const blog = ()=>{
                                                             children: "آیا تا به حال از خود پرسیده‌اید که چرا بعضی از افراد به‌طور مداوم احساس رضایت و شادی می‌کنند در حالی که دیگران به‌دنبال خوشبختی می‌گردند؟ پاسخ به این پرسش ممکن است در عمق نیازهای اساسی انسانی نهفته باشد."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 751,
+                                                            lineNumber: 743,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2367,14 +2367,14 @@ const blog = ()=>{
                                                                             className: "bi bi-clock pt-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/blog.js",
-                                                                            lineNumber: 763,
+                                                                            lineNumber: 755,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         " ۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 759,
+                                                                    lineNumber: 751,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -2383,30 +2383,30 @@ const blog = ()=>{
                                                                     children: "مشاهده مقاله"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 765,
+                                                                    lineNumber: 757,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 757,
+                                                            lineNumber: 749,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 747,
+                                                    lineNumber: 739,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 741,
+                                            lineNumber: 733,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 740,
+                                        lineNumber: 732,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2420,7 +2420,7 @@ const blog = ()=>{
                                                     alt: "..."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 774,
+                                                    lineNumber: 766,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2431,7 +2431,7 @@ const blog = ()=>{
                                                             children: "ADHD در کودکان: علائم، تشخیص و بهترین روش‌های درمان"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 780,
+                                                            lineNumber: 772,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2439,7 +2439,7 @@ const blog = ()=>{
                                                             children: "اختلال نقص توجه/ بیش‌فعالی (ADHD) یک اختلال عصبی رشدی است که با الگوهای مداوم بی‌توجهی، بیش‌فعالی و تکانش‌گری مشخص می‌شود. این بیماری بر عملکرد روزانه و کیفیت زندگی کودکان و بزرگسالان تأثیر می‌گذارد."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 783,
+                                                            lineNumber: 775,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2455,14 +2455,14 @@ const blog = ()=>{
                                                                             className: "bi bi-clock pt-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/blog.js",
-                                                                            lineNumber: 795,
+                                                                            lineNumber: 787,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         " ۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 791,
+                                                                    lineNumber: 783,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -2471,36 +2471,36 @@ const blog = ()=>{
                                                                     children: "مشاهده مقاله"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 797,
+                                                                    lineNumber: 789,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 789,
+                                                            lineNumber: 781,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 779,
+                                                    lineNumber: 771,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 773,
+                                            lineNumber: 765,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 772,
+                                        lineNumber: 764,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/blog.js",
-                                lineNumber: 704,
+                                lineNumber: 696,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2524,7 +2524,7 @@ const blog = ()=>{
                                                                     children: "سبک‌های فرزندپروری و نقش آن‌ها در شکل‌گیری شخصیت و رفتار کودک"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 815,
+                                                                    lineNumber: 807,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2532,13 +2532,13 @@ const blog = ()=>{
                                                                     children: "محققان اظهار کرده‌اند که بین سبک‌های فرزندپروری و تأثیراتی که این سبک‌ها بر کودکان می‌گذارد، پیوندهایی وجود دارد. و همچنین معتقدند که بر رفتار آنها در بزرگسالی نیز تاثیر می‌گذارد."
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 819,
+                                                                    lineNumber: 811,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 814,
+                                                            lineNumber: 806,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2555,14 +2555,14 @@ const blog = ()=>{
                                                                             className: "bi bi-clock me-1 mt-1 ps-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/blog.js",
-                                                                            lineNumber: 833,
+                                                                            lineNumber: 825,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         "۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 829,
+                                                                    lineNumber: 821,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -2574,19 +2574,19 @@ const blog = ()=>{
                                                                     children: "مشاهده مقاله"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 837,
+                                                                    lineNumber: 829,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 827,
+                                                            lineNumber: 819,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 813,
+                                                    lineNumber: 805,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2606,23 +2606,23 @@ const blog = ()=>{
                                                         }
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/blog.js",
-                                                        lineNumber: 852,
+                                                        lineNumber: 844,
                                                         columnNumber: 21
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 848,
+                                                    lineNumber: 840,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 808,
+                                            lineNumber: 800,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 807,
+                                        lineNumber: 799,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2643,7 +2643,7 @@ const blog = ()=>{
                                                                 children: "روان‌شناسی عشق؛ چرا عاشق می‌شویم و چگونه عاشق می‌مانیم؟"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/blog.js",
-                                                                lineNumber: 873,
+                                                                lineNumber: 865,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2651,13 +2651,13 @@ const blog = ()=>{
                                                                 children: "عشق فراتر از احساسات رمانتیک است؛ یک نیروی پیچیده روان‌شناختی که عمیقاً بر روح و روان فرد تاثیر می‌گذارد."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/blog.js",
-                                                                lineNumber: 876,
+                                                                lineNumber: 868,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/blog.js",
-                                                        lineNumber: 872,
+                                                        lineNumber: 864,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2673,14 +2673,14 @@ const blog = ()=>{
                                                                         className: "card-i bi bi-clock pt-1"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/blog.js",
-                                                                        lineNumber: 887,
+                                                                        lineNumber: 879,
                                                                         columnNumber: 25
                                                                     }, this),
                                                                     " ۴ دقیقه"
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/pages/blog.js",
-                                                                lineNumber: 883,
+                                                                lineNumber: 875,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -2692,35 +2692,35 @@ const blog = ()=>{
                                                                 children: "مشاهده مقاله"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/blog.js",
-                                                                lineNumber: 889,
+                                                                lineNumber: 881,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/pages/blog.js",
-                                                        lineNumber: 881,
+                                                        lineNumber: 873,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/pages/blog.js",
-                                                lineNumber: 871,
+                                                lineNumber: 863,
                                                 columnNumber: 19
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 866,
+                                            lineNumber: 858,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 865,
+                                        lineNumber: 857,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/blog.js",
-                                lineNumber: 806,
+                                lineNumber: 798,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2741,7 +2741,7 @@ const blog = ()=>{
                                                     alt: "..."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 908,
+                                                    lineNumber: 900,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2752,7 +2752,7 @@ const blog = ()=>{
                                                             children: "افسردگی چیست؟ علائم، نحوه تشخیص و روش‌های موثر درمان"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 914,
+                                                            lineNumber: 906,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2760,7 +2760,7 @@ const blog = ()=>{
                                                             children: "اختلال افسردگی اساسی یک اختلال روانی شایع و جدی است که بر احساس، تفکر، عمل و درک شما از جهان تأثیر منفی می‌گذارد. طبق یک نظرسنجی جهاني در سال 2023، تقریباً از هر ده بزرگسال، سه نفر (29٪) و ..."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 917,
+                                                            lineNumber: 909,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2776,14 +2776,14 @@ const blog = ()=>{
                                                                             className: "bi bi-clock pt-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/blog.js",
-                                                                            lineNumber: 929,
+                                                                            lineNumber: 921,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         " ۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 925,
+                                                                    lineNumber: 917,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -2792,30 +2792,30 @@ const blog = ()=>{
                                                                     children: "مشاهده مقاله"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 931,
+                                                                    lineNumber: 923,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 923,
+                                                            lineNumber: 915,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 913,
+                                                    lineNumber: 905,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 907,
+                                            lineNumber: 899,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 906,
+                                        lineNumber: 898,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2829,7 +2829,7 @@ const blog = ()=>{
                                                     alt: "..."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 940,
+                                                    lineNumber: 932,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2840,7 +2840,7 @@ const blog = ()=>{
                                                             children: "چگونه در زندگی روزمره احساس شادی و رضایت بیشتری کنیم؟"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 946,
+                                                            lineNumber: 938,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2848,7 +2848,7 @@ const blog = ()=>{
                                                             children: "آیا تا به حال از خود پرسیده‌اید که چرا بعضی از افراد به‌طور مداوم احساس رضایت و شادی می‌کنند در حالی که دیگران به‌دنبال خوشبختی می‌گردند؟ پاسخ به این پرسش ممکن است در عمق نیازهای اساسی انسانی نهفته باشد."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 949,
+                                                            lineNumber: 941,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2864,14 +2864,14 @@ const blog = ()=>{
                                                                             className: "bi bi-clock pt-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/blog.js",
-                                                                            lineNumber: 961,
+                                                                            lineNumber: 953,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         " ۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 957,
+                                                                    lineNumber: 949,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -2880,30 +2880,30 @@ const blog = ()=>{
                                                                     children: "مشاهده مقاله"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 963,
+                                                                    lineNumber: 955,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 955,
+                                                            lineNumber: 947,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 945,
+                                                    lineNumber: 937,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 939,
+                                            lineNumber: 931,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 938,
+                                        lineNumber: 930,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2917,7 +2917,7 @@ const blog = ()=>{
                                                     alt: "..."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 972,
+                                                    lineNumber: 964,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2928,7 +2928,7 @@ const blog = ()=>{
                                                             children: "ADHD در کودکان: علائم، تشخیص و بهترین روش‌های درمان"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 978,
+                                                            lineNumber: 970,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2936,7 +2936,7 @@ const blog = ()=>{
                                                             children: "اختلال نقص توجه/ بیش‌فعالی (ADHD) یک اختلال عصبی رشدی است که با الگوهای مداوم بی‌توجهی، بیش‌فعالی و تکانش‌گری مشخص می‌شود. این بیماری بر عملکرد روزانه و کیفیت زندگی کودکان و بزرگسالان تأثیر می‌گذارد."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 981,
+                                                            lineNumber: 973,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2952,14 +2952,14 @@ const blog = ()=>{
                                                                             className: "bi bi-clock pt-1"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/pages/blog.js",
-                                                                            lineNumber: 993,
+                                                                            lineNumber: 985,
                                                                             columnNumber: 25
                                                                         }, this),
                                                                         " ۴ دقیقه"
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 989,
+                                                                    lineNumber: 981,
                                                                     columnNumber: 23
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -2968,36 +2968,36 @@ const blog = ()=>{
                                                                     children: "مشاهده مقاله"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/blog.js",
-                                                                    lineNumber: 995,
+                                                                    lineNumber: 987,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/blog.js",
-                                                            lineNumber: 987,
+                                                            lineNumber: 979,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/pages/blog.js",
-                                                    lineNumber: 977,
+                                                    lineNumber: 969,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/blog.js",
-                                            lineNumber: 971,
+                                            lineNumber: 963,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/pages/blog.js",
-                                        lineNumber: 970,
+                                        lineNumber: 962,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/pages/blog.js",
-                                lineNumber: 902,
+                                lineNumber: 894,
                                 columnNumber: 13
                             }, this)
                         ]
