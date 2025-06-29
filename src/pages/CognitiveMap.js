@@ -323,13 +323,20 @@ const CognitiveMap = () => {
                                         </div>
               
                                     <button
-                                        className="btn btn-sm btn-light ms-1 mt-1"
-                                        style={{ borderRadius: "50%", color: "#f39c12" }}
-                                        onClick={() => toggleFlip(exam.id)}
-                                        aria-label="چرخش کارت"
-                                    >
-                                        <FaLightbulb className="swinging-icon" style={{fontSize:"16px"}} />
-                                    </button>
+  className="btn btn-sm btn-light ms-1 mt-1 d-flex align-items-center gap-1"
+  onClick={() => toggleFlip(exam.id)}
+  aria-label="چرخش کارت"
+  style={{
+    borderRadius: "12px",
+    color: "#f39c12",
+    fontWeight: "bold",
+    fontSize: "0.9rem"
+  }}
+>
+  {/* <FaLightbulb style={{ fontSize: "16px" }} /> */}
+  راهنما
+</button>
+
 
                                       </div>
                   <p className="card-text fw-bold small">

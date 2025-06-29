@@ -19,6 +19,10 @@
   --max-width: 1170px;
 }
 
+body, * {
+  font-family: Vazir, sans-serif !important;
+}
+
 body.dark .sidebar {
   background-color: var(--clr-grey-1) !important;
   color: var(--clr-white) !important;

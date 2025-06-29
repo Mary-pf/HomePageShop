@@ -3,7 +3,6 @@ const runtime = require("../chunks/ssr/[turbopack]_runtime.js");
 runtime.loadChunk("server/chunks/ssr/node_modules_bf671b14._.js");
 runtime.loadChunk("server/chunks/ssr/[root-of-the-server]__c75c51b7._.js");
 runtime.loadChunk("server/chunks/ssr/node_modules_next_9babd674._.js");
-runtime.loadChunk("server/chunks/ssr/node_modules_react-icons_fa_index_mjs_275a2265._.js");
 runtime.loadChunk("server/chunks/ssr/node_modules_react-icons_tb_index_mjs_0ec891ed._.js");
 runtime.loadChunk("server/chunks/ssr/node_modules_react-icons_lib_6322dabf._.js");
 runtime.loadChunk("server/chunks/ssr/node_modules_next_dist_esm_dcede0d6._.js");

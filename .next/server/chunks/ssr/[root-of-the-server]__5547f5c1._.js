@@ -97,7 +97,6 @@ __turbopack_context__.s({
 var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
 var __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react [external] (react, cjs)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$context$2f$CartContext$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/context/CartContext.js [ssr] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/fa/index.mjs [ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$tb$2f$index$2e$mjs__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/tb/index.mjs [ssr] (ecmascript)");
 "use client";
 ;
@@ -515,19 +514,8 @@ const Courses = ()=>{
                                                                     color: "#f39c12",
                                                                     fontWeight: "bold"
                                                                 },
-                                                                children: [
-                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$ssr$5d$__$28$ecmascript$29$__["FaLightbulb"], {
-                                                                        style: {
-                                                                            fontSize: "16px"
-                                                                        }
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/src/pages/Courses.js",
-                                                                        lineNumber: 197,
-                                                                        columnNumber: 3
-                                                                    }, this),
-                                                                    "راهنما"
-                                                                ]
-                                                            }, void 0, true, {
+                                                                children: "راهنما"
+                                                            }, void 0, false, {
                                                                 fileName: "[project]/src/pages/Courses.js",
                                                                 lineNumber: 192,
                                                                 columnNumber: 27
@@ -562,7 +550,7 @@ const Courses = ()=>{
                                                             },
                                                             onClick: ()=>handleAddClick(exam.id, exam),
                                                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("a", {
-                                                                href: "https://braintest.ir/authentication/form/?u=consumer",
+                                                                href: "https://app.braintest.ir/authentication/form/?u=consumer",
                                                                 className: "txt2",
                                                                 target: "_blank",
                                                                 rel: "noopener noreferrer",
@@ -826,7 +814,6 @@ __turbopack_context__.s({
 var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
 var __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react [external] (react, cjs)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$context$2f$CartContext$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/context/CartContext.js [ssr] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/fa/index.mjs [ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$tb$2f$index$2e$mjs__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/tb/index.mjs [ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$pages$2f$shop$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/pages/shop.js [ssr] (ecmascript)");
 "use client";
@@ -1178,23 +1165,16 @@ const CognitiveMap = ()=>{
                                                                     columnNumber: 41
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
-                                                                    className: "btn btn-sm btn-light ms-1 mt-1",
-                                                                    style: {
-                                                                        borderRadius: "50%",
-                                                                        color: "#f39c12"
-                                                                    },
+                                                                    className: "btn btn-sm btn-light ms-1 mt-1 d-flex align-items-center gap-1",
                                                                     onClick: ()=>toggleFlip(exam.id),
                                                                     "aria-label": "چرخش کارت",
-                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$ssr$5d$__$28$ecmascript$29$__["FaLightbulb"], {
-                                                                        className: "swinging-icon",
-                                                                        style: {
-                                                                            fontSize: "16px"
-                                                                        }
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/src/pages/CognitiveMap.js",
-                                                                        lineNumber: 331,
-                                                                        columnNumber: 41
-                                                                    }, this)
+                                                                    style: {
+                                                                        borderRadius: "12px",
+                                                                        color: "#f39c12",
+                                                                        fontWeight: "bold",
+                                                                        fontSize: "0.9rem"
+                                                                    },
+                                                                    children: "راهنما"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/CognitiveMap.js",
                                                                     lineNumber: 325,
@@ -1215,7 +1195,7 @@ const CognitiveMap = ()=>{
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/pages/CognitiveMap.js",
-                                                            lineNumber: 335,
+                                                            lineNumber: 342,
                                                             columnNumber: 19
                                                         }, this),
                                                         exam.comingSoon ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -1230,12 +1210,12 @@ const CognitiveMap = ()=>{
                                                                 children: "به‌زودی"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/CognitiveMap.js",
-                                                                lineNumber: 341,
+                                                                lineNumber: 348,
                                                                 columnNumber: 23
                                                             }, this)
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/pages/CognitiveMap.js",
-                                                            lineNumber: 340,
+                                                            lineNumber: 347,
                                                             columnNumber: 21
                                                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["Fragment"], {
                                                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -1250,7 +1230,7 @@ const CognitiveMap = ()=>{
                                                                     },
                                                                     onClick: ()=>handleAddClick(exam.id, exam),
                                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("a", {
-                                                                        href: "https://braintest.ir/authentication/form/?u=consumer",
+                                                                        href: "https://app.braintest.ir/authentication/form/?u=consumer",
                                                                         className: "txt2",
                                                                         target: "_blank",
                                                                         rel: "noopener noreferrer",
@@ -1261,17 +1241,17 @@ const CognitiveMap = ()=>{
                                                                         children: "ورود به پنل"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/pages/CognitiveMap.js",
-                                                                        lineNumber: 360,
+                                                                        lineNumber: 367,
                                                                         columnNumber: 6
                                                                     }, this)
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/pages/CognitiveMap.js",
-                                                                    lineNumber: 355,
+                                                                    lineNumber: 362,
                                                                     columnNumber: 23
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/pages/CognitiveMap.js",
-                                                                lineNumber: 351,
+                                                                lineNumber: 358,
                                                                 columnNumber: 21
                                                             }, this)
                                                         }, void 0, false)
@@ -1299,12 +1279,12 @@ const CognitiveMap = ()=>{
                                                         children: exam.desc
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/CognitiveMap.js",
-                                                        lineNumber: 445,
+                                                        lineNumber: 452,
                                                         columnNumber: 23
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/CognitiveMap.js",
-                                                    lineNumber: 444,
+                                                    lineNumber: 451,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
@@ -1312,7 +1292,7 @@ const CognitiveMap = ()=>{
                                                     children: "                      معرفی آزمون"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/CognitiveMap.js",
-                                                    lineNumber: 449,
+                                                    lineNumber: 456,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
@@ -1327,18 +1307,18 @@ const CognitiveMap = ()=>{
                                                         color: "#fff"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/pages/CognitiveMap.js",
-                                                        lineNumber: 456,
+                                                        lineNumber: 463,
                                                         columnNumber: 3
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/pages/CognitiveMap.js",
-                                                    lineNumber: 451,
+                                                    lineNumber: 458,
                                                     columnNumber: 21
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/pages/CognitiveMap.js",
-                                            lineNumber: 443,
+                                            lineNumber: 450,
                                             columnNumber: 17
                                         }, this)
                                     ]

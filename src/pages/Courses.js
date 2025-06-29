@@ -194,7 +194,7 @@ const Courses = () => {
   onClick={() => toggleFlip(exam.id)}
   style={{ borderRadius: "12px", color: "#f39c12", fontWeight: "bold" }}
 >
-  <FaLightbulb style={{ fontSize: "16px" }} />
+  {/* <FaLightbulb style={{ fontSize: "16px" }} /> */}
   راهنما
 </button>
 
