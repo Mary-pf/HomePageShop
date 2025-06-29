@@ -8,11 +8,22 @@ import { store } from "../redux/store";
 import { CartProvider } from "../context/CartContext";
 import Script from "next/script";
 
+// export const metadata = {
+//   title: 'عنوان سایت',
+//   description: 'توضیحات سایت',
+//   icons: {
+//     icon: '/1002832829.png',
+//   },
+// }
+
 
 export default function RootLayout({ children }) {
   return (
     <html lang="fa" dir="rtl">
       <head>
+      <title>عنوان سایت</title>
+        <meta name="description" content="توضیحات سایت" />
+        <link rel="icon" href="/1002832829.png" />
         <link
           href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
           rel="stylesheet"
