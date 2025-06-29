@@ -358,7 +358,7 @@ const CognitiveMap = () => {
                         onClick={() => handleAddClick(exam.id, exam)}
                         >
      <a
-  href="https://braintest.ir/authentication/form/?u=consumer"
+  href="https://app.braintest.ir/authentication/form/?u=consumer"
   className="txt2"
   target="_blank"
   rel="noopener noreferrer"

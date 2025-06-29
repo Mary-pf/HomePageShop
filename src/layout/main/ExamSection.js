@@ -105,7 +105,7 @@ const ExamSection = forwardRef((props, ref) => {
                 <p className="text-muted my-3" style={{fontSize:"18px"}}>{exam.desc}</p>
                 
                 <a
-  href="https://braintest.ir/authentication/"
+  href="https://app.braintest.ir/authentication/"
   className="btn btn-outline btn-sm"
   style={{ fontSize: "18px" }}
   target="_blank"

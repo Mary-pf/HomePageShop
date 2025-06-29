@@ -156,7 +156,7 @@ const NavbarTop = ()=>{
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                 className: "ms-2",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                    href: "https://braintest.ir/authentication/form/?u=consumer",
+                                    href: "https://app.braintest.ir/authentication/form/?u=consumer",
                                     className: "txt2 no-underline",
                                     target: "_blank",
                                     rel: "noopener noreferrer",
@@ -662,7 +662,7 @@ const ExamSection = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                        href: "https://braintest.ir/authentication/",
+                                        href: "https://app.braintest.ir/authentication/",
                                         className: "btn btn-outline btn-sm",
                                         style: {
                                             fontSize: "18px"
