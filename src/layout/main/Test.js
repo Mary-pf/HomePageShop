@@ -9,13 +9,10 @@ const Test = () => {
   const [windowWidth, setWindowWidth] = useState(null);
   const carouselRef = useRef(null);
 
+  // تنظیم اندازه پنجره
   useEffect(() => {
-    const handleResize = () => {
-      setWindowWidth(window.innerWidth);
-    };
-
+    const handleResize = () => setWindowWidth(window.innerWidth);
     handleResize();
-
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
   }, []);
@@ -43,21 +40,29 @@ const Test = () => {
   ];
 
   const slideCount = images.length;
+  const anglePerSlide = 460 / slideCount;
+
+  // ابعاد دسکتاپ
   const radius = 170;
   const itemSize = 340;
   const sideItemSize = 100;
 
+  // ابعاد موبایل
   const mobileWrapperSize = 340;
   const mobileItemSize = 150;
   const mobileSideItemSize = 50;
 
-  const anglePerSlide = 460 / slideCount;
+  const isMobile = windowWidth <= 600;
+
+  // محاسبه عرض/ارتفاع wrapper
+  const wrapperSize = isMobile
+    ? mobileWrapperSize
+    : radius * 2 + itemSize;
 
   const moveSlide = (direction) => {
     let newIndex = currentIndex + direction;
     if (newIndex < 0) newIndex = slideCount - 1;
     else if (newIndex >= slideCount) newIndex = 0;
-
     setCurrentIndex(newIndex);
   };
 
@@ -68,45 +73,40 @@ const Test = () => {
     return diff;
   };
 
-  const wrapperWidth =
-    windowWidth <= 600 ? mobileWrapperSize : radius * 2 + itemSize;
-  const wrapperHeight =
-    windowWidth <= 600 ? mobileWrapperSize : radius * 2 + itemSize + 60;
-
   return (
     <div>
-      <h4 style={{ marginBottom: "2rem" }} className="text-center">از کجا شروع کنم؟ </h4>
-<hr className="hr mx-auto" />
+      <h4 style={{ marginBottom: "2rem" }} className="text-center">
+        از کجا شروع کنم؟
+      </h4>
+      <hr className="hr mx-auto" />
 
       <section
         className="test"
         style={{
           display: "flex",
+          flexDirection: isMobile ? "column" : "row",
           justifyContent: "center",
           alignItems: "center",
-          height: windowWidth <= 600 ? "auto" : "360px",
+          height: isMobile ? "auto" : "360px",
           paddingTop: "10px",
           paddingBottom: "10px",
         }}
       >
-        <button
-          className="btn-arrow"
-          onClick={() => moveSlide(-1)}
-          style={{
-            fontSize: "2.2rem",
-            marginRight: windowWidth <= 600 ? "20px" : "60px",
-            paddingLeft: "20px",
-          }}
-        >
-          &#10094;
-        </button>
+        {/* دکمه چپ در دسکتاپ */}
+        {!isMobile && (
+          <button className="btn-arrow" onClick={() => moveSlide(-1)}>
+            &#10094;
+          </button>
+        )}
+
+        {/* کاروسل */}
         <div
           className="carousel-wrapper"
           ref={carouselRef}
           style={{
             position: "relative",
-            width: wrapperWidth,
-            height: wrapperHeight,
+            width: wrapperSize,
+            height: wrapperSize,
             borderRadius: "50%",
             perspective: "1000px",
             overflowX: "hidden",
@@ -125,38 +125,37 @@ const Test = () => {
           >
             {images.map((src, idx) => {
               const dist = getDistance(idx);
-
               const angle = dist * anglePerSlide;
               const rad = (angle * Math.PI) / 180;
 
-              const radiusUsed =
-                windowWidth <= 600
-                  ? mobileWrapperSize / 2 - mobileItemSize / 2
-                  : radius;
+              const radiusUsed = isMobile
+                ? mobileWrapperSize / 2 - mobileItemSize / 2
+                : radius;
+
               const x = radiusUsed * Math.sin(rad);
               const z = radiusUsed * Math.cos(rad);
 
               const size =
                 dist === 0
-                  ? windowWidth <= 600
+                  ? isMobile
                     ? mobileItemSize
                     : itemSize
                   : Math.abs(dist) === 1
-                    ? windowWidth <= 600
-                      ? mobileSideItemSize
-                      : sideItemSize
-                    : windowWidth <= 600
-                      ? mobileSideItemSize - 10
-                      : sideItemSize - 20;
+                  ? isMobile
+                    ? mobileSideItemSize
+                    : sideItemSize
+                  : isMobile
+                  ? mobileSideItemSize - 10
+                  : sideItemSize - 20;
 
-              let rotationY = 0;
-              if (dist === 1) rotationY = 50;
-              else if (dist === -1) rotationY = -50;
+              const rotationY =
+                dist === 1 ? 50 : dist === -1 ? -50 : 0;
 
               const opacity = Math.abs(dist) > 2 ? 0 : 1;
-              const pointerEvents = Math.abs(dist) > 2 ? "none" : "auto";
+              const pointerEvents =
+                Math.abs(dist) > 2 ? "none" : "auto";
 
-              const offsetX = x + dist * (windowWidth <= 600 ? 40 : 80);
+              const offsetX = x + dist * (isMobile ? 40 : 80);
 
               return (
                 <div
@@ -166,9 +165,10 @@ const Test = () => {
                     left: `calc(50% + ${offsetX}px - ${size / 2}px)`,
                     top: `calc(50% - ${size / 2}px)`,
                     width: `${size}px`,
+                    height: `${size}px`,
                     textAlign: "center",
-                    opacity: opacity,
-                    pointerEvents: pointerEvents,
+                    opacity,
+                    pointerEvents,
                     transition: "all 1.5s ease",
                     cursor: "pointer",
                     zIndex: dist === 0 ? 10 : 1,
@@ -186,13 +186,16 @@ const Test = () => {
                       display: "flex",
                       justifyContent: "center",
                       alignItems: "center",
+                      overflow: "hidden",
                     }}
                   >
                     {dist === 0 && (
                       <div
                         className="image-ring"
                         style={
-                          idx === 4 ? { width: "90%", height: "110%" } : {}
+                          idx === 4
+                            ? { width: "90%", height: "110%" }
+                            : {}
                         }
                       />
                     )}
@@ -200,28 +203,34 @@ const Test = () => {
                       src={src}
                       alt={`slide-${idx}`}
                       style={{
-                        width: "80%",
-                        height: "80%",
+                        width: "100%",
+                        height: "100%",
                         borderRadius: "50%",
                         objectFit: "cover",
-                        filter: dist === 0 ? "none" : "grayscale(30%)",
+                        filter:
+                          dist === 0 ? "none" : "grayscale(30%)",
                         transform: `translateZ(${z}px) rotateY(${rotationY}deg)`,
                         transition: "all 1.5s ease",
                         backgroundColor: "transparent",
                         zIndex: 2,
                         position: "relative",
                       }}
-                      onClick={() => {
-                        window.open("https://braintest.ir/authentication/", "_blank", "noopener,noreferrer");
-                      }}
-                      
+                      onClick={() =>
+                        window.open(
+                          "https://braintest.ir/authentication/",
+                          "_blank",
+                          "noopener,noreferrer"
+                        )
+                      }
                     />
                   </div>
                   <div
-                    className={`text-color ${dist === 0 ? "main" : "secondary"}`}
+                    className={`text-color ${
+                      dist === 0 ? "main" : "secondary"
+                    }`}
                     style={{
                       marginTop: "8px",
-                      fontWeight: dist === 0 ? "700" : "500",
+                      fontWeight: dist === 0 ? 700 : 500,
                       fontSize: dist === 0 ? "1.2rem" : "1rem",
                       userSelect: "none",
                     }}
@@ -234,17 +243,34 @@ const Test = () => {
           </div>
         </div>
 
-        <button
-          className="btn-arrow"
-          onClick={() => moveSlide(1)}
-          style={{
-            fontSize: "2.2rem",
-            marginLeft: windowWidth <= 600 ? "20px" : "60px",
-            paddingRight: "20px",
-          }}
-        >
-          &#10095;
-        </button>
+        {/* دکمه راست در دسکتاپ */}
+        {!isMobile && (
+          <button className="btn-arrow" onClick={() => moveSlide(1)}>
+            &#10095;
+          </button>
+        )}
+
+        {/* دکمه‌های موبایل زیر کاروسل (فقط آیکون) */}
+        {isMobile && (
+  <div
+    className="mobile-arrows"
+    style={{
+      display: "flex",
+      justifyContent: "center",
+      width: wrapperSize,
+      marginTop: "1rem",
+      gap: "0", // اطمینان از عدم فاصله
+    }}
+  >
+    <button className="btn-arrow" onClick={() => moveSlide(-1)}>
+      &#10094;
+    </button>
+    <button className="btn-arrow" onClick={() => moveSlide(1)}>
+      &#10095;
+    </button>
+  </div>
+)}
+
       </section>
     </div>
   );

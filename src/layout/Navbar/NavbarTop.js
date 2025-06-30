@@ -1,7 +1,6 @@
 import { useEffect } from "react";
 import { useSelector, useDispatch } from "react-redux";
 import { toggleTheme, setTheme } from "@/redux/themeSlice.js";
-// import Link from "next/link";
 
 const SunIcon = () => (
   <svg
@@ -56,19 +55,17 @@ const NavbarTop = () => {
   const theme = useSelector((state) => state.theme.mode);
   const dispatch = useDispatch();
 
-useEffect(() => {
-  const savedTheme = localStorage.getItem("theme") || "light";
-  dispatch(setTheme(savedTheme));
-}, [dispatch]);
-
+  useEffect(() => {
+    const savedTheme = localStorage.getItem("theme") || "light";
+    dispatch(setTheme(savedTheme));
+  }, []);
 
   useEffect(() => {
-    if (theme) {
-      document.body.className = theme;
-    }
+    document.body.className = theme;
   }, [theme]);
 
   return (
+    
     <nav className="navbar navbar-expand-lg fixed-top">
       <div className="container-fluid">
         <img
@@ -82,7 +79,8 @@ useEffect(() => {
             مجموعه تست مغز: آغاز فصل نوینی در مسیر تخصص روانشناسی
           </p>
         </div>
-        <div className="btn-container">
+        {/* btn-container فقط از md به بالا نمایش داده می‌شود */}
+        <div className="btn-container d-none d-md-flex align-items-center">
           <div className="btn-login">
             <button className="ms-2">
               <a
@@ -95,10 +93,8 @@ useEffect(() => {
               </a>
             </button>
           </div>
-
-          {/* دکمه تغییر تم */}
           <button
-            className="theme-toggle-btn mt-2"
+            className="theme-toggle-btn ms-2"
             onClick={() => dispatch(toggleTheme())}
           >
             <span
@@ -115,4 +111,3 @@ useEffect(() => {
 };
 
 export default NavbarTop;
-
