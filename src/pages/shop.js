@@ -1,39 +1,37 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useMemo } from "react";
 import Courses from "@/pages/Courses";
 import CognitiveMap from "@/pages/CognitiveMap";
 // import Key from "@/layout/key/Key";
 // import VIP from "@/layout/vip/Vip";
-
-import { CartProvider } from "@/context/CartContext"; // مسیر را اگر لازم است اصلاح کنید
+import { CartProvider } from "@/context/CartContext";
 
 const Shop = () => {
-  const tabs = [
-    "VIPاشتراک",
-    "خرید کلید",
-    "نقشه‌های شناخت",
-    "آزمون های روانشناختی",
-  ];
+  // استفاده از useMemo برای جلوگیری از ساخت دوباره‌ی tabs در هر رندر
+  const tabs = useMemo(
+    () => [
+      "VIPاشتراک",
+      "خرید کلید",
+      "نقشه‌های شناخت",
+      "آزمون های روانشناختی",
+    ],
+    []
+  );
 
-  // مقدار اولیه ثابت برای جلوگیری از ارور در SSR
   const [activeTab, setActiveTab] = useState("آزمون های روانشناختی");
 
-  // پس از لود شدن کامپوننت در کلاینت، مقدار فعال ذخیره شده را بارگذاری کن
   useEffect(() => {
     const storedTab = localStorage.getItem("activeTab");
     if (storedTab && tabs.includes(storedTab)) {
       setActiveTab(storedTab);
     }
-  }, [tabs]); // ✅
-  
+  }, [tabs]);
 
-  // هر بار که activeTab تغییر کرد، در localStorage ذخیره شود
   useEffect(() => {
     localStorage.setItem("activeTab", activeTab);
   }, [activeTab]);
 
-  // تابع رندر محتوای تب فعال
   const renderTabContent = () => {
     switch (activeTab) {
       case "آزمون های روانشناختی":
@@ -41,9 +39,9 @@ const Shop = () => {
       case "نقشه‌های شناخت":
         return <CognitiveMap />;
       // case "خرید کلید":
-        // return <Key />;
+      //   return <Key />;
       // case "VIPاشتراک":
-        // return <VIP />;
+      //   return <VIP />;
       default:
         return null;
     }
@@ -51,7 +49,7 @@ const Shop = () => {
 
   return (
     <CartProvider>
-      <div className="mb-4" dir="ltr" >
+      <div className="mb-4" dir="ltr">
         <div
           className="d-flex flex-wrap shop-color justify-content-center gap-2 sticky-top-tabs shadow-sm"
           style={{
