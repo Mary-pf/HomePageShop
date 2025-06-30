@@ -217,7 +217,7 @@ const Test = () => {
                       }}
                       onClick={() =>
                         window.open(
-                          "https://braintest.ir/authentication/",
+                          "https://app.braintest.ir/authentication/",
                           "_blank",
                           "noopener,noreferrer"
                         )
@@ -257,19 +257,43 @@ const Test = () => {
     style={{
       display: "flex",
       justifyContent: "center",
+      alignItems: "center",
       width: wrapperSize,
-      marginTop: "1rem",
-      gap: "0", // اطمینان از عدم فاصله
+      marginTop: "0.5rem",
+      gap: "0", // این رو نگه دار ولی احتیاطاً می‌تونیم حذف کنیم
     }}
   >
-    <button className="btn-arrow" onClick={() => moveSlide(-1)}>
+    <button
+      className="btn-arrow"
+      style={{
+        margin: "0",
+        padding: "8px 12px", // کمی کوچیک
+        border: "none",
+        backgroundColor: "transparent",
+        fontSize: "1.5rem",
+        cursor: "pointer",
+      }}
+      onClick={() => moveSlide(-1)}
+    >
       &#10094;
     </button>
-    <button className="btn-arrow" onClick={() => moveSlide(1)}>
+    <button
+      className="btn-arrow"
+      style={{
+        margin: "0",
+        padding: "8px 12px",
+        border: "none",
+        backgroundColor: "transparent",
+        fontSize: "1.5rem",
+        cursor: "pointer",
+      }}
+      onClick={() => moveSlide(1)}
+    >
       &#10095;
     </button>
   </div>
 )}
+
 
       </section>
     </div>
