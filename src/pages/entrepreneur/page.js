@@ -1,12 +1,13 @@
+import React from "react";
 import { FiPhone } from "react-icons/fi";
 import { FaHourglassHalf } from "react-icons/fa";
-import NavbarTop from "../../layout/Navbar/NavbarTop";
 import Link from "next/link";
 
 function Article() {
   const columns = [
     // ستون 1
-    <>
+<React.Fragment key="column1">
+
       <p className="fst-italic text-secondary border-start border-3 ps-3 my-3 text-end">
 موفقیت در کارآفرینی به ویژگی‌های شخصیتی خاصی وابسته است که به فرد کمک می‌کند در مسیر راه‌اندازی و رشد کسب‌وکار موفق عمل کند. این مقاله به تحلیل این ویژگی‌ها و معرفی آزمون شخصیت کارآفرین EPT می‌پردازد.
       </p>
@@ -23,9 +24,9 @@ function Article() {
 توانایی تغییر سریع نگرش‌ها و یافتن راه‌حل‌های خلاقانه به کارآفرینان اجازه می‌دهد تا به سرعت به تغییرات بازار واکنش نشان دهند و ایده‌های نوآورانه را اجرا کنند.
       </p>
       </section>
-    </>,
+      </React.Fragment>,
     // ستون 2
-    <section id="section1" tabIndex={-1} className="text-end">
+    <section key="column2" id="section1" tabIndex={-1} className="text-end">
       
 
       <h6 style={{ fontWeight: "bold" }} className="mb-2 mt-3">
@@ -44,7 +45,7 @@ function Article() {
         </p>
     </section>,
     // ستون 3
-    <section id="section2" tabIndex={-1} className="text-end">
+    <section key="column3" id="section2" tabIndex={-1} className="text-end">
      
        <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">
 - چالش‌طلبی: جستجوی فرصت‌های جدید
@@ -65,7 +66,6 @@ function Article() {
 
   return (
     <>
-      {/* <NavbarTop /> */}
 
       <div className="container py-3">
         <h5 className="fw-bold mb-4">

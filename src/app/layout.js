@@ -21,7 +21,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="fa" dir="rtl">
       <head>
-      <title>عنوان سایت</title>
+      <title>BrainTest</title>
         <meta name="description" content="توضیحات سایت" />
         <link rel="icon" href="/1002832829.png" />
         <link

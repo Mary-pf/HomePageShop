@@ -1,12 +1,13 @@
+import React from "react";
 import { FiPhone } from "react-icons/fi";
 import { FaHourglassHalf } from "react-icons/fa";
-import NavbarTop from "../../layout/Navbar/NavbarTop";
 import Link from "next/link";
 
 function Article() {
   const columns = [
     // ستون 1
-    <>
+<React.Fragment key="column1">
+
       <p className="fst-italic text-secondary border-start border-3 ps-3 my-3 text-end">
 افکار خودکشی موضوعی حساس در حوزه سلامت روان است که به دلایل مختلفی مانند استرس شدید، اختلالات روانی یا بحران‌های عاطفی ایجاد می‌شود. این مقاله به بررسی علل، نشانه‌ها و راه‌های پیشگیری از این افکار می‌پردازد.
       </p>
@@ -17,12 +18,10 @@ function Article() {
         <p>
 <strong>اختلالات روانی: </strong> افسردگی، اختلال دوقطبی و اضطراب‌ها باعث افزایش خطر افکار خودکشی می‌شوند. <br /> <strong>افسردگی،</strong> اختلال دوقطبی و اضطراب‌ها باعث افزایش خطر افکار خودکشی می‌شوند. <br /> سوء استفاده، طلاق یا مرگ عزیزان می‌توانند این افکار را برانگیزند. <br /> <strong>سوء استفاده</strong> طلاق یا مرگ عزیزان می‌توانند این افکار را برانگیزند.
         </p>
-
-    
       </section>
-    </>,
+</React.Fragment>,
     // ستون 2
-    <section id="section1" tabIndex={-1} className="text-end">
+    <section key="column2" id="section1" tabIndex={-1} className="text-end">
       
           <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">- نشانه‌ها و علائم افکار خودکشی</h6>
       <p>
@@ -43,14 +42,12 @@ function Article() {
 <strong>ارتباط و گفتگو:</strong> ایجاد فضای امن و بدون قضاوت برای شنیده شدن فرد<br />
 <strong>مشاوره و درمان:</strong> مراجعه به متخصصان سلامت روان و استفاده از روان‌درمانی یا دارو<br />
 <strong>پرسش‌نامه BSS:</strong> ابزار معتبر برای سنجش شدت افکار خودکشی<br />
-
-
       </p>
 
 
     </section>,
     // ستون 3
-    <section id="section2" tabIndex={-1} className="text-end">
+    <section key="column3"  id="section2" tabIndex={-1} className="text-end">
       <p className="mt-2">
         <strong>پشتیبانی اجتماعی:</strong> حمایت خانواده و دوستان برای افزایش احساس امنیت<br />
 <strong>آموزش و آگاهی‌رسانی:</strong> کاهش انگ‌زدن و بهبود دسترسی به منابع کمکی
@@ -67,8 +64,6 @@ function Article() {
 
   return (
     <>
-      {/* <NavbarTop /> */}
-
       <div className="container py-3">
         <h5 className="fw-bold mb-4">
 افکار خودکشی؛ زنگ خطر خاموش ذهن

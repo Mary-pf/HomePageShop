@@ -28,25 +28,25 @@ function MainImage() {
             href="#section1"
             className="fs-6 text-decoration-none hover-underline"
           >
-            - چرا این همکاری فرصت طلایی شماست؟
+- اضطراب چیست؟
           </Link>
           <Link
             href="#section2"
             className="fs-6 text-decoration-none hover-underline"
           >
-            - عضویت در شبکه پیشرو روانشناسان ایران
+- دلایل اضطراب
           </Link>
           <Link
             href="#section3"
             className="fs-6 text-decoration-none hover-underline"
           >
-            - دسترسی به آزمون‌های معتبر و اقتصادی
+- انواع اختلالات اضطرابی بر اساس DSM-5
           </Link>
           <Link
             href="#section4"
             className="fs-6 text-decoration-none hover-underline"
           >
-            - همکاری ویژه و استثنایی با BRAINTEST!
+- آزمون تخصصی:
           </Link>
         </div>
       </div>

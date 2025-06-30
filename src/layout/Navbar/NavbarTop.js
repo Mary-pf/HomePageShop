@@ -56,13 +56,12 @@ const NavbarTop = () => {
   const theme = useSelector((state) => state.theme.mode);
   const dispatch = useDispatch();
 
-  // ۱. در بار اول مقدار از localStorage بخون
-  useEffect(() => {
-    const savedTheme = localStorage.getItem("theme") || "light";
-    dispatch(setTheme(savedTheme));
-  }, []);
+useEffect(() => {
+  const savedTheme = localStorage.getItem("theme") || "light";
+  dispatch(setTheme(savedTheme));
+}, [dispatch]);
 
-  // ۲. تم رو روی body اعمال کن
+
   useEffect(() => {
     if (theme) {
       document.body.className = theme;

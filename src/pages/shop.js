@@ -25,7 +25,8 @@ const Shop = () => {
     if (storedTab && tabs.includes(storedTab)) {
       setActiveTab(storedTab);
     }
-  }, []);
+  }, [tabs]); // ✅
+  
 
   // هر بار که activeTab تغییر کرد، در localStorage ذخیره شود
   useEffect(() => {

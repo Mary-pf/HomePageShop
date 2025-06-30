@@ -29,25 +29,25 @@ function MainImage() {
             href="#section1"
             className="fs-6 text-decoration-none hover-underline"
           >
-            - چرا این همکاری فرصت طلایی شماست؟
+- مغز متفاوت، نه معیوب
           </Link>
           <Link
             href="#section2"
             className="fs-6 text-decoration-none hover-underline"
           >
-            - عضویت در شبکه پیشرو روانشناسان ایران
+- دارو؛ شروعی برای تمرکز
           </Link>
           <Link
             href="#section3"
             className="fs-6 text-decoration-none hover-underline"
           >
-            - دسترسی به آزمون‌های معتبر و اقتصادی
+- درمان رفتاری؛ یادگیری رفتار نو
           </Link>
           <Link
             href="#section4"
             className="fs-6 text-decoration-none hover-underline"
           >
-            - همکاری ویژه و استثنایی با BRAINTEST!
+- CBT؛ مخصوص بزرگ‌تر
           </Link>
         </div>
       </div>

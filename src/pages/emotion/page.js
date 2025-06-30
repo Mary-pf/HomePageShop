@@ -1,12 +1,13 @@
+import React from "react";
 import { FiPhone } from "react-icons/fi";
 import { FaHourglassHalf } from "react-icons/fa";
-import NavbarTop from "../../layout/Navbar/NavbarTop";
 import Link from "next/link";
 
 function Article() {
   const columns = [
     // ستون 1
-    <>
+<React.Fragment key="column1">
+
       <p className="fst-italic text-secondary border-start border-3 ps-3 my-3 text-end">
 توانایی شناخت و مدیریت احساسات خود و دیگران برای برقراری ارتباط بهتر و تصمیم‌گیری هوشمندانه‌تر.
       </p>
@@ -19,9 +20,9 @@ function Article() {
         </p>
 
       </section>
-    </>,
+      </React.Fragment>,
     // ستون 2
-    <section id="section1" tabIndex={-1} className="text-end">
+    <section key="column2" id="section1" tabIndex={-1} className="text-end">
       
 
       <h6 style={{ fontWeight: "bold" }} className="mb-2">
@@ -38,7 +39,7 @@ function Article() {
    
     </section>,
     // ستون 3
-    <section id="section2" tabIndex={-1} className="text-end">
+    <section key="column3" id="section2" tabIndex={-1} className="text-end">
      
         <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">
           - تست هوش هیجانی
@@ -52,7 +53,6 @@ function Article() {
 
   return (
     <>
-      {/* <NavbarTop /> */}
 
       <div className="container py-3">
         <h5 className="fw-bold mb-4">

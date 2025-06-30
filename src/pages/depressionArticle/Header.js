@@ -32,12 +32,10 @@ function Header() {
       
 
       <div className="bg-light py-2 my-2">
-        <h6
-          className="display-4 fw-bold typewriter py-5"
-          style={{ fontSize: "30px" }}
-        >
-          "افسردگی؛ خاموش اما قدرتمند | علائم و درمان‌های کاربردی"
-        </h6>
+      <h6 className="display-4 fw-bold typewriter py-5" style={{ fontSize: "30px" }}>
+  &quot;افسردگی؛ خاموش اما قدرتمند | علائم و درمان‌های کاربردی&quot;
+</h6>
+
       </div>
     </div>
   );

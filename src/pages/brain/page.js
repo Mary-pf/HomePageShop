@@ -1,12 +1,13 @@
+import React from "react";
 import { FiPhone } from "react-icons/fi";
 import { FaHourglassHalf } from "react-icons/fa";
-import NavbarTop from "../../layout/Navbar/NavbarTop";
 import Link from "next/link";
 
 function Article() {
   const columns = [
     // ستون 1
-    <>
+    <React.Fragment key="column1">
+
       <p className="fst-italic text-secondary border-start border-3 ps-3 my-3 text-end">
 هوش دو نوع است: هوش سیال که شامل توانایی حل مسائل جدید و تفکر انتقادی است و با بالا رفتن سن کاهش می‌یابد، و هوش متبلور که شامل دانش و تجربیات گذشته است و با سن بیشتر، بهتر می‌شود. بنابراین ممکن است افراد مسن در یادگیری مسائل جدید کندتر باشند اما از نظر دانش و تجربه غنی‌تر هستند.
       </p>
@@ -17,12 +18,10 @@ function Article() {
         <p>
 با انجام فعالیت‌های ذهنی هدفمند می‌توان کاهش هوش سیال را کند کرد یا حتی بهبود داد. یادگیری مداوم، بازی‌های فکری، مطالعه کتاب و شرکت در بحث‌های علمی، ورزش منظم و تمرینات ذهنی مثل مدیتیشن از مهم‌ترین روش‌ها برای فعال نگه داشتن مغز هستند.
         </p>
-
-     
       </section>
-    </>,
+      </React.Fragment>,
     // ستون 2
-    <section id="section1" tabIndex={-1} className="text-end">
+    <section key="column2" id="section1" tabIndex={-1} className="text-end">
       
 
       <h6 style={{ fontWeight: "bold" }} className="mb-2 mt-3">
@@ -41,7 +40,7 @@ function Article() {
         </p>
     </section>,
     // ستون 3
-    <section id="section2" tabIndex={-1} className="text-end">
+    <section key="column3" id="section2" tabIndex={-1} className="text-end">
        <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">
 - نتیجه‌گیری
       </h6>
@@ -55,7 +54,6 @@ function Article() {
 
   return (
     <>
-      {/* <NavbarTop /> */}
 
       <div className="container py-3">
         <h5 className="fw-bold mb-4">

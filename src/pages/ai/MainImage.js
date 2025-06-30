@@ -28,25 +28,25 @@ function MainImage() {
             href="#section1"
             className="fs-6 text-decoration-none hover-underline"
           >
-            - چرا این همکاری فرصت طلایی شماست؟
+        - آیا ربات می‌تواند درمانگر باشد؟
           </Link>
           <Link
             href="#section2"
             className="fs-6 text-decoration-none hover-underline"
           >
-            - عضویت در شبکه پیشرو روانشناسان ایران
+- چت‌بات‌های درمانگر؛ گوش شنوا یا نسخه ماشینی؟
           </Link>
           <Link
             href="#section3"
             className="fs-6 text-decoration-none hover-underline"
           >
-            - دسترسی به آزمون‌های معتبر و اقتصادی
+- چالش‌ها: خط قرمزهای روانی
           </Link>
           <Link
             href="#section4"
             className="fs-6 text-decoration-none hover-underline"
           >
-            - همکاری ویژه و استثنایی با BRAINTEST!
+- هوش مصنوعی؛ آینه‌ای برای شناخت بهتر خود؟
           </Link>
         </div>
       </div>

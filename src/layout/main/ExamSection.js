@@ -102,7 +102,7 @@ const ExamSection = forwardRef((props, ref) => {
                   className={`${exam.icon} icon-style ${exam.icon === 'fas fa-user-md' ? 'pb-3' : ''}`}
                 ></i>
                 <h5 className="mt-3" style={{fontWeight: "bold"}}>{exam.title}</h5>
-                <p className="text-muted my-3" style={{fontSize:"18px"}}>{exam.desc}</p>
+                <p className="text-muted my-3" style={{fontSize:"14px"}}>{exam.desc}</p>
                 
                 <a
   href="https://app.braintest.ir/authentication/"

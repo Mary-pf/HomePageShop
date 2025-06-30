@@ -1,12 +1,13 @@
+import React from "react";
 import { FiPhone } from "react-icons/fi";
 import { FaHourglassHalf } from "react-icons/fa";
-import NavbarTop from "../../layout/Navbar/NavbarTop";
 import Link from "next/link";
 
 function Article() {
   const columns = [
     // ستون 1
-    <>
+<React.Fragment key="column1">
+
       <p className="fst-italic text-secondary border-start border-3 ps-3 my-3 text-end">
 رضایت زناشویی نقش مهمی در سلامت روان، کاهش استرس و کیفیت کلی زندگی دارد. شناخت عوامل مؤثر بر این رضایت، برای داشتن رابطه‌ای موفق ضروری است.
       </p>
@@ -20,13 +21,11 @@ function Article() {
 <strong>حمایت عاطفی:</strong> همراهی در سختی‌ها و شادی‌ها، احساس نزدیکی را افزایش می‌دهد.<br />
 <strong>احترام متقابل:</strong> پذیرش تفاوت‌ها و توجه به ارزش‌های فردی.<br />
 <strong>درک نیازها:</strong> شناخت و پاسخ به نیازهای عاطفی و فیزیکی همسر.<br/>
-        </p>
-
-     
+        </p>    
       </section>
-    </>,
+      </React.Fragment>,
     // ستون 2
-    <section id="section1" tabIndex={-1} className="text-end">
+    <section key="column2" id="section1" tabIndex={-1} className="text-end">
       
 
       <h6 style={{ fontWeight: "bold" }} className="mb-2">
@@ -49,7 +48,7 @@ function Article() {
         </p>
     </section>,
     // ستون 3
-    <section id="section2" tabIndex={-1} className="text-end">
+    <section key="column3" id="section2" tabIndex={-1} className="text-end">
 
        <h6 style={{ fontWeight: "bold" }} className="mt-3 mb-2">
 - رضایت زناشویی؛ الگوی سالم برای خانواده
@@ -70,7 +69,6 @@ function Article() {
 
   return (
     <>
-      {/* <NavbarTop /> */}
 
       <div className="container py-3">
         <h5 className="fw-bold mb-4">
