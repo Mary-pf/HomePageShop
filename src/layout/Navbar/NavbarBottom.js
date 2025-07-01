@@ -7,7 +7,8 @@ const NavbarBottom = () => {
     import('bootstrap/dist/js/bootstrap.bundle.min.js');
   }, []);
   return (
-    <nav className="navbar-bottom navBot navbar-expand-lg" style={{paddingTop:"100px"}}>
+      <nav className="navbar-bottom navBot navbar-expand-lg stay-hidden-mobile" style={{ paddingTop: "100px" }}>
+
       <div className="container">
 
         <button

@@ -65,7 +65,6 @@ const NavbarTop = () => {
   }, [theme]);
 
   return (
-    
     <nav className="navbar navbar-expand-lg fixed-top">
       <div className="container-fluid">
         <img
@@ -79,8 +78,7 @@ const NavbarTop = () => {
             مجموعه تست مغز: آغاز فصل نوینی در مسیر تخصص روانشناسی
           </p>
         </div>
-        {/* btn-container فقط از md به بالا نمایش داده می‌شود */}
-        <div className="btn-container d-none d-md-flex align-items-center">
+        <div className="btn-container d-md-flex align-items-center">
           <div className="btn-login">
             <button className="ms-2">
               <a
