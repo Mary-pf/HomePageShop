@@ -36,7 +36,7 @@ function Header() {
         </Link>
 
         <div>
-          <img src="/assets/Images/logo (2).png" alt="logo" style={{ width: "90px" }} />
+          <img  loading="lazy" src="/assets/Images/logo (2).png" alt="logo" style={{ width: "90px" }} />
         </div>
 
         <span>{today}</span>

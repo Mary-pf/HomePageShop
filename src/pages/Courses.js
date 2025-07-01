@@ -169,7 +169,7 @@ const Courses = () => {
                 style={{ minHeight: "180px" }}
               >
                 {exam.image && (
-                  <img
+                  <img  loading="lazy"
                     src={exam.image}
                     alt={exam.title}
                     className="img-fluid rounded-circle me-3 align-self-center"

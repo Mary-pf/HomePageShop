@@ -93,7 +93,7 @@ const Login = () => {
               alignItems: "center",
             }}
           >
-            <img
+            <img  loading="lazy"
               src="/assets/Images/logo (2).png"
               alt="IMG"
               style={{ width: "70%" }}

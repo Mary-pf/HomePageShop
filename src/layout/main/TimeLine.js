@@ -203,7 +203,7 @@ const TimeLine = () => {
                         <>
                           {/* فرد - عکس سمت راست */}
                           <div className="timeline-image">
-                            <img
+                            <img  loading="lazy"
                               src={item.image}
                               alt=""
                               className="rounded-circle"
@@ -222,7 +222,7 @@ const TimeLine = () => {
                           {/* زوج - عکس سمت چپ */}
                           <p className="mb-0 timeline-text" style={{fontSize:"16px"}}>{item.text}</p>
                           <div className="timeline-image">
-                            <img
+                            <img  loading="lazy"
                               src={item.image}
                               alt=""
                               className="rounded-circle"

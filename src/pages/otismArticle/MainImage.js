@@ -4,7 +4,7 @@ function MainImage({ onScrollTo }) {
   return (
     <>
       <div className="position-relative">
-        <img
+        <img  loading="lazy"
           src="/assets/Images/journal7.jpeg"
           alt="..."
           className="img-fluid"

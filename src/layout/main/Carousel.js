@@ -86,7 +86,7 @@ const Carousel = () => {
 
           <div className="carousel-inner rounded-3">
             <div className="carousel-item active wow animate__animated animate__fadeIn" data-wow-duration="1s">
-              <img
+              <img  loading="lazy"
                 src="/assets/Images/bnr3.jpeg"
                 className="d-block w-100"
                 alt="Slide 1"
@@ -95,7 +95,7 @@ const Carousel = () => {
               />
             </div>
             <div className="carousel-item wow animate__animated animate__fadeIn" data-wow-duration="1s">
-              <img
+              <img  loading="lazy"
                 src="/assets/Images/bnr2.png"
                 className="d-block w-100"
                 alt="Slide 2"
@@ -103,7 +103,7 @@ const Carousel = () => {
               />
             </div>
             <div className="carousel-item wow animate__animated animate__fadeIn" data-wow-duration="1s">
-              <img
+              <img  loading="lazy"
                 src="/assets/Images/bnr1.png"
                 className="d-block w-100"
                 alt="Slide 3"

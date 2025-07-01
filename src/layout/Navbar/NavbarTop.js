@@ -67,7 +67,7 @@ const NavbarTop = () => {
   return (
     <nav className="navbar navbar-expand-lg fixed-top">
       <div className="container-fluid">
-        <img
+        <img  loading="lazy"
           className="navbar-brand ms-4"
           style={{ width: "60px" }}
           src="/assets/Images/1002832919.png"

@@ -59,7 +59,7 @@ const blog = () => {
                     className="d-flex align-items-center pe-2"
                     style={{ width: "200px", justifyContent: "center" }}
                   >
-                    <img
+                    <img  loading="lazy"
                       src="/assets/Images/006.jpeg"
                       alt="..."
                       style={{
@@ -115,7 +115,7 @@ const blog = () => {
             >
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/005.jpeg"
                     className="card-img-top p-2"
                     alt="..."
@@ -147,7 +147,7 @@ const blog = () => {
               </div>
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/part-6.jpeg"
                     className="card-img-top p-2"
                     alt="..."
@@ -179,7 +179,7 @@ const blog = () => {
               </div>
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/003.png"
                     className="card-img-top p-2"
                     alt="..."
@@ -294,7 +294,7 @@ const blog = () => {
                     className="d-flex align-items-center pe-2"
                     style={{ width: "200px", justifyContent: "center" }}
                   >
-                    <img
+                    <img  loading="lazy"
                       src="/assets/Images/0006.jpeg"
                       alt="..."
                       style={{
@@ -315,7 +315,7 @@ const blog = () => {
             >
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/image (8).webp"
                     className="card-img-top p-2"
                     alt="..."
@@ -344,7 +344,7 @@ const blog = () => {
               </div>
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/_a_highly_realistic_3d_animated_illustration_in_a_pastel_green_and_warm_cream_color_palette_depicti_gi6hs9ektupr0o2nwnw1_10.png"
                     className="card-img-top p-2"
                     alt="..."
@@ -373,7 +373,7 @@ const blog = () => {
               </div>
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/IMG-20250629-WA0004.jpg"
                     className="card-img-top p-2"
                     alt="..."
@@ -445,7 +445,7 @@ const blog = () => {
                     className="d-flex align-items-center pe-2"
                     style={{ width: "200px", justifyContent: "center" }}
                   >
-                    <img
+                    <img  loading="lazy"
                       src="/assets/Images/IMG_4113.PNG"
                       alt="..."
                       style={{
@@ -500,7 +500,7 @@ const blog = () => {
             >
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/005.jpeg"
                     className="card-img-top p-2"
                     alt="..."
@@ -529,7 +529,7 @@ const blog = () => {
               </div>
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/IMG-20250629-WA0006.jpg"
                     className="card-img-top p-2"
                     alt="..."
@@ -558,7 +558,7 @@ const blog = () => {
               </div>
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/IMG-20250629-WA0008.jpg"
                     className="card-img-top p-2"
                     alt="..."
@@ -670,7 +670,7 @@ const blog = () => {
                     className="d-flex align-items-center pe-2"
                     style={{ width: "200px", justifyContent: "center" }}
                   >
-                    <img
+                    <img  loading="lazy"
                       src="/assets/Images/image-3.webp"
                       alt="..."
                       style={{
@@ -691,7 +691,7 @@ const blog = () => {
             >
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/005.jpeg"
                     className="card-img-top p-2"
                     alt="..."
@@ -720,7 +720,7 @@ const blog = () => {
               </div>
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/part-6.jpeg"
                     className="card-img-top p-2"
                     alt="..."
@@ -749,7 +749,7 @@ const blog = () => {
               </div>
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/003.png"
                     className="card-img-top p-2"
                     alt="..."
@@ -819,7 +819,7 @@ const blog = () => {
                     className="d-flex align-items-center pe-2"
                     style={{ width: "200px", justifyContent: "center" }}
                   >
-                    <img
+                    <img  loading="lazy"
                       src="/assets/Images/006.jpeg"
                       alt="..."
                       style={{
@@ -874,7 +874,7 @@ const blog = () => {
             >
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/005.jpeg"
                     className="card-img-top p-2"
                     alt="..."
@@ -903,7 +903,7 @@ const blog = () => {
               </div>
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/part-6.jpeg"
                     className="card-img-top p-2"
                     alt="..."
@@ -932,7 +932,7 @@ const blog = () => {
               </div>
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/003.png"
                     className="card-img-top p-2"
                     alt="..."
@@ -1041,7 +1041,7 @@ const blog = () => {
                     className="d-flex align-items-center pe-2"
                     style={{ width: "200px", justifyContent: "center" }}
                   >
-                    <img
+                    <img  loading="lazy"
                       src="/assets/Images/0006.jpeg"
                       alt="..."
                       style={{

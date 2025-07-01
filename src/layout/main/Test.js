@@ -199,7 +199,7 @@ const Test = () => {
                         }
                       />
                     )}
-                    <img
+                    <img  loading="lazy"
                       src={src}
                       alt={`slide-${idx}`}
                       style={{

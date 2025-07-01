@@ -228,7 +228,7 @@ const VIP = () => {
                   <div className={`card h-100 shadow-sm ${plan.highlight ? "border-custom border-2" : "bg-custom"}`}>
                     <div className="card-body text-center">
                       {plan.image && (
-                        <img
+                        <img  loading="lazy"
                           src={plan.image}
                           alt={plan.title}
                           className="mb-3 rounded-circle"
@@ -273,7 +273,7 @@ const VIP = () => {
   style={{ backgroundColor: "#fff" }}
 >
   {plan.backImage && (
- <img
+ <img  loading="lazy"
   src={plan.backImage}
   alt="راهنما"
   className="mb-3"

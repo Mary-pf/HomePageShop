@@ -35,7 +35,7 @@ function Header() {
         </Link>
 
         <div>
-          <img src="/assets/Images/logo (2).png" alt="logo" className="header-logo" />
+          <img  loading="lazy" src="/assets/Images/logo (2).png" alt="logo" className="header-logo" />
         </div>
 
         <span>{today}</span>

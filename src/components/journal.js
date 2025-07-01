@@ -55,7 +55,7 @@ const Journal = () => {
                     className="d-flex align-items-center pe-2"
                     style={{ width: "200px", justifyContent: "center" }}
                   >
-                    <img
+                    <img  loading="lazy"
                       src="/assets/Images/006.jpeg"
                       alt="..."
                       style={{
@@ -111,7 +111,7 @@ const Journal = () => {
             >
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/005.jpeg"
                     className="card-img-top p-2"
                     alt="..."
@@ -143,7 +143,7 @@ const Journal = () => {
               </div>
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/part-6.jpeg"
                     className="card-img-top p-2"
                     alt="..."
@@ -175,7 +175,7 @@ const Journal = () => {
               </div>
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
-                  <img
+                  <img  loading="lazy"
                     src="/assets/Images/003.png"
                     className="card-img-top p-2"
                     alt="..."
@@ -290,7 +290,7 @@ const Journal = () => {
                     className="d-flex align-items-center pe-2"
                     style={{ width: "200px", justifyContent: "center" }}
                   >
-                    <img
+                    <img  loading="lazy"
                       src="/assets/Images/0006.jpeg"
                       alt="..."
                       style={{

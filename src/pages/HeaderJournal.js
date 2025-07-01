@@ -18,7 +18,7 @@ function HeaderJournal() {
           www.braintest.ir
         </Link>
   <div>
-          <img
+          <img  loading="lazy"
             src="/assets/Images/logo (2).png"
             alt="logo"
             style={{ width: "90px" }}

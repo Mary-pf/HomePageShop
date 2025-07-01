@@ -46,7 +46,7 @@ const Footer = () => {
                 </h6>
                 <ul className="text-light work">
                   <li>
-                    <img
+                    <img  loading="lazy"
                       src="/assets/Images/logoSharif.png"
                       className="logo-p"
                       alt="لوگوی دانشگاه صنعتی شریف"
@@ -56,7 +56,7 @@ const Footer = () => {
                     </Link>
                   </li>
                   <li className="my-2">
-                    <img
+                    <img  loading="lazy"
                       src="/assets/Images/logoAmirKabir.png"
                       className="logo-p"
                       alt="لوگوی دانشگاه صنعتی امیرکبیر"
@@ -66,7 +66,7 @@ const Footer = () => {
                     </Link>
                   </li>
                   <li>
-                    <img
+                    <img  loading="lazy"
                       src="/assets/Images/logo1.png"
                       className="logo-p"
                       alt="لوگوی کلینیک مغز و شناخت"

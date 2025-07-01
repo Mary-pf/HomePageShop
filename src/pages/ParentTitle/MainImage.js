@@ -2,7 +2,7 @@ function MainImage() {
   return (
     <>
       <div className="position-relative">
-        <img
+        <img  loading="lazy"
           src="/assets/Images/journal2.jpeg"
           alt="..."
           className="img-fluid w-100"

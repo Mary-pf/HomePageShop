@@ -7,7 +7,7 @@ const Plan = () => {
         <div className="plan row align-items-center px-2">
           <div className="col-md-6 mt-5">
             <div>
-              <img
+              <img  loading="lazy"
                 src="/assets/Images/plan-2.png"
                 className="plan-pic"
                 alt="..."
