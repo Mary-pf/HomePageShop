@@ -11,7 +11,6 @@ function MainImage() {
           style={{
             width: "100rem",
             maxHeight: "30rem",
-            // opacity: 0.8,
             display: "block",
             marginRight: "auto",
           }}
@@ -22,34 +21,34 @@ function MainImage() {
           className="position-absolute top-50 translate-middle-y d-flex flex-column align-items-start"
           style={{ right: "2rem", gap: "0.5rem" }}
         >
-          <div className="fs-5 fw-bold mb-2">
+          <div
+            className="fs-5 fw-bold mb-2"
+            style={{
+              fontSize: "clamp(1rem, 3vw, 2rem)",  // متن کوچکتر
+              lineHeight: 1.2,
+            }}
+          >
             سفر آموزشی ما از اینجا آغاز می‌شود:
           </div>
 
-          <Link
-            href="#section1"
-            className="fs-6 text-decoration-none hover-underline"
-          >
-            - چرا این همکاری فرصت طلایی شماست؟
-          </Link>
-          <Link
-            href="#section2"
-            className="fs-6 text-decoration-none hover-underline"
-          >
-            - عضویت در شبکه پیشرو روانشناسان ایران
-          </Link>
-          <Link
-            href="#section3"
-            className="fs-6 text-decoration-none hover-underline"
-          >
-            - دسترسی به آزمون‌های معتبر و اقتصادی
-          </Link>
-          <Link
-            href="#section4"
-            className="fs-6 text-decoration-none hover-underline"
-          >
-            - همکاری ویژه و استثنایی با BRAINTEST!
-          </Link>
+          {[
+            ["#section1", "چرا این همکاری فرصت طلایی شماست؟"],
+            ["#section2", "عضویت در شبکه پیشرو روانشناسان ایران"],
+            ["#section3", "دسترسی به آزمون‌های معتبر و اقتصادی"],
+            ["#section4", "همکاری ویژه و استثنایی با BRAINTEST!"],
+          ].map(([href, text]) => (
+            <Link
+              key={href}
+              href={href}
+              className="text-decoration-none hover-underline"
+              style={{
+                fontSize: "clamp(0.75rem, 2.5vw, 1rem)",  // متن کوچکتر
+                lineHeight: 1.3,
+              }}
+            >
+              – {text}
+            </Link>
+          ))}
         </div>
       </div>
 

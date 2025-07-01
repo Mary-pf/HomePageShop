@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react";
 import dayjs from "dayjs";
 import jalaliday from "jalaliday";
 import Link from "next/link";
@@ -6,6 +7,19 @@ dayjs.extend(jalaliday);
 
 function Header() {
   const today = dayjs().calendar("jalali").locale("fa").format("D MMMM YYYY");
+  const fullText = `" همکاری استراتژیک با روانشناسان"`;
+  const [visibleChars, setVisibleChars] = useState(0);
+
+  useEffect(() => {
+    const speed = 90;
+    let i = 0;
+    const timer = setInterval(() => {
+      i++;
+      if (i > fullText.length) clearInterval(timer);
+      else setVisibleChars(i);
+    }, speed);
+    return () => clearInterval(timer);
+  }, [fullText]);
 
   return (
     <div className="text-center py-2 border-bottom">
@@ -19,7 +33,7 @@ function Header() {
           www.braintest.ir
         </Link>
 
-  <div>
+        <div>
           <img
             src="/assets/Images/logo (2).png"
             alt="logo"
@@ -29,11 +43,21 @@ function Header() {
 
         <span>{today}</span>
       </div>
-     
-      
-      <div className="bg-light py-2 my-2">
-        <h1 className="display-4 fw-bold py-5 typewriter">
-          {`" همکاری استراتژیک با روانشناسان"`}
+
+      <div className="bg-light py-2 my-2 px-3">
+        <h1
+          className="display-4 fw-bold typewriter py-5"
+          style={{
+            whiteSpace: "normal",
+            overflowWrap: "break-word",
+            wordBreak: "break-word",
+            direction: "rtl",
+            textAlign: "center",
+            fontSize: "40px",
+            lineHeight: 1.3,
+          }}
+        >
+          {fullText.slice(0, visibleChars)}
         </h1>
       </div>
     </div>

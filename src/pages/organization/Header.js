@@ -1,21 +1,40 @@
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import HeaderJournal from "../HeaderJournal";
 
-
 function Header() {
+  const fullText = `"تعهد سازمانی چیست؟"`;
+  const [visibleChars, setVisibleChars] = useState(0);
+
+  useEffect(() => {
+    const speed = 90;
+    let i = 0;
+    const timer = setInterval(() => {
+      i++;
+      if (i > fullText.length) clearInterval(timer);
+      else setVisibleChars(i);
+    }, speed);
+    return () => clearInterval(timer);
+  }, [fullText]);
 
   return (
     <div className="text-center py-2 border-bottom">
       <HeaderJournal />
-      
-      <div className="bg-light py-2 my-2">
-        <h6
-          className="display-4 fw-bold py-5 typewriter"
-          style={{ fontSize: "40px" }}
-        >
- {"\"تعهد سازمانی چیست؟\""}
+
+      <div className="bg-light py-2 my-2 px-3">
+        <h6 className="display-4 fw-bold typewriter py-5">
+          {fullText.slice(0, visibleChars)}
         </h6>
       </div>
+
+      <style jsx>{`
+        
+        @media (max-width: 576px) {
+          .typewriter {
+            font-size: 22px !important;
+          }
+        }
+      `}</style>
     </div>
   );
 }

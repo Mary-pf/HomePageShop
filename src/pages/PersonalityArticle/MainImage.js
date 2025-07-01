@@ -21,7 +21,7 @@ function MainImage() {
           className="position-absolute top-50 translate-middle-y d-flex flex-column align-items-start"
           style={{ right: "2rem", gap: "0.5rem" }}
         >
-          <div className="fs-5 fw-bold mb-2">
+          <div className="fs-5 fw-bold mb-2" style={{marginTop: "100px"}}>
             سفر آموزشی ما از اینجا آغاز می‌شود:
           </div>
 

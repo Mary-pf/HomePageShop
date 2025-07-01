@@ -5,27 +5,28 @@ import { FaPlus, FaMinus, FaLightbulb } from "react-icons/fa";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { TbArrowBackUpDouble } from "react-icons/tb";
 import "./cognitiveMap.css"
+import Link from "next/link";
 
 
 const initialExams = [
-  { id: 1, title: "IVA2", description: "ارزیابی دامنه توجه دیداری و شنیداری", price: 500000, image: "/assets/dash/IVA2.png", category: ["تخصصی", "ویژه کلینیک‌ها"], desc: "آزمون کامپیوتری IVA-2، روشی حرفه‌ای برای سنجش تمرکز و تشخیص دقیق ADHD بر پایه معیارهای DSM-5" },
-  { id: 2, title: "YEMSQ", description: "طرحواره ناسازگار", price: 210000, image: "/assets/dash/YEMSQ.png", category: ["تخصصی", "ویژه کلینیک‌ها"], desc: "پرسش‌نامه طرحواره‌های یانگ (YEMSQ)، راهی علمی و دقیق برای شناسایی ریشه‌های فکری و احساسی ناسازگار، کلیک کنید و یک قدم به خودشناسی عمیق‌تر و تغییر پایدار نزدیک‌تر شوید!" },
-  { id: 3, title: "NEO", description: "شخصیت نئو", price: 210000, image: "/assets/dash/NEO.png", category: ["بزرگسالان 16 سال و بزرگتر", "ویژه کلینیک‌ها"], desc: "آزمون شخصیت نئو (NEO)، یکی از دقیق‌ترین ابزارهای سنجش شخصیت بر پایه مدل پنج‌عاملی (Big Five) ، کلیک کنید و ابعاد پنهان شخصیتت رو کشف کنید! " },
-  { id: 4, title: "GARDNER", description: "هوش چندگانه گاردنر", price: 210000, image: "/assets/dash/GARDNER.png", category: ["ویژه مدارس", "کودک و نوجوان"], desc: "آزمون گاردنر، راهی برای کشف نوع هوش غالب تو؛ از منطق تا موسیقی و ارتباطات! کلیک کنید و هوش منحصربه‌فردتون رو بشناسید!"  },
-  { id: 5, title: "MMPI", description: "شخصیت مینه سوتا", price: 210000, image: "/assets/dash/MMPI.png", category: ["بزرگسالان 16 سال و بزرگتر", "ویژه کلینیک‌ها"], desc: "آزمون MMPI، معتبرترین ابزار سنجش شخصیت و اختلالات روانی در روان‌شناسی بالینی ،  کلیک کنید و نگاهی عمیق‌تر به ویژگی‌های درونی‌ خود بندازید!" },
-  { id: 6, title: "SII", description: "رغبت سنج شغلی و تحصیلی استرانگ", price: 210000, image: "/assets/dash/SII.png", category: ["ویژه مدارس", "بزرگسالان 16 سال و بزرگتر"], desc: "تست استرانگ SII، ابزاری معتبر برای شناسایی علایق حرفه‌ای و انتخاب مسیر شغلی مناسب، برای آشنایی بیشتر کلیک کنید." },
-  { id: 7, title: "MCMI", description: "چند محوری میلون ۴", price: 210000, image: "/assets/dash/MCMI.png", category: ["بزرگسالان 16 سال و بزرگتر", "تخصصی"], desc: "تست میلون ۴، راهی دقیق برای شناخت عمیق شخصیت و وضعیت روانی، کلیک کنید و دیدی تازه به خودتان پیدا کنید!" },
-  { id: 8, title: "HOLLAND", description: "هالند", price: 210000, image: "/assets/dash/HOLLAND.png", category: ["بزرگسالان 16 سال و بزرگتر", "ویژه مدارس"], desc: "آزمون هالند، ابزاری معتبر برای شناسایی تیپ شخصیتی شغلی و انتخاب مسیر حرفه‌ای هماهنگ با علایق، کلیک کنید و ببینید چه شغل‌هایی مناسب شخصیت شماست!" },
-  { id: 9, title: "MBTI", description: "سنخ‌نمای شخصیتی مایرز-بریگز", price: 80000, image: "/assets/dash/MBTI.png", category: ["ویژه مدارس" , "بزرگسالان 16 سال و بزرگتر"], desc: "تست MBTI نشان می‌دهد چطور فکر می‌کنید، تصمیم می‌گیرید و با دیگران تعامل دارید،  آماده‌ هستین تیپ شخصیتتان را کشف کنید و بهتر با خود و دیگران کنار بیاید؟" },
-  { id: 10, title: "BNQ", description: "نیازهای اساسی گلاسر", price: 80000, image: "/assets/dash/BNQ.png", category: ["کودک و نوجوان", "ویژه مدارس"], desc: "تست گلاسر (BNQ)، ابزاری برای سنجش نیازهای بنیادی انسان بر اساس تئوری انتخاب، کلیک کنید تا بیشتر آشنا شوید!" },
-  { id: 11, title: "CAQ", description: "اضطراب کتل", price: 80000, image: "/assets/dash/CAQ.png",   category: ["بزرگسالان 16 سال و بزرگتر", "کودک و نوجوان", "ویژه کلینیک‌ها"], desc: "تست اضطراب کتل، ابزاری دقیق برای سنجش اضطراب پنهان و موقعیتی، کلیک کنید و میزان اضطراب را علمی و قابل اعتماد ارزیابی کنید!" },
-  { id: 12, title: "RCPM", description: "هوش ریون کودکان", price: 30000, image: "/assets/dash/RCPM.png", category: "کودک و نوجوان", desc: "تست هوش ریون، ابزاری استاندارد برای سنجش هوش غیرکلامی و استدلال منطقی، کلیک کنید و توانایی‌های شناختی را به‌صورت دقیق ارزیابی کنید!" },
-  { id: 13, title: "APM", description: "هوش ریون پیشرفته", price: 30000, image: "/assets/dash/APM.png", category: "بزرگسالان 16 سال و بزرگتر", desc: "تست ریون، یکی از معتبرترین ابزارهای سنجش هوش غیرکلامی و تفکر انتزاعی، کلیک کنید و با نسخه پیشرفته آن، توانایی‌های شناختی خود را دقیق‌تر بسنجید!" },
-  { id: 14, title: "EPT", description: "شخصیت کارآفرین", price: 80000, image: "/assets/dash/EPT.png", category: ["بزرگسالان 16 سال و بزرگتر", "ویژه مدارس"], desc: "تست EPT، ابزاری دقیق برای ارزیابی نحوه پردازش و مدیریت احساسات، کلیک کنید و درک بهتری از هوش هیجانی خود به دست آورید!" },
-  { id: 15, title: "BARON", description: "هوش هیجانی بار-آن", price: 80000, image: "/assets/dash/BARON.png", category: "بزرگسالان 16 سال و بزرگتر", desc: "آزمون بارون، ابزاری معتبر برای سنجش هوش هیجانی و مهارت‌های اجتماعی، کلیک کنید و سطح هوش هیجانی خود را کشف کنید!" },
-  { id: 16, title: "CDI", description: "افسردگی کودکان و نوجوانان ماریاکواس", price: 80000, image: "/assets/dash/CDI.png", category: ["کودک و نوجوان", "ویژه کلینیک‌ها"], desc: "پرسشنامه افسردگی کودکان (CDI)، ابزاری معتبر برای شناسایی علائم افسردگی در کودکان و نوجوانان، کلیک کنید و سلامت روان فرزندان را بهتر ارزیابی کنید!" },
-  { id: 17, title: "BDI", description: "افسردگی بک ۲", price: 80000, image: "/assets/dash/BDI.jpeg", category: "بزرگسالان 16 سال و بزرگتر", desc: "پرسشنامه بک (BDI)، ابزار دقیق سنجش شدت افسردگی، کلیک کنید و حال روانی خود را بسنجید!" },
-  { id: 18, title: "MOCI", description: "وسواس فکری-عملی مادزلی", price: 80000, image: "/assets/dash/MOCI.png", category: ["بزرگسالان 16 سال و بزرگتر", ",ویژه کلینیک‌ها"], desc: "آزمون MOCI، ابزار تخصصی سنجش وسواس فکری-عملی، کلیک کنید و وسواس خود را ارزیابی کنید!" },
+  { id: 1,  slug: "iva2", title: "IVA2", description: "ارزیابی دامنه توجه دیداری و شنیداری", price: 500000, image: "/assets/dash/IVA2.png", category: ["تخصصی", "ویژه کلینیک‌ها"], desc: "آزمون کامپیوتری IVA-2، روشی حرفه‌ای برای سنجش تمرکز و تشخیص دقیق ADHD بر پایه معیارهای DSM-5" },
+  { id: 2, slug:"yemsq", title: "YEMSQ", description: "طرحواره ناسازگار", price: 210000, image: "/assets/dash/YEMSQ.png", category: ["تخصصی", "ویژه کلینیک‌ها"], desc: "پرسش‌نامه طرحواره‌های یانگ (YEMSQ)، راهی علمی و دقیق برای شناسایی ریشه‌های فکری و احساسی ناسازگار، کلیک کنید و یک قدم به خودشناسی عمیق‌تر و تغییر پایدار نزدیک‌تر شوید!" },
+  { id: 3, slug:"neo", title: "NEO", description: "شخصیت نئو", price: 210000, image: "/assets/dash/NEO.png", category: ["بزرگسالان 16 سال و بزرگتر", "ویژه کلینیک‌ها"], desc: "آزمون شخصیت نئو (NEO)، یکی از دقیق‌ترین ابزارهای سنجش شخصیت بر پایه مدل پنج‌عاملی (Big Five) ، کلیک کنید و ابعاد پنهان شخصیتت رو کشف کنید! " },
+  { id: 4,  slug: "gardner", title: "GARDNER", description: "هوش چندگانه گاردنر", price: 210000, image: "/assets/dash/GARDNER.png", category: ["ویژه مدارس", "کودک و نوجوان"], desc: "آزمون گاردنر، راهی برای کشف نوع هوش غالب تو؛ از منطق تا موسیقی و ارتباطات! کلیک کنید و هوش منحصربه‌فردتون رو بشناسید!"  },
+  { id: 5,  slug: "mmpi", title: "MMPI", description: "شخصیت مینه سوتا", price: 210000, image: "/assets/dash/MMPI.png", category: ["بزرگسالان 16 سال و بزرگتر", "ویژه کلینیک‌ها"], desc: "آزمون MMPI، معتبرترین ابزار سنجش شخصیت و اختلالات روانی در روان‌شناسی بالینی ،  کلیک کنید و نگاهی عمیق‌تر به ویژگی‌های درونی‌ خود بندازید!" },
+  { id: 6,  slug: "sii", title: "SII", description: "رغبت سنج شغلی و تحصیلی استرانگ", price: 210000, image: "/assets/dash/SII.png", category: ["ویژه مدارس", "بزرگسالان 16 سال و بزرگتر"], desc: "تست استرانگ SII، ابزاری معتبر برای شناسایی علایق حرفه‌ای و انتخاب مسیر شغلی مناسب، برای آشنایی بیشتر کلیک کنید." },
+  { id: 7,  slug: "mcmi", title: "MCMI", description: "چند محوری میلون ۴", price: 210000, image: "/assets/dash/MCMI.png", category: ["بزرگسالان 16 سال و بزرگتر", "تخصصی"], desc: "تست میلون ۴، راهی دقیق برای شناخت عمیق شخصیت و وضعیت روانی، کلیک کنید و دیدی تازه به خودتان پیدا کنید!" },
+  { id: 8,  slug: "holland", title: "HOLLAND", description: "هالند", price: 210000, image: "/assets/dash/HOLLAND.png", category: ["بزرگسالان 16 سال و بزرگتر", "ویژه مدارس"], desc: "آزمون هالند، ابزاری معتبر برای شناسایی تیپ شخصیتی شغلی و انتخاب مسیر حرفه‌ای هماهنگ با علایق، کلیک کنید و ببینید چه شغل‌هایی مناسب شخصیت شماست!" },
+  { id: 9,  slug: "mbti", title: "MBTI", description: "سنخ‌نمای شخصیتی مایرز-بریگز", price: 80000, image: "/assets/dash/MBTI.png", category: ["ویژه مدارس" , "بزرگسالان 16 سال و بزرگتر"], desc: "تست MBTI نشان می‌دهد چطور فکر می‌کنید، تصمیم می‌گیرید و با دیگران تعامل دارید،  آماده‌ هستین تیپ شخصیتتان را کشف کنید و بهتر با خود و دیگران کنار بیاید؟" },
+  { id: 10,  slug: "bnq", title: "BNQ", description: "نیازهای اساسی گلاسر", price: 80000, image: "/assets/dash/BNQ.png", category: ["کودک و نوجوان", "ویژه مدارس"], desc: "تست گلاسر (BNQ)، ابزاری برای سنجش نیازهای بنیادی انسان بر اساس تئوری انتخاب، کلیک کنید تا بیشتر آشنا شوید!" },
+  { id: 11,  slug: "caq", title: "CAQ", description: "اضطراب کتل", price: 80000, image: "/assets/dash/CAQ.png",   category: ["بزرگسالان 16 سال و بزرگتر", "کودک و نوجوان", "ویژه کلینیک‌ها"], desc: "تست اضطراب کتل، ابزاری دقیق برای سنجش اضطراب پنهان و موقعیتی، کلیک کنید و میزان اضطراب را علمی و قابل اعتماد ارزیابی کنید!" },
+  { id: 12,  slug: "rcpm", title: "RCPM", description: "هوش ریون کودکان", price: 30000, image: "/assets/dash/RCPM.png", category: "کودک و نوجوان", desc: "تست هوش ریون، ابزاری استاندارد برای سنجش هوش غیرکلامی و استدلال منطقی، کلیک کنید و توانایی‌های شناختی را به‌صورت دقیق ارزیابی کنید!" },
+  { id: 13,  slug: "apm", title: "APM", description: "هوش ریون پیشرفته", price: 30000, image: "/assets/dash/APM.png", category: "بزرگسالان 16 سال و بزرگتر", desc: "تست ریون، یکی از معتبرترین ابزارهای سنجش هوش غیرکلامی و تفکر انتزاعی، کلیک کنید و با نسخه پیشرفته آن، توانایی‌های شناختی خود را دقیق‌تر بسنجید!" },
+  { id: 14,  slug: "ept", title: "EPT", description: "شخصیت کارآفرین", price: 80000, image: "/assets/dash/EPT.png", category: ["بزرگسالان 16 سال و بزرگتر", "ویژه مدارس"], desc: "تست EPT، ابزاری دقیق برای ارزیابی نحوه پردازش و مدیریت احساسات، کلیک کنید و درک بهتری از هوش هیجانی خود به دست آورید!" },
+  { id: 15,  slug: "baron", title: "BARON", description: "هوش هیجانی بار-آن", price: 80000, image: "/assets/dash/BARON.png", category: "بزرگسالان 16 سال و بزرگتر", desc: "آزمون بارون، ابزاری معتبر برای سنجش هوش هیجانی و مهارت‌های اجتماعی، کلیک کنید و سطح هوش هیجانی خود را کشف کنید!" },
+  { id: 16,  slug: "cdi", title: "CDI", description: "افسردگی کودکان و نوجوانان ماریاکواس", price: 80000, image: "/assets/dash/CDI.png", category: ["کودک و نوجوان", "ویژه کلینیک‌ها"], desc: "پرسشنامه افسردگی کودکان (CDI)، ابزاری معتبر برای شناسایی علائم افسردگی در کودکان و نوجوانان، کلیک کنید و سلامت روان فرزندان را بهتر ارزیابی کنید!" },
+  { id: 17,  slug: "bdi", title: "BDI", description: "افسردگی بک ۲", price: 80000, image: "/assets/dash/BDI.jpeg", category: "بزرگسالان 16 سال و بزرگتر", desc: "پرسشنامه بک (BDI)، ابزار دقیق سنجش شدت افسردگی، کلیک کنید و حال روانی خود را بسنجید!" },
+  { id: 18,  slug: "moci", title: "MOCI", description: "وسواس فکری-عملی مادزلی", price: 80000, image: "/assets/dash/MOCI.png", category: ["بزرگسالان 16 سال و بزرگتر", ",ویژه کلینیک‌ها"], desc: "آزمون MOCI، ابزار تخصصی سنجش وسواس فکری-عملی، کلیک کنید و وسواس خود را ارزیابی کنید!" },
 ];
 
 const categories = [
@@ -198,7 +199,6 @@ const Courses = () => {
   راهنما
 </button>
 
-
                         </div>
           
                   <p className="card-text fw-bold small">
@@ -292,22 +292,28 @@ const Courses = () => {
                 </div>
               </div>
               
-                  <div className="flip-card-back bg-back text-white p-4 rounded">
-                    <p className="mb-3" style={{fontSize: "13px"}}>
-                      <strong>{exam.desc}</strong> 
-                      
-                    </p>
+              <div className="flip-card-back bg-back text-white p-4 rounded">
+  <p className="mb-3" style={{ fontSize: "13px" }}>
+    <strong>{exam.desc}</strong>
+  </p>
 
-                    <button className="btn btn-light btn-sm">                      معرفی آزمون</button>
+  {/* ← اینجا دکمه معرفی آزمون */}
+  <Link
+    href={`/tests/${exam.slug}`}
+    className="btn btn-light btn-sm"
+  >
+    معرفی آزمون
+  </Link>
 
-                           <button
-                  className="btn btn-sm mt-2"
-                  onClick={() => toggleFlip(exam.id)}
-                  style={{ transform: "rotateX(180deg)", transition: "transform 0.6s ease" }}
-                >
-                  <TbArrowBackUpDouble size={32} color="#fff" />
-                </button>
-                  </div>
+  <button
+    className="btn btn-sm mt-2"
+    onClick={() => toggleFlip(exam.id)}
+    style={{ transform: "rotateX(180deg)", transition: "transform 0.6s ease" }}
+  >
+    <TbArrowBackUpDouble size={32} color="#fff" />
+  </button>
+</div>
+
             </div>
             </div>
             </div>

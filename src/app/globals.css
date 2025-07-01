@@ -138,6 +138,10 @@ html, body {
   }
 }
 
+.wow{
+  visibility: visible !important;
+}
+
 
 @keyframes shimmerRotate {
   0% { transform: rotateX(0deg) rotateY(0deg); }
@@ -2135,7 +2139,8 @@ body.dark .bg-custom{
 
 @media (max-width: 600px) {
   .exam .card {
-    padding: 1rem !important; /* کمتر از حالت دسکتاپ */
+    padding: 1rem !important;
+    margin-right: 10px !important;
     font-size: 0.9rem !important;
   }
   .exam .card i.icon-style {
@@ -2152,6 +2157,38 @@ body.dark .bg-custom{
     padding: 0.25rem 0.5rem !important;
   }
 }
+
+/*  */
+.typewriter {
+  /* حذف no-wrap */
+  /* white-space: nowrap; */
+
+  /* اجازه‌ی شکست خودکار متن */
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+
+  /* اگر display:inline-block است، بهتر است بلاک باشد */
+  display: inline-block;
+  max-width: 100%;      /* حداکثر عرض به اندازهٔ والد */
+
+  /* افکت تایپ: طول انیمیشن و مراحل بر اساس تعداد کاراکتر */
+  /* فرض می‌کنیم متغیر --characters در جاوااسکریپت ست می‌شود */
+  animation:
+    typing var(--duration, 4s) steps(var(--characters)) forwards,
+    blink-caret 0.75s step-end infinite;
+}
+
+/* آنیمیشن تایپ */
+@keyframes typing {
+  from { width: 0; }
+  to   { width: 100%; }  /* می‌تواند auto هم باشد */
+}
+
+/* چشمک‌زدن کرسر */
+@keyframes blink-caret {
+  50% { border-right-color: transparent; }
+}
+
 
 
 
