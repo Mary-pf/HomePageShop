@@ -7,11 +7,12 @@ import "./cognitiveMap.css"
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { TbArrowBackUpDouble } from "react-icons/tb";
 import Shop from "./shop";
+import Link from "next/link";
 
-// لیست آزمون‌ها با دسته‌بندی
 const initialExams = [
   {
     id: 1,
+    slug: "talent",
     title: "مسیرشناس (استعدادیابی)",
     description: "مناسب تمامی گروه‌های سنی",
     price: 500000,
@@ -21,6 +22,7 @@ const initialExams = [
   },
   {
     id: 2,
+    slug: "teacher-student-13plus",
     title: "گام‌های مشترک (تعامل معلم و دانش‌آموز)",
     description: "۱۳ سال و بزرگتر",
     price: 210000,
@@ -30,6 +32,7 @@ const initialExams = [
   },
   {
     id: 3,
+    slug: "teacher-student-under13",
     title: "گام‌های مشترک (تعامل معلم و دانش‌آموز)",
     description: "کوچکتر از ۱۳ سال",
     price: 210000,
@@ -39,6 +42,7 @@ const initialExams = [
   },
   {
     id: 4,
+    slug: "parent-child-16plus",
     title: "راز فرزندان (تعامل والدین و فرزند)",
     description: "16 سال و بزرگتر",
     price: 210000,
@@ -48,6 +52,7 @@ const initialExams = [
   },
   {
     id: 5,
+    slug: "school-entrance-middle",
     title: "نخبگان فردا ",
     description: "(گزینش مدارس - متوسطه اول)",
     price: 210000,
@@ -57,6 +62,7 @@ const initialExams = [
   },
   {
     id: 6,
+    slug: "school-entrance-primary",
     title: "نخبگان فردا ",
     description: "(گزینش مدارس - دبستان)",
     price: 210000,
@@ -66,6 +72,7 @@ const initialExams = [
   },
   {
     id: 7,
+    slug: "school-entrance-high",
     title: "نخبگان فردا ",
     description: "(گزینش مدارس - متوسطه دوم)",
     price: 210000,
@@ -75,6 +82,7 @@ const initialExams = [
   },
   {
     id: 8,
+    slug:"study-path",
     title: "مسیر شناخت",
     description: "آینده‌ساز: کشف استعدادها برای انتخاب رشته",
     price: 210000,
@@ -85,6 +93,7 @@ const initialExams = [
   },
   {
     id: 9,
+    slug:"family-mirror",
     title: "آینه خانواده ",
     description: "(شناخت و پرورش روابط خانوادگی)",
     price: 80000,
@@ -95,6 +104,7 @@ const initialExams = [
   },
   {
     id: 10,
+    slug:"conscious",
     title: "شروع آگاهانه ",
     description: "آمادگی برای فرزندآوری",
     price: 80000,
@@ -105,6 +115,7 @@ const initialExams = [
   },
   {
     id: 11,
+    slug:"golden-path",
     title: "مسیر شناخت",
     description: "مسیر طلایی کنکور",
     price: 80000,
@@ -115,6 +126,7 @@ const initialExams = [
   },
   {
     id: 12,
+    slug:"organization-stars",
     title: "ستاره‌های سازمان",
     description: "گزینش نیروی انسانی برتر",
     price: 30000,
@@ -125,6 +137,7 @@ const initialExams = [
   },
   {
     id: 13,
+    slug:"life-companion",
     title: "همسفر زندگی",
     description: "مشاوره پیش از ازدواج",
     price: 30000,
@@ -135,6 +148,7 @@ const initialExams = [
   },
   {
     id: 14,
+    slug:"parents-world",
     title: "سفر به دنیای والدین",
     description: "شناخت فرزندان از والدین",
     price: 80000,
@@ -145,6 +159,7 @@ const initialExams = [
   },
   {
     id: 15,
+    slug:"love-journey",
     title: "سفر به دنیای عشق:",
     description: "کشف رازهای روابط عاطفی",
     price: 80000,
@@ -154,6 +169,7 @@ const initialExams = [
     desc: "پکیج «سفر به دنیای عشق» به شما کمک می‌کند روابط عاشقانه‌تان را بهتر بفهمید، مهارت‌های ارتباطی را یاد بگیرید و با افزایش تفاهم و اعتماد، رابطه‌ای پایدار و پرمحبت بسازید."
   },
 ];
+
 
 const toPersianDigits = (num) =>
   num.toString().replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]);
@@ -453,7 +469,9 @@ const CognitiveMap = () => {
                       
                     </p>
 
-                    <button className="btn btn-light btn-sm">                      معرفی آزمون</button>
+                    <Link href={`/tests/${exam.slug}`} className="btn btn-light btn-sm">
+                                         معرفی
+                    </Link>
 
                     <button
   className="btn btn-sm mt-2"

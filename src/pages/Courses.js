@@ -118,7 +118,6 @@ const Courses = () => {
   return (
     <div className="container my-4" dir="rtl">
       <h2 className="mb-4 text-center">آزمون‌های روانشناختی</h2>
-
       {/* دسته‌بندی‌ها */}
    <div
         className="d-flex justify-content-center overflow-auto gap-2 mb-4 px-2 py-1"
@@ -297,11 +296,7 @@ const Courses = () => {
     <strong>{exam.desc}</strong>
   </p>
 
-  {/* ← اینجا دکمه معرفی آزمون */}
-  <Link
-    href={`/tests/${exam.slug}`}
-    className="btn btn-light btn-sm"
-  >
+  <Link href={`/tests/${exam.slug}`} className="btn btn-light btn-sm">
     معرفی آزمون
   </Link>
 

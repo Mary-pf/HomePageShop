@@ -2189,6 +2189,122 @@ body.dark .bg-custom{
   50% { border-right-color: transparent; }
 }
 
+.pastel-btn {
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+}
+
+.pastel-btn:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+.pastel-blue {
+  background-color: #d0e8f2;
+  color: #205375;
+}
+
+.pastel-blue:hover {
+  background-color: #c2deeb;
+}
+
+.pastel-green {
+  background-color: #b9e4c9;
+  color: #2d5c4e;
+}
+
+.pastel-green:hover {
+  background-color: #a7dab8;
+}
+
+.icon-flip-y {
+  transform: rotateY(180deg);
+  display: inline-block;
+}
+
+/* صفر کردن padding و margin لیست */
+aside ul {
+  padding-left: 0;
+  margin: 0;
+}
+
+aside ul li {
+  padding: 0;
+  margin-bottom: 0.5rem; /* فاصله بین آیتم‌ها */
+  list-style: none;
+}
+
+/* لینک‌ها */
+aside ul li a {
+  display: block;      /* لینک تمام عرض رو می‌گیره */
+  width: 100%;
+  padding: 0.5rem 1rem; /* مشابه px-3 py-2 */
+  border-radius: 0.5rem;
+  color: #666;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease, font-weight 0.3s ease;
+  cursor: pointer;
+}
+
+/* هاور */
+aside ul li a:hover {
+  background-color: #d4ecf7;
+  color: #2b4f63;
+}
+
+/* استایل لینک فعال */
+aside ul li a.active {
+  background-color: #d4ecf7;
+  color: #2b4f63;
+  font-weight: 700;
+}
+
+aside ul li a {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  color: #666;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+}
+aside ul li a:hover {
+  background-color: #d4ecf7;
+  color: #2b4f63;
+}
+aside ul li a.active {
+  background-color: #d4ecf7;
+  color: #2b4f63;
+  font-weight: 700;
+}
+
+/* در موبایل ستون‌بندی 2 ستونه رو تک ستون کن */
+@media (max-width: 767.98px) {
+  .text-columns {
+    column-count: 1 !important;
+  }
+}
+
+/* ستون‌های متن در دسکتاپ 2 ستونه */
+.text-columns {
+  column-count: 2;
+  column-gap: 2rem;
+}
+/* جلوگیری از شکستن بخش‌ها داخل ستون */
+.avoid-break {
+  break-inside: avoid;
+  margin-bottom: 1.5rem;
+}
+/* در موبایل ستون‌بندی تک‌ستونه */
+@media (max-width: 767.98px) {
+  .text-columns {
+    column-count: 1 !important;
+  }
+}
+
+
+
 
 
 

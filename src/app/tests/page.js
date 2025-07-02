@@ -1,23 +1,28 @@
-'use client';
-import Link from 'next/link';
-import { tests } from './data';
+import React from "react";
+import TestCard from "./TestCard";
 
-export default function TestsPage() {
+const testData = [
+  {
+    slug: "intelligence-test",
+    title: "آزمون هوش چندگانه گاردنر",
+    description: "سنجش هوش‌های مختلف شما با روش گاردنر",
+  },
+  {
+    slug: "depression-test",
+    title: "آزمون افسردگی بک",
+    description: "بررسی شدت افسردگی شما با ابزار بک",
+  },
+];
+
+const TestsPage = () => {
   return (
-    <div className="p-4">
-      <h1 className="text-2xl mb-4">لیست آزمون‌ها</h1>
-      <ul className="space-y-2">
-        {tests.map((t) => (
-          <li key={t.slug}>
-            <Link
-              href={`/tests/${t.slug}`}
-              className="text-blue-600 hover:underline"
-            >
-              {t.title}
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </div>
+    <main className="max-w-4xl mx-auto p-4">
+      <h1 className="text-xl font-bold text-center mb-6">لیست آزمون‌ها</h1>
+      {testData.map((test) => (
+        <TestCard key={test.slug} test={test} />
+      ))}
+    </main>
   );
-}
+};
+
+export default TestsPage;
