@@ -82,6 +82,12 @@ const Carousel = () => {
               data-bs-slide-to="2"
               aria-label="Slide 3"
             ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="3"
+              aria-label="Slide 4"
+            ></button>
           </div>
 
           <div className="carousel-inner rounded-3">
@@ -94,11 +100,22 @@ const Carousel = () => {
                 onClick={handleClick}
               />
             </div>
+            <div className="carousel-item active wow animate__animated animate__fadeIn" data-wow-duration="1s">
+              <a href="https://rah.braintest.ir/" target="_blank" rel="noopener noreferrer">
+
+              <img  loading="lazy"
+                src="/images/1002836811.jpg"
+                className="d-block w-100"
+                alt="Slide 2"
+                style={{ borderRadius: "15px", cursor: "pointer" }}
+              />
+                </a>
+            </div>
             <div className="carousel-item wow animate__animated animate__fadeIn" data-wow-duration="1s">
               <img  loading="lazy"
                 src="/assets/Images/bnr2.png"
                 className="d-block w-100"
-                alt="Slide 2"
+                alt="Slide 3"
                 style={{ borderRadius: "15px", cursor: "pointer" }}
               />
             </div>
@@ -106,7 +123,7 @@ const Carousel = () => {
               <img  loading="lazy"
                 src="/assets/Images/bnr1.png"
                 className="d-block w-100"
-                alt="Slide 3"
+                alt="Slide 4"
                 style={{ borderRadius: "15px", cursor: "pointer" }}
               />
             </div>
