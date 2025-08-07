@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useSelector, useDispatch } from "react-redux";
 import { toggleTheme, setTheme } from "@/redux/themeSlice.js";
+import Link from "next/link";
 
 const SunIcon = () => (
   <svg
@@ -65,70 +66,190 @@ const NavbarTop = () => {
   }, [theme]);
 
   return (
-    <nav className="navbar navbar-expand-lg fixed-top">
-      <div className="container-fluid">
-        <img  loading="lazy"
-          className="navbar-brand ms-4"
-          style={{ width: "60px" }}
-          src="/assets/Images/1002832919.png"
-          alt="Logo"
-        />
+    <>
+      <nav className="navbar navbar-expand-lg fixed-top" style={{ zIndex: 1100 }}>
+        <div className="container-fluid">
+          <img
+            loading="lazy"
+            className="navbar-brand ms-4"
+            style={{ width: "60px" }}
+            src="/assets/Images/1002832919.png"
+            alt="Logo"
+          />
 
-        <button
-  className="custom-toggler d-lg-none"
-  type="button"
-  data-bs-toggle="collapse"
-  data-bs-target="#navbarSupportedContent"
-  aria-controls="navbarSupportedContent"
-  aria-expanded="false"
-  aria-label="تغییر منو"
-  style={{
-    position: "fixed",
-    top: "20px",
-    right: "120px",
-    zIndex: 1100,
-    color: "#fff",
-    // backgroundColor: "#fff",
-    // border: "1px solid #ccc",
-    borderRadius: "8px",
-    padding: "6px 10px"
-  }}
->
-  <span className="navbar-toggler-icon"></span>
-</button>
+          <button
+            className="custom-toggler d-lg-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="تغییر منو"
+            style={{
+              position: "fixed",
+              top: "28px",
+              right: "120px",
+              zIndex: 1150,
+              color: "#fff",
+              borderRadius: "8px",
+              padding: "6px 10px",
+            }}
+          >
+            <span className="navbar-toggler-icon"></span>
+          </button>
 
-        <div className="centered-text">
-          <p className="nav-txt">
-            مجموعه تست مغز: آغاز فصل نوینی در مسیر تخصص روانشناسی
-          </p>
-        </div>
-        <div className="btn-container d-md-flex align-items-center">
-          <div className="btn-login">
-            <button className="ms-5">
+          <div className="centered-text">
+            <p className="nav-txt">
+              مجموعه تست مغز: آغاز فصل نوینی در مسیر تخصص روانشناسی
+            </p>
+          </div>
+
+          <div
+            className="btn-container d-flex align-items-center gap-2 flex-nowrap"
+            style={{ flexWrap: "nowrap" }}
+          >
+            <div className="btn-login">
               <a
                 href="https://braintest.ir/authentication/"
                 className="txt2 no-underline"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                ثبت نام / ورود
+                <button className="ms-1 px-3 py-2">ثبت نام / ورود</button>
               </a>
+            </div>
+
+            <button
+              className="theme-toggle-btn px-2 py-2"
+              onClick={() => dispatch(toggleTheme())}
+            >
+              <span
+                className={`toggle-circle ${theme === "dark" ? "move-right" : ""}`}
+                key={theme}
+              >
+                {theme === "dark" ? <MoonIcon /> : <SunIcon />}
+              </span>
             </button>
           </div>
-          <button
-            className="theme-toggle-btn ms-2"
-            onClick={() => dispatch(toggleTheme())}
-          >
-            <span
-              className={`toggle-circle ${theme === "dark" ? "move-right" : ""}`}
-              key={theme}
-            >
-              {theme === "dark" ? <MoonIcon /> : <SunIcon />}
-            </span>
-          </button>
         </div>
+      </nav>
+
+      {/* منوی کالپس زیر نوبار */}
+      <div
+        className="collapse"
+        id="navbarSupportedContent"
+        style={{
+          marginTop: "70px", // فاصله از نوبار
+  backgroundColor: theme === "dark" ? "#2c3e50" : "#cad2c5",
+            padding: "10px 0",
+          zIndex: 10000,
+          position: "fixed",
+          top: "20px", // ارتفاع نوبار تو تنظیم کن اگر فرق داشت
+          left: 0,
+          right: 0,
+        }}
+      >
+        <ul className="navbar-nav mx-auto mb-2 mb-lg-0 justify-content-center">
+          <li className="nav-item">
+            <Link className="nav-link pe-5" href="#">
+              خانه
+            </Link>
+          </li>
+          <li className="nav-item dropdown pe-4">
+            <Link
+              className="nav-link dropdown-toggle"
+              href="#"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              دسته‌بندی‌ها
+            </Link>
+            <ul className="dropdown-menu">
+              <li>
+                <Link className="dropdown-item" href="#">
+                  <i className="bi bi-book"></i> مدرسه
+                </Link>
+              </li>
+              <li>
+                <Link className="dropdown-item" href="#">
+                  <i className="bi bi-hospital"></i> کلینیک روانشناسی
+                </Link>
+              </li>
+              <li>
+                <Link className="dropdown-item" href="#">
+                  <i className="fas fa-user-md"></i> روانشناس
+                </Link>
+              </li>
+              <li>
+                <Link className="dropdown-item" href="#">
+                  <i className="bi bi-activity"></i> روانپزشک
+                </Link>
+              </li>
+              <li>
+                <Link className="dropdown-item" href="#">
+                  <i className="bi bi-search"></i> پژوهشگر
+                </Link>
+              </li>
+              <li>
+                <Link className="dropdown-item" href="#">
+                  <i className="bi bi-people"></i> پدر و مادر
+                </Link>
+              </li>
+              <li>
+                <Link className="dropdown-item" href="#">
+                  <i className="bi bi-person-check"></i> آزمون‌دهنده
+                </Link>
+              </li>
+              <li>
+                <Link className="dropdown-item" href="#">
+                  <i className="bi bi-graph-up-arrow"></i> پایگاه سنجش
+                </Link>
+              </li>
+            </ul>
+          </li>
+          <li className="nav-item pe-4">
+            <Link className="nav-link" href="/CognitiveMap">
+              نقشه شناخت
+            </Link>
+          </li>
+          <li className="nav-item pe-4">
+            <Link className="nav-link" href="/Vip">
+              اشتراک VIP
+            </Link>
+          </li>
+          <li className="nav-item pe-4">
+            <Link className="nav-link" href="/Courses">
+              آزمون‌ها
+            </Link>
+          </li>
+          <li className="nav-item pe-4">
+            <Link className="nav-link ms-2" href="/blog">
+              وبلاگ
+            </Link>
+          </li>
+          <li className="nav-item pe-4">
+            <Link
+              className="nav-link ms-2 d-flex align-items-center gap-2"
+              href="#"
+              style={{
+                pointerEvents: "none",
+                cursor: "default",
+                color: "#6c757d",
+              }}
+            >
+              همکاری با ما
+              <span
+                className="badge text-bg-warning"
+                style={{ fontSize: "0.7rem", padding: "0.35em 0.6em" }}
+              >
+                به زودی
+              </span>
+            </Link>
+          </li>
+        </ul>
       </div>
-    </nav>
+    </>
   );
 };
 

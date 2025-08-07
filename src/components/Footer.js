@@ -35,7 +35,7 @@ const Footer = () => {
           </div>
 
           <div className="col-12 col-md-6 col-lg-3 mb-4">
-            <h6 className="fw-bold footer-header mb-3">شرکای تجاری ما</h6>
+            <h6 className="fw-bold footer-header mb-3">همکاران ما</h6>
             <ul className="list-unstyled footer-list">
               {[
                 {
@@ -136,6 +136,39 @@ const Footer = () => {
               >
                 <i className="fab fa-whatsapp text-white"></i>
               </a>
+              <a
+ target="_blank" referrerPolicy="origin" href="https://trustseal.enamad.ir/?id=569502&amp;Code=1GMBurHHndvhpEkZIzUPUHB61L7pTJwf" 
+  rel="noopener noreferrer"
+  className="social-icon"
+>
+  <img
+  src="http://www.p30web.org/wp-content/uploads/2016/12/enamad_icon_text_color_blue_1024-150x150.png"
+  referrerPolicy="origin"
+  alt="enamad"
+  className="enamad-white" 
+    style={{
+      maxHeight: "28px",
+      objectFit: "contain",
+    }}
+    code="1GMBurHHndvhpEkZIzUPUHB61L7pTJwf"
+  />
+</a>
+    <a
+  href="https://www.aparat.com/braintest"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="social-icon"
+>
+  <img
+ src="/images/PngItem_3406893.png"
+    alt="Aparat"
+    style={{
+      maxHeight: "18px",
+      objectFit: "contain",
+    }}
+  />
+</a>
+
             </div>
           </div>
         </div>

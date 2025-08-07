@@ -64,7 +64,7 @@ const Blog = () => {
                         className="d-flex align-items-center text-muted"
                         style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
                       >
-                        <i className="bi bi-clock me-1 ms-1 pt-1"></i>۴ دقیقه
+                        <i className="bi bi-clock me-1 ms-1 pt-1"></i>۵ دقیقه
                       </span>
 
  
@@ -118,7 +118,7 @@ const Blog = () => {
                         className="card-i"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="card-i bi bi-clock pt-1"></i> ۴ دقیقه
+                        <i className="card-i bi bi-clock pt-1"></i> ۳ دقیقه
                       </span>
                       <Link
                         href="/2"
@@ -224,7 +224,7 @@ const Blog = () => {
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="bi bi-clock pt-1"></i> ۴ دقیقه
+                        <i className="bi bi-clock pt-1"></i> ۶ دقیقه
                       </span>
                       <Link href="/5" className="btn btn-primary btn-sm">
                         مشاهده مقاله
@@ -299,7 +299,7 @@ const Blog = () => {
                         className="d-flex align-items-center text-muted"
                         style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
                       >
-                        <i className="bi bi-clock me-1 mt-1 ps-1"></i>۴ دقیقه
+                        <i className="bi bi-clock me-1 mt-1 ps-1"></i>۵ دقیقه
                       </span>
 
  
@@ -357,7 +357,7 @@ const Blog = () => {
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="bi bi-clock pt-1"></i> ۴ دقیقه
+                        <i className="bi bi-clock pt-1"></i> ۳ دقیقه
                       </span>
                       <Link href="/marriage" className="btn btn-primary btn-sm">
                         مشاهده مقاله
@@ -386,7 +386,7 @@ const Blog = () => {
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="bi bi-clock pt-1"></i> ۴ دقیقه
+                        <i className="bi bi-clock pt-1"></i> ۷ دقیقه
                       </span>
                       <Link href="/suicide" className="btn btn-primary btn-sm">
                         مشاهده مقاله
@@ -503,7 +503,7 @@ const Blog = () => {
                         className="card-i"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="card-i bi bi-clock pt-1"></i> ۴ دقیقه
+                        <i className="card-i bi bi-clock pt-1"></i> ۷ دقیقه
                       </span>
                       <Link
                         href="/peace"
@@ -542,7 +542,7 @@ const Blog = () => {
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="bi bi-clock pt-1"></i> ۴ دقیقه
+                        <i className="bi bi-clock pt-1"></i> ۶ دقیقه
                       </span>
                       <Link href="/child" className="btn btn-primary btn-sm">
                         مشاهده مقاله
@@ -571,7 +571,7 @@ const Blog = () => {
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="bi bi-clock pt-1"></i> ۴ دقیقه
+                        <i className="bi bi-clock pt-1"></i> ۸ دقیقه
                       </span>
                       <Link href="/brain" className="btn btn-primary btn-sm">
                         مشاهده مقاله
@@ -600,7 +600,7 @@ const Blog = () => {
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="bi bi-clock pt-1"></i> ۴ دقیقه
+                        <i className="bi bi-clock pt-1"></i> ۶ دقیقه
                       </span>
                       <Link href="/difference" className="btn btn-primary btn-sm">
                         مشاهده مقاله
@@ -639,7 +639,7 @@ const Blog = () => {
                         className="card-i"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="card-i bi bi-clock pt-1"></i> ۴ دقیقه
+                        <i className="card-i bi bi-clock pt-1"></i> ۵ دقیقه
                       </span>
                       <Link
                         href="/entrepreneur"
@@ -675,7 +675,7 @@ const Blog = () => {
                         className="d-flex align-items-center text-muted"
                         style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
                       >
-                        <i className="bi bi-clock me-1 mt-1 ps-1"></i>۴ دقیقه
+                        <i className="bi bi-clock me-1 mt-1 ps-1"></i>۶ دقیقه
                       </span>
 
  

@@ -4,12 +4,14 @@ function MainImage() {
   return (
     <>
       <div className="position-relative">
-      <div
+      <img  loading="lazy"
+          src="/images/WhatsApp Image 2025-08-07 at 12.26.23 PM.jpeg"
+          alt="..."
+          className="img-fluid"
           style={{
-            width: "100%",
+            width: "100rem",
             maxHeight: "30rem",
-            height: "30rem",
-            backgroundColor: "#f5f1e9", // رنگ کرم روشن
+            // opacity: 0.8,
             display: "block",
             marginRight: "auto",
           }}

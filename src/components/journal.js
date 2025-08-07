@@ -35,7 +35,7 @@ const Journal = () => {
                         className="d-flex align-items-center text-muted"
                         style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
                       >
-                        <i className="bi bi-clock me-1 mt-1 ps-1"></i>۴ دقیقه
+                        <i className="bi bi-clock me-1 mt-1 ps-1"></i>۶ دقیقه
                       </span>
 
                       {/* دکمه مشاهده مقاله */}
@@ -89,7 +89,7 @@ const Journal = () => {
                         className="card-i"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="card-i bi bi-clock pt-1"></i> ۴ دقیقه
+                        <i className="card-i bi bi-clock pt-1"></i> ۸ دقیقه
                       </span>
                       <Link
                         href="/2"
@@ -131,7 +131,7 @@ const Journal = () => {
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="bi bi-clock me-1 mt-2 ps-1"></i>۴ دقیقه
+                        <i className="bi bi-clock me-1 mt-2 ps-1"></i>۶ دقیقه
                       </span>
                       <Link href="/3" className="btn btn-primary btn-sm">
                         مشاهده مقاله
@@ -195,7 +195,7 @@ const Journal = () => {
                         className="text-muted"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="bi bi-clock me-1 mt-2 ps-1"></i>۴ دقیقه
+                        <i className="bi bi-clock me-1 mt-2 ps-1"></i>۵ دقیقه
                       </span>
                       <Link href="/5" className="btn btn-primary btn-sm">
                         مشاهده مقاله
@@ -287,7 +287,7 @@ const Journal = () => {
                         className="d-flex align-items-center text-muted"
                         style={{ fontSize: "0.9rem", whiteSpace: "nowrap" }}
                       >
-                        <i className="bi bi-clock me-1 mt-2 ps-1"></i>۴ دقیقه
+                        <i className="bi bi-clock me-1 mt-2 ps-1"></i>۷ دقیقه
                       </span>
 
                       {/* دکمه مشاهده مقاله */}

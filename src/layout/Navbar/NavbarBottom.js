@@ -24,7 +24,8 @@ const NavbarBottom = () => {
         </button> */}
 
         {/* <!-- محتوای منو --> */}
-        <div className="collapse navbar-collapse" id="navbarSupportedContent">
+        {/* <div className="collapse navbar-collapse" id="navbarSupportedContent"> */}
+        <div className="collapse navbar-collapse">
           <ul className="navbar-nav mx-auto mb-2 mb-lg-0 justify-content-center">
             <li className="nav-item">
               <Link className="nav-link pe-5" href="#">
