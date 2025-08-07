@@ -5,7 +5,7 @@ import "@/app/globals.css"
 import { useRouter } from "next/navigation";
 import { AiFillHome } from "react-icons/ai";
 
-const blog = () => {
+const Blog = () => {
     const router = useRouter();
   
   return (
@@ -1088,4 +1088,4 @@ const blog = () => {
   );
 };
 
-export default blog;
+export default Blog;
