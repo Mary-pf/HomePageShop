@@ -229,7 +229,7 @@ const Test = () => {
                       }}
                       onClick={() =>
                         window.open(
-                          "https://app.braintest.ir/authentication/",
+                          "https://braintest.ir/authentication/",
                           "_blank",
                           "noopener,noreferrer"
                         )
