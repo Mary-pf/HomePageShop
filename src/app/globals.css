@@ -247,9 +247,13 @@ body.light .navbar-bottom{
   font-weight: bold !important;
 }
 
-body.light .nav-link{
+/* body.light .nav-link{
   color: #000 !important;
-}
+} */
+
+/* .links{
+  color: white !important;
+} */
 
 body.dark Header {
   background-color: var(--clr-primary) !important;

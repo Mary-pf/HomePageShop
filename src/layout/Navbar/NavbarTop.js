@@ -140,7 +140,7 @@ const NavbarTop = () => {
         id="navbarSupportedContent"
         style={{
           marginTop: "70px", // فاصله از نوبار
-  backgroundColor: theme === "dark" ? "#2c3e50" : "#cad2c5",
+  backgroundColor: theme === "dark" ? "#2c3e50" : "#a4af9eff",
             padding: "10px 0",
           zIndex: 10000,
           position: "fixed",
