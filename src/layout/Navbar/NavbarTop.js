@@ -73,6 +73,30 @@ const NavbarTop = () => {
           src="/assets/Images/1002832919.png"
           alt="Logo"
         />
+
+        <button
+  className="custom-toggler d-lg-none"
+  type="button"
+  data-bs-toggle="collapse"
+  data-bs-target="#navbarSupportedContent"
+  aria-controls="navbarSupportedContent"
+  aria-expanded="false"
+  aria-label="تغییر منو"
+  style={{
+    position: "fixed",
+    top: "20px",
+    right: "120px",
+    zIndex: 1100,
+    color: "#fff",
+    // backgroundColor: "#fff",
+    // border: "1px solid #ccc",
+    borderRadius: "8px",
+    padding: "6px 10px"
+  }}
+>
+  <span className="navbar-toggler-icon"></span>
+</button>
+
         <div className="centered-text">
           <p className="nav-txt">
             مجموعه تست مغز: آغاز فصل نوینی در مسیر تخصص روانشناسی
@@ -80,7 +104,7 @@ const NavbarTop = () => {
         </div>
         <div className="btn-container d-md-flex align-items-center">
           <div className="btn-login">
-            <button className="ms-2">
+            <button className="ms-5">
               <a
                 href="https://app.braintest.ir/authentication/form/?u=consumer"
                 className="txt2 no-underline"

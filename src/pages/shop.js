@@ -6,6 +6,10 @@ import CognitiveMap from "@/pages/CognitiveMap";
 // import Key from "@/layout/key/Key";
 // import VIP from "@/layout/vip/Vip";
 import { CartProvider } from "@/context/CartContext";
+import { useRouter } from "next/navigation";
+import { AiFillHome } from "react-icons/ai";
+
+
 
 const Shop = () => {
   // استفاده از useMemo برای جلوگیری از ساخت دوباره‌ی tabs در هر رندر
@@ -18,6 +22,7 @@ const Shop = () => {
     ],
     []
   );
+const router = useRouter();
 
   const [activeTab, setActiveTab] = useState("آزمون های روانشناختی");
 
@@ -50,6 +55,27 @@ const Shop = () => {
   return (
     <CartProvider>
       <div className="mb-4" dir="ltr">
+        {/* دکمه خانه شناور */}
+<button
+  onClick={() => router.push("/")}
+  className="position-fixed d-flex justify-content-center align-items-center"
+  style={{
+    top: "160px",
+    right: "20px",
+    width: "55px",
+    height: "55px",
+    borderRadius: "50%",
+    border: "2px solid #666",
+    backgroundColor: "#fff",
+    zIndex: 1050,
+    boxShadow: "0 0 10px rgba(0,0,0,0.1)",
+    cursor: "pointer",
+  }}
+  aria-label="خانه"
+>
+        <AiFillHome size={24} />
+</button>
+
         <div
           className="d-flex flex-wrap shop-color justify-content-center gap-2 sticky-top-tabs shadow-sm"
           style={{

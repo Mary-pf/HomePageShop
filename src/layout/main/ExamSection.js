@@ -83,7 +83,7 @@ const ExamSection = forwardRef((props, ref) => {
       {exams.map((exam, index) => (
         <div
           key={index}
-          className="col-12 col-sm-6 col-md-3 col-xl-3 mb-4 mx-auto wow animate__animated animate__fadeInUp"
+          className="col-12 col-sm-6 col-md-6 col-xl-3 mb-4 mx-auto wow animate__animated animate__fadeInUp"
           data-wow-delay={exam.delay}
         >
           <div className="card shadow-sm text-center p-4">
@@ -99,7 +99,7 @@ const ExamSection = forwardRef((props, ref) => {
             </p>
 
             <a
-              href="https://app.braintest.ir/authentication/"
+              href="https://app.braintest.ir/"
               className="btn btn-outline btn-sm"
               style={{ fontSize: "18px" }}
               target="_blank"

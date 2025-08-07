@@ -5,12 +5,14 @@ function MainImage() {
     <>
       <div className="position-relative">
         {/* پس‌زمینه کرم به جای عکس */}
-        <div
+        <img  loading="lazy"
+          src="/images/WhatsApp Image 2025-08-07 at 8.56.50 AM.jpeg"
+          alt="..."
+          className="img-fluid"
           style={{
-            width: "100%",
+            width: "100rem",
             maxHeight: "30rem",
-            height: "30rem",
-            backgroundColor: "#f5f1e9", // رنگ کرم روشن
+            // opacity: 0.8,
             display: "block",
             marginRight: "auto",
           }}

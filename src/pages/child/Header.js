@@ -24,7 +24,6 @@ function Header() {
   return (
     <div className="text-center py-2 border-bottom">
       <HeaderJournal />
-
       <div className="bg-light py-2 my-2 px-3">
         <h6
           className="display-4 fw-bold py-5"

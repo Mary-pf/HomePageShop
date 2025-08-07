@@ -3,15 +3,15 @@ import { useEffect } from "react";
 import Link from "next/link";
 
 const NavbarBottom = () => {
-  useEffect(() => {
-    import('bootstrap/dist/js/bootstrap.bundle.min.js');
-  }, []);
+  // useEffect(() => {
+  //   import('bootstrap/dist/js/bootstrap.bundle.min.js');
+  // }, []);
   return (
       <nav className="navbar-bottom navBot navbar-expand-lg stay-hidden-mobile" style={{ paddingTop: "100px" }}>
 
       <div className="container">
 
-        <button
+        {/* <button
           className="navbar-toggler"
           type="button"
           data-bs-toggle="collapse"
@@ -21,7 +21,7 @@ const NavbarBottom = () => {
           aria-label="تغییر منو"
         >
           <span className="navbar-toggler-icon"></span>
-        </button>
+        </button> */}
 
         {/* <!-- محتوای منو --> */}
         <div className="collapse navbar-collapse" id="navbarSupportedContent">
@@ -31,7 +31,7 @@ const NavbarBottom = () => {
                 خانه
               </Link>
             </li>
-            {/* <li className="nav-item dropdown pe-4">
+            <li className="nav-item dropdown pe-4">
               <Link
                 className="nav-link dropdown-toggle"
                 href="#"
@@ -84,7 +84,7 @@ const NavbarBottom = () => {
                   </Link>
                 </li>
               </ul>
-            </li> */}
+            </li>
             <li className="nav-item pe-4">
               <Link className="nav-link" href="/CognitiveMap">
                 نقشه شناخت
@@ -106,17 +106,25 @@ const NavbarBottom = () => {
                 وبلاگ
               </Link>
             </li>
-            <li className="nav-item pe-4">
+         <li className="nav-item pe-4">
   <Link
-    className="nav-link ms-2 d-flex align-items-center gap-1"
+    className="nav-link ms-2 d-flex align-items-center gap-2"
     href="#"
-    style={{ pointerEvents: "none", cursor: "default", color: "#6c757d" }}
+    style={{
+      pointerEvents: "none",
+      cursor: "default",
+      color: "#6c757d",
+    }}
   >
     همکاری با ما
-    {/* <span className="badge bg-warning text-dark">بزودی</span> */}
+    <span
+      className="badge text-bg-warning"
+      style={{ fontSize: "0.7rem", padding: "0.35em 0.6em" }}
+    >
+      به زودی
+    </span>
   </Link>
 </li>
-
           </ul>
         </div>
       </div>

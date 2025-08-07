@@ -164,7 +164,7 @@ const timelineItems = [
 const TimeLine = () => {
   return (
     <>
-      <h5 className="ms-4 text-center" style={{fontWeight: "bold"}}>نقشه‌های شناختی ذهنی</h5>
+      <h5 className="ms-4 text-center" style={{fontWeight: "bold"}}>نقشه‌های شناخت ذهنی</h5>
  <hr className="hr mx-auto"/>
 
       

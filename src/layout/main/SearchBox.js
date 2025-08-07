@@ -81,7 +81,7 @@ const SearchBox = () => {
           </li>
           <li>
             <i className="fas fa-award me-2 text-muted"></i> آزمون‌های ویژه
-            مدارک
+            مدارس
           </li>
         </ul>
       )}

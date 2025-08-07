@@ -763,7 +763,7 @@ extraSections: {
 {
   slug: "talent",
   title: "مسیرشناس (استعدادیابی)",
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.02.48 PM.jpeg",
   description: `ابزاری ساده و معتبر برای غربالگری اولیه اختلال وسواس فکری-عملی که میزان گرایش‌های وسواسی را با ۳۰ جمله درست یا غلط می‌سنجد.`,
 features: [
   "شامل ۳۰ جمله ساده با پاسخ‌های درست یا غلط.",
@@ -807,7 +807,7 @@ extraSections: {
   slug: "teacher-student-13plus",
   title: `گام‌های مشترک (تعامل معلم و دانش‌آموز)
 ۱۳ سال و بزرگتر`,
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.02.51 PM (1).jpeg",
   description: `نخستین پلتفرم هوش مصنوعی ایران برای ارتقای تعامل بین معلم و دانش‌آموز، با تحلیل دقیق شخصیت، تمرکز، شناخت و بازخورد برای بهبود فرآیند آموزشی.`,
   features: [
     "شناسایی هوشمند نیازها و ویژگی‌های فردی دانش‌آموزان.",
@@ -855,7 +855,7 @@ extraSections: {
   slug: "teacher-student-under13",
   title: `گام‌های مشترک (تعامل معلم و دانش‌آموز)
 کوچکتر از ۱۳ سال`,
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-07 at 8.56.46 AM.jpeg",
   description: `نخستین پلتفرم هوش مصنوعی ایران برای ارتقای تعامل معلم و دانش‌آموز، با تحلیل دقیق ویژگی‌های شناختی، شخصیتی و محیطی برای بهبود فرآیند آموزشی.`,
   features: [
     "شناسایی هوشمند نیازها و ویژگی‌های هر دانش‌آموز با استفاده از هوش مصنوعی.",
@@ -903,7 +903,7 @@ extraSections: {
   slug: "parent-child-16plus",
   title: `راز فرزندان (تعامل والدین و فرزند)
 16 سال و بزرگتر`,
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.02.52 PM.jpeg",
   description: `پکیجی هوشمند برای شناخت عمیق‌تر از شخصیت، استعدادها، هیجانات و نیازهای فرزندان، با کمک هوش مصنوعی و آزمون‌های علمی بومی‌شده.`,
   features: [
     "تحلیل شخصیت، هوش هیجانی و رفتاری فرزند با کمک هوش مصنوعی.",
@@ -949,7 +949,7 @@ extraSections: {
   slug: "school-entrance-middle",
   title: `نخبگان فردا
 (گزینش مدارس - متوسطه اول)`,
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.02.51 PM.jpeg",
   description: `ابزاری هوشمند برای شناسایی ویژگی‌های ذهنی، شخصیتی و اجتماعی نوجوانان ۱۲ تا ۱۴ سال، با هدف تسهیل گزینش در مدارس متوسطه اول.`,
   features: [
     "سنجش دقیق توانایی‌های شناختی، اجتماعی و عاطفی نوجوانان.",
@@ -1000,7 +1000,7 @@ extraSections: {
   slug: "school-entrance-primary",
   title: `نخبگان فردا
 (گزینش مدارس - دبستان)`,
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.03.10 PM.jpeg",
   description: `ارزیابی دقیق توانایی‌ها و ویژگی‌های ذهنی، اجتماعی و عاطفی کودکان ۵ تا ۱۰ سال، برای کمک به والدین و مدارس در فرآیند گزینش دبستان.`,
   features: [
     "شامل مجموعه‌ای از تست‌های روانشناسی و خودارزیابی برای کودکان.",
@@ -1047,7 +1047,7 @@ extraSections: {
   slug: "school-entrance-high",
   title: `نخبگان فردا
 (گزینش مدارس - متوسطه دوم)`,
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.03.11 PM.jpeg",
   description: `مجموعه‌ای پیشرفته از تست‌های روانشناسی و خودارزیابی برای نوجوانان ۱۵ تا ۱۸ سال، با هدف شناسایی توانمندی‌ها و تسهیل در گزینش ورودی متوسطه دوم.`,
   features: [
     "تحلیل ۱۲ شاخص کلیدی روانشناختی، شناختی و اجتماعی نوجوان.",
@@ -1097,7 +1097,7 @@ extraSections: {
   slug: "study-path",
   title: `مسیر شناخت
 آینده‌ساز: کشف استعدادها برای انتخاب رشته`,
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.02.53 PM.jpeg",
   description: `نقشه‌ای شناختی برای انتخاب رشته‌ای هوشمند، آگاهانه و متناسب با ویژگی‌های روانی، تحصیلی و آینده شغلی هر داوطلب کنکور.`,
   features: [
     "ارزیابی روان‌شناختی، تحصیلی و شناختی داوطلبان کنکور.",
@@ -1142,7 +1142,7 @@ extraSections: {
   slug: "family-mirror",
   title: `آینه خانواده
 (شناخت و پرورش روابط خانوادگی)`,
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.02.54 PM.jpeg",
   description: `نقشه‌ای جامع برای شناخت، تحلیل و بهبود روابط خانوادگی، با تمرکز بر سبک‌های ارتباطی، شخصیت اعضا و نیازهای عاطفی.`,
   features: [
     "تحلیل الگوهای ارتباطی در خانواده و نحوه بیان احساسات.",
@@ -1187,7 +1187,7 @@ extraSections: {
   slug: "conscious",
   title: `شروع آگاهانه
 آمادگی برای فرزندآوری`,
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.02.49 PM (1).jpeg",
   description: `نقشه‌ای جامع برای ارزیابی آمادگی روانی، ارتباطی و شخصیتی زوجین پیش از تصمیم برای فرزندآوری، همراه با گزارش تحلیلی و توصیه‌های شخصی‌سازی‌شده.`,
   features: [
     "تحلیل دقیق وضعیت هیجانی و پایداری روانی زوجین",
@@ -1232,7 +1232,7 @@ extraSections: {
   slug: "golden-path",
   title: `مسیر شناخت
 مسیر طلایی کنکور`,
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.03.12 PM.jpeg",
   description: `پکیجی جامع برای انتخاب رشته تحصیلی آگاهانه در پایه دهم تا دوازدهم، بر پایه شناخت استعدادها، علایق و ویژگی‌های شخصیتی با تحلیل دقیق و مشاوره‌محور.`,
   features: [
     "ارزیابی جامع استعدادها و علایق با تست‌های تخصصی",
@@ -1274,7 +1274,7 @@ extraSections: {
 {
   slug: "organization-stars",
   title: "ستاره‌های سازمان",
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.02.49 PM.jpeg",
   description: `ابزاری علمی برای ارزیابی روان‌شناختی و رفتاری کاندیداهای استخدام پیش از جذب در سازمان، با هدف انتخاب افراد متناسب با نقش و فرهنگ کاری.`,
   features: [
     "تحلیل شخصیت حرفه‌ای و ویژگی‌های رفتاری",
@@ -1358,7 +1358,7 @@ extraSections: {
 {
   slug: "parents-world",
   title: "سفر به دنیای والدین",
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.02.50 PM.jpeg",
   description: `شناختی عمیق، تحلیلی و انسانی از والدین، با هدف درک ریشه‌ای رفتارها، بهبود روابط و ترمیم شکاف‌های میان‌نسلی.`,
   features: [
     "تحلیل روایت زندگی و سبک‌های تربیتی والدین",
@@ -1396,7 +1396,7 @@ extraSections: {
 {
   slug: "love-journey",
   title: "سفر به دنیای عشق",
-  image: "/assets/dash/WhatsApp Image 2025-07-02 at 11.35.43 AM.jpeg",
+  image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.02.50 PM (1).jpeg",
   description: `نقشه‌ای برای کشف الگوهای عاطفی پنهان، سبک‌های دلبستگی و نیازهای هیجانی شما در روابط عاطفی.`,
   features: [
     "تحلیل سبک دلبستگی (ایمن، اضطرابی، اجتنابی یا ترکیبی)",

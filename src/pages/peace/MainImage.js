@@ -4,17 +4,15 @@ function MainImage() {
   return (
     <>
       <div className="position-relative">
-        <div
-          style={{
-            width: "100%",
-            maxHeight: "30rem",
-            height: "30rem",
-            backgroundColor: "#f5f1e9", // رنگ کرم روشن
-            display: "block",
-            marginRight: "auto",
-          }}
-        />
 
+        <img  loading="lazy"
+          src="/images/WhatsApp Image 2025-08-07 at 9.42.42 AM.jpeg"
+          alt="..."
+          className="img-fluid w-100"
+          style={{ maxHeight: "28rem", 
+            // opacity: 0.8
+           }}
+        />
         {/* تایتل‌ها روی عکس - سمت راست */}
         <div
           className="position-absolute top-50 translate-middle-y d-flex flex-column align-items-start"

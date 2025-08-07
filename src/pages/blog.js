@@ -2,10 +2,34 @@ import Link from "next/link";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
 import "@/app/globals.css"
+import { useRouter } from "next/navigation";
+import { AiFillHome } from "react-icons/ai";
 
 const blog = () => {
+    const router = useRouter();
+  
   return (
     <section className="bg m-4 rounded-3" dir="rtl">
+      {/* دکمه خانه شناور */}
+            <button
+              onClick={() => router.push("/")}
+              className="position-fixed d-flex justify-content-center align-items-center"
+              style={{
+                top: "70px",
+                right: "36px",
+                width: "55px",
+                height: "55px",
+                borderRadius: "50%",
+                border: "2px solid #666",
+                backgroundColor: "#fff",
+                zIndex: 1050,
+                boxShadow: "0 0 10px rgba(0,0,0,0.1)",
+                cursor: "pointer",
+              }}
+              aria-label="خانه"
+            >
+                    <AiFillHome size={24} />
+            </button>
       <div className="container">
         <div className="row g-4 align-items-center pt-3 mb-4 mt-4 pb-5">
           <div className="col-md-12" style={{ paddingLeft: "4rem" }}>
@@ -335,7 +359,7 @@ const blog = () => {
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/death" className="btn btn-primary btn-sm">
+                      <Link href="/marriage" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -393,7 +417,7 @@ const blog = () => {
                       >
                         <i className="bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
-                      <Link href="/entrepreneur" className="btn btn-primary btn-sm">
+                      <Link href="/interest" className="btn btn-primary btn-sm">
                         مشاهده مقاله
                       </Link>
                     </div>
@@ -431,7 +455,7 @@ const blog = () => {
 
  
                       <Link
-                        href="/marriage"
+                        href="/death"
                         className="btn btn-primary btn-sm text-nowrap"
                         style={{ whiteSpace: "nowrap" }}
                       >
@@ -501,7 +525,7 @@ const blog = () => {
               <div className="col-md-4 has-image g-0">
                 <div className="card card-p shadow mb-4 pb-2">
                   <img  loading="lazy"
-                    src="/assets/Images/005.jpeg"
+                    src="/images/a_3d_pixar-style_illustration_showing_a_bright_curious_child_sitting_at_a_wooden_desk_filled_with_c_bv5b0802ymoeee267i6h_2.png"
                     className="card-img-top p-2"
                     alt="..."
                   />
@@ -618,7 +642,7 @@ const blog = () => {
                         <i className="card-i bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
                       <Link
-                        href="/interest"
+                        href="/entrepreneur"
                         className="btn btn-primary bg-light btn-sm btn-white"
                         style={{ color: "#84a98c" }}
                       >

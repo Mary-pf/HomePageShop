@@ -6,6 +6,9 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import { TbArrowBackUpDouble } from "react-icons/tb";
 import "./cognitiveMap.css"
 import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { AiFillHome } from "react-icons/ai";
+
 
 
 const initialExams = [
@@ -46,6 +49,9 @@ const Courses = () => {
   const [showControls, setShowControls] = useState({});
   const [customAmounts, setCustomAmounts] = useState({});
   const [selectedCategory, setSelectedCategory] = useState("همه");
+
+  const router = useRouter();
+  
 
    / ⬇️ کنترل چرخش کارت‌ها /
   const [flippedCards, setFlippedCards] = useState({}); // { id: true/false }
@@ -116,8 +122,30 @@ const Courses = () => {
   };
 
   return (
-    <div className="container my-4" dir="rtl">
-      <h2 className="mb-4 text-center">آزمون‌های روانشناختی</h2>
+        <div className="cognitive-background">
+
+    <div className="container pb-4" dir="rtl">
+      {/* دکمه خانه شناور */}
+            <button
+              onClick={() => router.push("/")}
+              className="position-fixed d-flex justify-content-center align-items-center"
+              style={{
+                top: "50px",
+                right: "20px",
+                width: "55px",
+                height: "55px",
+                borderRadius: "50%",
+                border: "2px solid #666",
+                backgroundColor: "#fff",
+                zIndex: 1050,
+                boxShadow: "0 0 10px rgba(0,0,0,0.1)",
+                cursor: "pointer",
+              }}
+              aria-label="خانه"
+            >
+                    <AiFillHome size={24} />
+            </button>
+      <h2 className="mb-4 text-center pt-4">آزمون‌های روانشناختی</h2>
       {/* دسته‌بندی‌ها */}
    <div
         className="d-flex justify-content-center overflow-auto gap-2 mb-4 px-2 py-1"
@@ -197,8 +225,7 @@ const Courses = () => {
   {/* <FaLightbulb style={{ fontSize: "16px" }} /> */}
   راهنما
 </button>
-
-                        </div>
+                      </div>
           
                   <p className="card-text fw-bold small">
                     قیمت: {toPersianDigits(exam.price.toLocaleString())} تومان
@@ -214,7 +241,7 @@ const Courses = () => {
                       onClick={() => handleAddClick(exam.id, exam)}
                     >
       <a
-  href="https://app.braintest.ir/authentication/form/?u=consumer"
+  href="https://app.braintest.ir/"
   className="txt2"
   target="_blank"
   rel="noopener noreferrer"
@@ -315,6 +342,7 @@ const Courses = () => {
           );
         })}
       </div>
+    </div>
     </div>
   );
 };

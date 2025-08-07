@@ -25,8 +25,7 @@ const Journal = () => {
                       <p className="card-text text-muted txt">
                         محققان اظهار کرده‌اند که بین سبک‌های فرزندپروری و
                         تأثیراتی که این سبک‌ها بر کودکان می‌گذارد، پیوندهایی
-                        وجود دارد. و همچنین معتقدند که بر رفتار آنها در بزرگسالی
-                        نیز تاثیر می‌گذارد.
+                        وجود دارد. و همچنین معتقدند که بر رفتار آنها ...
                       </p>
                     </div>
 
@@ -79,7 +78,7 @@ const Journal = () => {
                       <h6 className="card-title mb-2">
                         روان‌شناسی عشق؛ چرا عاشق می‌شویم و چگونه عاشق می‌مانیم؟
                       </h6>
-                      <p className="card-text text-muted txt">
+                      <p className="card-text text-muted txt  hide-on-mobile">
                         عشق فراتر از احساسات رمانتیک است؛ یک نیروی پیچیده
                         روان‌شناختی که عمیقاً بر روح و روان فرد تاثیر می‌گذارد.
                       </p>
@@ -124,7 +123,7 @@ const Journal = () => {
                       اختلال افسردگی اساسی یک اختلال روانی شایع و جدی است که بر
                       احساس، تفکر، عمل و درک شما از جهان تأثیر منفی می‌گذارد.
                       طبق یک نظرسنجی جهاني در سال 2023، تقریباً از هر ده
-                      بزرگسال، سه نفر (29٪) و ...
+                      بزرگسال، سه نفر (29٪) و از هر نوجوان و ...
                     </p>
                     <div className="d-flex justify-content-between align-items-center">
                       {/* آیکون ساعت (Bootstrap Icons) */}
@@ -211,9 +210,25 @@ const Journal = () => {
               className="row"
               style={{ paddingRight: "1rem", paddingLeft: "1rem" }}
             >
+              {/* <div className="col-md-3 mb-4 g-0">
+
+<div className="card card-p shadow d-flex flex-column flex-md-row-reverse p-0"
+                  style={{ height: "180px", backgroundColor: "#84a98c" }}
+                >
+                  {/* متن و دکمه سمت چپ */}
+                  {/* <div className="p-3 d-flex flex-column justify-content-between card-white w-100 text-end"> */}
+                    
+                    
+                  {/* </div> */}
+                {/* </div> */}
+              {/* </div> */} 
+
+
+
+
               <div className="col-md-3 mb-4 g-0">
                 <div
-                  className="card card-p bg-card shadow d-flex flex-row-reverse p-0"
+                  className="card card-p shadow bg-card d-flex flex-row-reverse p-0"
                   style={{ height: "180px", backgroundColor: "#84a98c" }}
                 >
                   {/* متن و دکمه سمت چپ */}
@@ -221,8 +236,9 @@ const Journal = () => {
                     <div>
                       <h6 className="card-title mb-2">
                         ضرورت شناسایی اختلالات شخصیت در درمان‌های روانشناختی
+
                       </h6>
-                      <p className="card-text text-muted txt">
+                      <p className="card-text text-muted txt  hide-on-mobile">
                         تشخیص به‌موقع اختلالات شخصیت برای جلوگیری از تأثیرات
                         منفی آن‌ها بر زندگی فردی و اجتماعی ضروری است.
                       </p>
@@ -233,10 +249,10 @@ const Journal = () => {
                         className="card-i"
                         style={{ fontSize: "0.9rem" }}
                       >
-                        <i className="bi bi-clock me-1 mt-2 ps-1"></i>۴ دقیقه
+                        <i className="card-i bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
                       <Link
-                        href="/6"
+                        href="/7"
                         className="btn btn-primary bg-light btn-sm btn-white"
                         style={{ color: "#84a98c" }}
                       >

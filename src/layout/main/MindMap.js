@@ -26,7 +26,7 @@ const MindMap = () => {
             </button>
  </Link>
           </div>
-          <div className="col-md-5 mt-5 pe-2">
+          <div className="col-md-4 mt-5 pe-2">
             <div className="plan-pic rounded-4" role="img" aria-label="نقشه شناختی" />
           </div>
         </div>

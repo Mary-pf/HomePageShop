@@ -8,6 +8,9 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import { TbArrowBackUpDouble } from "react-icons/tb";
 import Shop from "./shop";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { AiFillHome } from "react-icons/ai";
+
 
 const initialExams = [
   {
@@ -180,6 +183,9 @@ const CognitiveMap = () => {
   const [customAmounts, setCustomAmounts] = useState({});
   const [selectedCategory, setSelectedCategory] = useState("همه");
 
+  const router = useRouter();
+  
+
    / ⬇️ کنترل چرخش کارت‌ها /
     const [flippedCards, setFlippedCards] = useState({}); // { id: true/false }
     const toggleFlip = (id) =>
@@ -246,8 +252,30 @@ const CognitiveMap = () => {
   return (
     <>
     {/* <Shop /> */}
-    <div className="container my-4" dir="rtl">
-      <h2 className="mb-4 text-center">نقشه‌های شناخت</h2>
+    <div className="cognitive-background">
+
+    <div className="container pb-4" dir="rtl">
+              {/* دکمه خانه شناور */}
+      <button
+        onClick={() => router.push("/")}
+        className="position-fixed d-flex justify-content-center align-items-center"
+        style={{
+          top: "50px",
+          right: "20px",
+          width: "55px",
+          height: "55px",
+          borderRadius: "50%",
+          border: "2px solid #666",
+          backgroundColor: "#fff",
+          zIndex: 1050,
+          boxShadow: "0 0 10px rgba(0,0,0,0.1)",
+          cursor: "pointer",
+        }}
+        aria-label="خانه"
+      >
+              <AiFillHome size={24} />
+      </button>
+      <h2 className="mb-4 pt-4 text-center">نقشه‌های شناخت</h2>
 
       <div
   className="d-flex justify-content-center overflow-auto gap-2 mb-4 px-2 py-1"
@@ -381,7 +409,7 @@ const CognitiveMap = () => {
                         onClick={() => handleAddClick(exam.id, exam)}
                         >
      <a
-  href="https://app.braintest.ir/authentication/form/?u=consumer"
+  href="https://app.braintest.ir/"
   className="txt2"
   target="_blank"
   rel="noopener noreferrer"
@@ -490,6 +518,9 @@ const CognitiveMap = () => {
         })}
       </div>
     </div>
+
+        </div>
+
         </>
   );
 };

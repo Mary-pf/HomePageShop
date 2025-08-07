@@ -28,6 +28,7 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  
 }
 
 body {
@@ -37,7 +38,11 @@ body {
   font-family: "Vazir", sans-serif;
 }
 
-
+#__next {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
 
 html, body {
   max-width: 100vw;
@@ -129,6 +134,12 @@ html, body {
 }
 
 
+@media (max-width: 1092px) {
+  .centered-text {
+    display: none;
+  }
+}
+
 @media (max-width: 600px) {
   .centered-text {
     display: none;
@@ -169,13 +180,28 @@ html, body {
   z-index: 9999;
 }
 
+@media (max-width: 767.98px) {
+body.dark .navbar-bottom{
+  background: var(--clr-primary) !important;
+}
+}
+
+body.dark .navbar-bottom {
+    background: radial-gradient(ellipse at top, #545e5f 40%, #566466);
+  color: var(--clr-white) !important;
+}
+
+body.light .navbar-bottom{
+    background: radial-gradient(ellipse at top, #2f727d 40%, #2c3e50);
+}
+
 .navbar-bottom {
   /* margin-top: 85px; */
   display: flex;
   justify-content: space-between;
   padding-top: 15px;
   align-items: center;
-  background: radial-gradient(ellipse at top, #2f727d 40%, #2c3e50);
+  /* background: radial-gradient(ellipse at top, #2f727d 40%, #2c3e50); */
   padding-bottom: 10px;
   width: 96%;
   max-width: 1200px;
@@ -241,12 +267,12 @@ body.dark Header {
 }
 
 @media (max-width: 767.98px) {
-  .stay-hidden-mobile {
+  /* .stay-hidden-mobile {
     visibility: hidden;
     pointer-events: none;
     margin-bottom: 0 !important;
     padding-top: 30px !important; 
-  }
+  } */
 }
 
 
@@ -274,9 +300,9 @@ body.dark Header {
 
   .btn-container {
     order: 2;
-    display: flex;
+    /* display: flex; */
     gap: 0.8rem;
-    align-items: center;
+    /* align-items: center; */
      /* display: none !important; */
   }
 
@@ -314,7 +340,6 @@ body.dark Header {
 }
 
 
-
 .center-container {
   margin: 30px 0;
   display: flex;
@@ -332,8 +357,6 @@ a .text-decoration-none {
 
 
 /* search */
-
-
 .search-wrapper {
   position: relative;
   width: 100%;
@@ -668,7 +691,7 @@ body.dark .dropdown-suggestions li {
   justify-content: center;
   gap: 1rem;
   flex-wrap: nowrap;
-  overscroll-behavior: contain;  /* اسکرول */
+  /* overscroll-behavior: contain;  اسکرول */
 }
 
 .carousel-item {
@@ -788,6 +811,7 @@ Timeline
     order: -1;
     margin-bottom: 0.5rem;
   }
+  
   .timeline-content > .timeline-text {
     text-align: center;
   }
@@ -1327,11 +1351,6 @@ body.dark .btn-login button {
   color: #2c3e50;
 }
 
-body.dark .navbar-bottom {
-  background-color: var(--clr-primary) !important;
-  color: var(--clr-white) !important;
-}
-
 body.dark .navBot{
   background: linear-gradient(90deg, "#fff", "#333");
 }
@@ -1549,9 +1568,14 @@ body.dark .image-ring {
     margin-right: 0;
     margin-left: auto;
     margin-right: auto;
-    width: 100%;
-    height: 300px;
+    /* width: 100%; */
+    /* height: 300px; */
   }
+}
+
+body.dark .magazine-container{
+  background-color: #fff !important;
+  color: #000 !important;
 }
 
 body.dark .plan-pic {
@@ -1576,8 +1600,8 @@ body.dark .plan-pic {
     margin-bottom: 20px;
     margin-left: auto;
     margin-right: auto;
-    width: 100%;
-    height: 300px; /* ارتفاع کمتر برای موبایل */
+    /* width: 100%; */
+    /* height: 300px; ارتفاع کمتر برای موبایل */
   }
 }
 
@@ -1608,9 +1632,6 @@ body.dark .form-check-label{
 
 /* article */
 
-html {
-  scroll-behavior: smooth;
-}
 
 .article-bg {
   background-color: #f5f0e8;
@@ -1632,8 +1653,13 @@ body.dark .article-bg .text-muted{
 }
 
 body.dark .fst-italic{
-  color: #e6e9e4 !important;
+  color: #6f746d !important;
 }
+
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
 
 body.dark 
 .custom-border {
@@ -1711,7 +1737,7 @@ body.dark
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: smooth !important;
 }
 
 section {
@@ -1798,6 +1824,13 @@ nav ul li a:hover {
     width: 92vw !important;
   }
 }
+
+@media (max-width: 1200px) {
+  .hide-on-mobile {
+    display: none !important;
+  }
+}
+
 
 
 /* cardPage */
@@ -2302,6 +2335,12 @@ aside ul li a.active {
     column-count: 1 !important;
   }
 }
+
+
+
+/* Navbar Response */
+
+
 
 
 

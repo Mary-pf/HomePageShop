@@ -2,9 +2,10 @@ import Link from "next/link";
 import React, { useState } from "react";
 import { FaCrown, FaLightbulb } from "react-icons/fa";
 import 'bootstrap/dist/css/bootstrap.min.css';
-
 import "@/app/globals.css"
 import { TbArrowBackUpDouble } from "react-icons/tb";
+import { useRouter } from "next/navigation";
+import { AiFillHome } from "react-icons/ai";
 
 const plans = [
   {
@@ -200,12 +201,34 @@ const toPersianNumber = (input) => {
 
 const VIP = () => {
   const [flippedCards, setFlippedCards] = useState({});
+  const router = useRouter();
+  
 
   const toggleFlip = (index) =>
     setFlippedCards((prev) => ({ ...prev, [index]: !prev[index] }));
 
   return (
     <div className="container my-5" dir="rtl">
+              {/* دکمه خانه شناور */}
+      <button
+        onClick={() => router.push("/")}
+        className="position-fixed d-flex justify-content-center align-items-center"
+        style={{
+          top: "50px",
+          right: "20px",
+          width: "55px",
+          height: "55px",
+          borderRadius: "50%",
+          border: "2px solid #666",
+          backgroundColor: "#fff",
+          zIndex: 1050,
+          boxShadow: "0 0 10px rgba(0,0,0,0.1)",
+          cursor: "pointer",
+        }}
+        aria-label="خانه"
+      >
+              <AiFillHome size={24} />
+      </button>
       <h4 className="text-center mb-4 ">
         <FaCrown className="mx-2" style={{ color: "#d9aa00", fontSize: "1.8rem" }} />
         بسته‌های VIP

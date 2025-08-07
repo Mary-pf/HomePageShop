@@ -25,6 +25,26 @@
 body, * {
   font-family: 'Vazir', sans-serif !important;
 }
+
+.cognitive-background {
+  background-image: url('/images/download (11).jpeg') !important;
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: auto;
+  background-attachment: fixed;
+  min-height: 100vh;
+  width: 100%;
+}
+
+body.dark .cognitive-background {
+  background-image: url('/images/download (9).jpeg') !important;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  width: 100%;
+}
+
   
   
   body.dark .sidebar{

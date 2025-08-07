@@ -9,9 +9,9 @@ import 'vazir-font/dist/font-face.css';
 
 
 export default function HomePage() {
-  useEffect(() => {
-    import("bootstrap/dist/js/bootstrap.bundle.min.js");
-  }, []);
+  // useEffect(() => {
+  //   import("bootstrap/dist/js/bootstrap.bundle.min.js");
+  // }, []);
 
   return (
     <>
