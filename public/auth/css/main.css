@@ -1,8 +1,8 @@
 /*//////////////////////////////////////////////////////////////////
 [ FONT ]*/
 @font-face {
-  font-family: "BYekan";
-  src: url("../fonts/BYekan/BYekan-webfont.ttf") format("truetype");
+  /* font-family: "BYekan"; */
+  /* src: url("../fonts/BYekan/BYekan-webfont.ttf") format("truetype"); */
   font-weight: normal;
   font-style: normal;
 }
@@ -14,7 +14,7 @@
   margin: 0px;
   padding: 0px;
   box-sizing: border-box;
-  font-family: BYekan;
+  font-family: "Vazir", sans-serif;
 }
 
 body,

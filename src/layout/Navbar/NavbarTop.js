@@ -110,7 +110,7 @@ const NavbarTop = () => {
           >
             <div className="btn-login">
               <a
-                href="https://braintest.ir/authentication/"
+                href="https://portal.braintest.ir/authentication/"
                 className="txt2 no-underline"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -155,7 +155,7 @@ const NavbarTop = () => {
               خانه
             </Link>
           </li>
-          <li className="nav-item dropdown pe-4">
+          {/* <li className="nav-item dropdown pe-4">
             <Link
               className="nav-link dropdown-toggle"
               href="#"
@@ -207,7 +207,7 @@ const NavbarTop = () => {
                 </Link>
               </li>
             </ul>
-          </li>
+          </li> */}
           <li className="nav-item pe-4">
             <Link className="nav-link" href="/CognitiveMap">
               نقشه شناخت
