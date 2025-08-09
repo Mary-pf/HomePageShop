@@ -409,7 +409,7 @@ const CognitiveMap = () => {
                         onClick={() => handleAddClick(exam.id, exam)}
                         >
      <a
-  href="https://portal.braintest.ir/authentication/"
+  href="https://braintest.ir/authentication/"
   className="txt2"
   target="_blank"
   rel="noopener noreferrer"

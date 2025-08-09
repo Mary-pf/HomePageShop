@@ -110,7 +110,7 @@ const NavbarTop = () => {
           >
             <div className="btn-login">
               <a
-                href="https://portal.braintest.ir/authentication/"
+                href="https://braintest.ir/authentication/"
                 className="txt2 no-underline"
                 target="_blank"
                 rel="noopener noreferrer"
