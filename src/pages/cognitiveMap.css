@@ -39,9 +39,10 @@ body, * {
 
 body.dark .cognitive-background {
   background-image: url('/images/download (9).jpeg') !important;
-  background-size: cover;
-  background-position: center;
   background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+  background-attachment: fixed;
   min-height: 100vh;
   width: 100%;
 }
