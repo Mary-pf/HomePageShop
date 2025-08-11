@@ -208,14 +208,14 @@ const TestPage = () => {
                         {test.targetGroups.join("، ")}
                       </p>
                     </div>
-                    <div>
+                    {/* <div>
                       <h6 className="fw-semibold mb-1" style={{ marginTop: 0 }}>
                         مدت زمان:
                       </h6>
                       <p className="text-justify" style={{ marginTop: 0 }}>
                         {test.duration}
                       </p>
-                    </div>
+                    </div> */}
                   </div>
                   {/* ویژگی‌های آزمون */}
                   {test.features?.length > 0 && (
