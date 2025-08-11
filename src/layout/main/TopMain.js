@@ -1,4 +1,3 @@
-
 "use client";
 import { useState } from "react";
 import SearchBox from "./SearchBox";
