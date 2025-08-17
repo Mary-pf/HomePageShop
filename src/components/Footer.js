@@ -138,7 +138,6 @@ const Footer = () => {
               </a>
               <a
  target="_blank" referrerPolicy="origin" href="https://trustseal.enamad.ir/?id=569502&amp;Code=1GMBurHHndvhpEkZIzUPUHB61L7pTJwf" 
-  rel="noopener noreferrer"
   className="social-icon"
 >
   <img
