@@ -50,32 +50,94 @@ const TestPage = () => {
 
   return (
     <>
-      {/* مودال نمایش PDF بدون toolbar کروم */}
-      <Modal
-        show={showReport}
-        onHide={() => setShowReport(false)}
-        size="xl"
-        centered
+<Modal
+  show={showReport}
+  onHide={() => setShowReport(false)}
+  size="xl"
+  centered
+  className="custom-report-modal"
+>
+  <Modal.Header
+    className="d-flex justify-content-between align-items-center"
+    style={{
+      background: "linear-gradient(135deg, #6a89cc, #82ccdd)",
+      color: "#fff",
+      borderBottom: "none",
+    }}
+  >
+    {/* تیتر سمت راست */}
+    <Modal.Title className="fw-bold">
+      📄 نمونه گزارش: {test.title}
+    </Modal.Title>
+
+    {/* دکمه‌ها سمت چپ */}
+    <div className="d-flex gap-2">
+      {/* پرینت */}
+      <Button
+        variant="light"
+        size="sm"
+        className="rounded-circle shadow-sm"
+        title="چاپ"
+        onClick={() => {
+          const iframe = document.querySelector("#report-iframe");
+          iframe?.contentWindow?.print();
+        }}
       >
-        <Modal.Header closeButton>
-          <Modal.Title>نمونه گزارش: {test.title}</Modal.Title>
-        </Modal.Header>
-        <Modal.Body
-          style={{
-            height: "80vh",
-            padding: 0,
-            overflow: "auto",
-          }}
-        >
-          <iframe
-            src={`${reportUrl}#toolbar=0&navpanes=0&scrollbar=1`}
-            title="نمونه گزارش"
-            width="100%"
-            height="100%"
-            style={{ border: "none" }}
-          />
-        </Modal.Body>
-      </Modal>
+        <i className="bi bi-printer"></i>
+      </Button>
+
+      {/* دانلود */}
+      <Button
+        variant="light"
+        size="sm"
+        className="rounded-circle shadow-sm"
+        title="دانلود"
+        onClick={() => window.open(test.reportUrl, "_blank")}
+      >
+        <i className="bi bi-download"></i>
+      </Button>
+
+      {/* بستن (❌) */}
+      <Button
+        variant="light"
+        size="sm"
+        className="rounded-circle shadow-sm"
+        title="بستن"
+        onClick={() => setShowReport(false)}
+      >
+        <i className="bi bi-x-lg"></i>
+      </Button>
+    </div>
+  </Modal.Header>
+
+  <Modal.Body
+    style={{
+      height: "80vh",
+      padding: "0",
+      background: "#f8fafc",
+    }}
+  >
+    <div
+      className="d-flex justify-content-center align-items-center h-100"
+      style={{
+        background: "#fff",
+        borderRadius: "0 0 12px 12px",
+        overflow: "hidden",
+      }}
+    >
+      <iframe
+        id="report-iframe"
+        src={`${reportUrl}#toolbar=0&navpanes=0&scrollbar=1&view=FitH`}
+        title="نمونه گزارش"
+        width="100%"
+        height="100%"
+        style={{ border: "none", background: "#fff" }}
+      />
+    </div>
+  </Modal.Body>
+</Modal>
+
+
 
       <div className="article-bg py-4 px-3">
         <Container
