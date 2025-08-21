@@ -1,13 +1,14 @@
 "use client";
 
 import React, { useEffect, useState, useCallback } from "react";
-import { useParams, notFound } from "next/navigation";
+import { useParams, notFound, useRouter } from "next/navigation";
 import { Container, Row, Col, Modal, Button } from "react-bootstrap";
 import { FiPhone } from "react-icons/fi";
 import { testsData } from "@/data/testData";
 
 const TestPage = () => {
   const { slug } = useParams();
+  const router = useRouter();
   const test = testsData.find((t) => t.slug === slug);
 
   const [showReport, setShowReport] = useState(false);
@@ -137,8 +138,6 @@ const TestPage = () => {
   </Modal.Body>
 </Modal>
 
-
-
       <div className="article-bg py-4 px-3">
         <Container
           className="bg-light bg-article rounded p-3"
@@ -225,24 +224,57 @@ const TestPage = () => {
                   قیمت: {test.price.toLocaleString()} تومان
                 </p>
 
-                <div className="d-flex justify-content-center gap-2 flex-wrap">
-                  <button
-                    className="px-4 py-2 rounded-pill d-flex align-items-center gap-2 text-nowrap border-0 pastel-btn pastel-blue"
-                    onClick={() => {
-                      setReportUrl(test.reportUrl);
-                      setShowReport(true);
-                    }}
-                  >
-                    <i className="bi bi-file-earmark-text"></i> نمونه گزارش
-                  </button>
+      <div className="d-flex justify-content-center gap-2 flex-wrap">
+  {/* نمونه گزارش */}
+  <div className="position-relative">
+    <button
+      className="px-4 py-2 rounded-pill d-flex align-items-center gap-2 text-nowrap border-0 pastel-btn pastel-blue"
+      onClick={() => {
+        if (!test.comingSoon && test.reportUrl) {
+          setReportUrl(test.reportUrl);
+          setShowReport(true);
+        }
+      }}
+      disabled={test.comingSoon || !test.reportUrl}
+    >
+      <i className="bi bi-file-earmark-text"></i>
+      نمونه گزارش
+    </button>
+    {test.comingSoon && (
+      <span
+        className="badge bg-warning text-dark position-absolute top-0 translate-middle"
+        style={{ fontSize: "0.65rem" }}
+      >
+        به زودی
+      </span>
+    )}
+  </div>
 
-                  <button
-                    className="px-4 py-2 rounded-pill d-flex align-items-center gap-2 border-0 pastel-btn pastel-green"
-                    onClick={() => alert("خرید آزمون")}
-                  >
-                    <i className="bi bi-cart-check"></i> خرید آزمون
-                  </button>
-                </div>
+  {/* خرید آزمون */}
+  <div className="position-relative">
+    <button
+      className="px-4 py-2 rounded-pill d-flex align-items-center gap-2 border-0 pastel-btn pastel-green"
+      onClick={() =>
+        !test.comingSoon &&
+        (window.location.href = "https://braintest.ir/authentication/")
+      }
+      disabled={test.comingSoon}
+    >
+      <i className="bi bi-cart-check"></i>
+      خرید آزمون
+    </button>
+    {test.comingSoon && (
+      <span
+        className="badge bg-warning text-dark position-absolute top-0 translate-middle"
+        style={{ fontSize: "0.65rem" }}
+      >
+        به زودی
+      </span>
+    )}
+  </div>
+</div>
+
+
               </div>
             </Col>
 
