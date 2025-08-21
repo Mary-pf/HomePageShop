@@ -47,6 +47,14 @@ const TestPage = () => {
       sections.forEach((section) => observer.unobserve(section));
   }, []);
 
+  const formatText = (text) => {
+  return text.split("\n").map((line, i) => {
+    if (!line.trim()) return null; // خالی نگذار
+    return <p key={i}>{line}</p>;
+  });
+};
+
+
   if (!test) return notFound();
 
   return (
@@ -300,9 +308,10 @@ const TestPage = () => {
                 }}
               >
                 <div className="avoid-break" id="section1">
-                  <h5 className="fw-bold border-bottom pb-1 mb-3">معرفی آزمون</h5>
-                  <p>{test.description}</p>
-                </div>
+  <h5 className="fw-bold border-bottom pb-1 mb-3">معرفی آزمون</h5>
+  {formatText(test.description)}
+</div>
+
 
                 {test.features?.length > 0 && (
                   <div className="avoid-break" id="section2">
@@ -318,9 +327,13 @@ const TestPage = () => {
                 <div className="avoid-break" id="section3">
                   <h5 className="fw-bold border-bottom pb-1 mb-3">اطلاعات تکمیلی</h5>
                   <div>
-                    <h6 className="fw-semibold mb-1">مناسب برای:</h6>
-                    <p>{test.targetGroups.join("، ")}</p>
-                  </div>
+  <h6 className="fw-semibold mb-1">مناسب برای:</h6>
+  {test.targetGroups.map((group, i) => (
+    <p key={i}>{group}</p>
+  ))}
+</div>
+
+                 
                 </div>
               </section>
 

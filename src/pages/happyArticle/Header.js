@@ -11,7 +11,7 @@ function Header() {
   const [visibleChars, setVisibleChars] = useState(0);
 
   useEffect(() => {
-    const speed = 90;
+    const speed = 90; // سرعت تایپ
     let i = 0;
     const timer = setInterval(() => {
       i++;
@@ -34,7 +34,8 @@ function Header() {
         </Link>
 
         <div>
-          <img  loading="lazy"
+          <img
+            loading="lazy"
             src="/assets/Images/logo (2).png"
             alt="logo"
             style={{ width: "90px" }}
@@ -46,15 +47,17 @@ function Header() {
 
       <div className="bg-light py-2 my-2 px-3">
         <h6
-          className="display-4 fw-bold typewriter py-5"
+          className="fw-bold typewriter py-5"
           style={{
-            fontSize: "30px",
-            whiteSpace: "normal",
+            fontSize: "clamp(20px, 4vw, 32px)",
+            whiteSpace: "pre-wrap", // کلید حل مشکل 👈
             overflowWrap: "break-word",
             wordBreak: "break-word",
             direction: "rtl",
             textAlign: "center",
             lineHeight: 1.5,
+            maxWidth: "95%",
+            margin: "0 auto",
           }}
         >
           {fullText.slice(0, visibleChars)}

@@ -6,6 +6,7 @@ const timelineItems = [
     id: "collapseOne",
     title: "نقشه مسیرشناس (استعدادیابی)",
     image: "/assets/Images/11.png",
+    link: "tests/talent",
     text: "«مسیرشناس» با تحلیل‌های پیشرفته و هوش مصنوعی، ابزار حرفه‌ای شما برای شناسایی دقیق توانمندی‌ها و هدایت بهتر مراجعین است. با «مسیرشناس»، مسیر تحصیلی و شغلی مناسب را بر اساس استعدادها و علایق واقعی‌تان کشف کنید؛ آینده‌ای آگاهانه از همین‌جا آغاز می‌شود.",
   },
   {
@@ -13,6 +14,7 @@ const timelineItems = [
     id: "collapseTwo",
     title: "مسیر طلایی انتخاب رشته با شناخت دقیق استعدادها",
     image: "/assets/Images/99.png",
+    link: "tests/golden-path",
     text: "با «مسیر شناخت - مسیر طلایی کنکور»، آینده‌ات را هوشمند انتخاب کن. برای اولین‌بار در ایران، انتخاب رشته‌ای مبتنی بر هوش مصنوعی بومی‌سازی‌شده و تحلیل علمی ۲۵۰ ساله جهانی، به شما کمک می‌کند تا استعدادها و علایق واقعی‌تان را شناسایی و بهترین مسیر تحصیلی را انتخاب کنید.",
   },
   {
@@ -20,12 +22,14 @@ const timelineItems = [
     id: "collapseThree",
     title: "نقشه ستاره‌ها: گزینش برترین استعدادها",
     image: "/assets/Images/022.png",
+    link: "tests/organization-stars",
     text: 'آیا به دنبال شناسایی بهترین استعدادها برای سازمان‌تان هستید؟ با "مسیر شناخت: نیروی انسانی برتر"، به کمک هوش مصنوعی و روش‌های یادگیری عمیق، استعدادها و توانایی‌های واقعی افراد را کشف کنید...',
   },
   {
     number: 4,
     id: "collapseFour",
     title: "نقشه همسفر زندگی: مشاوره پیش از ازدواج",
+    link: "/tests/life-companion",
     image: "/assets/Images/011.png",
     text: "«همسفر زندگی» به شما کمک می‌کند تا با استفاده از هوش مصنوعی و آزمون‌های معتبر روانشناختی، نقاط قوت و ضعف خود را شناسایی و به یک زندگی مشترک موفق‌تر گام بردارید.",
   },
@@ -33,6 +37,7 @@ const timelineItems = [
     number: 5,
     id: "collapseFive",
     title: "نقشه نخبگان فردا (گزینش مدارس - متوسطه اول)",
+    link: "/tests/school-entrance-middle",
     image: "/assets/Images/66.png",
     text: "ابزار «نخبگان فردا» با استفاده از تست‌های روانشناسی و خودارزیابی، توانمندی‌های ذهنی، اجتماعی و عاطفی نوجوانان را شناسایی کرده و فرآیند انتخاب مدرسه را تسهیل می‌کند.",
   },
@@ -41,6 +46,7 @@ const timelineItems = [
     id: "collapseSix",
     title: "نقشه نخبگان فردا (گزینش مدارس - متوسطه دوم)",
     image: "/assets/Images/55.png",
+    link: "/tests/school-entrance-high",
     text: "ابزار «نخبگان فردا» با استفاده از تست‌های روانشناسی و خودارزیابی، به شناسایی استعدادها و توانمندی‌های نوجوانان در ابعاد ذهنی، اجتماعی و عاطفی کمک می‌کند.",
   },
   {
@@ -48,6 +54,7 @@ const timelineItems = [
     id: "collapseSeven",
     title: "نقشه نخبگان فردا (گزینش مدارس - دبستان)",
     image: "/assets/Images/88.png",
+    link: "/tests/school-entrance-primary",
     text: `                                        گزینش مدرسه ابتدایی برای والدین و مدارس یک چالش بزرگ است. ابزار «نخبگان فردا» با
                                         استفاده از
                                         تست‌های روانشناسی و خودارزیابی، به شناسایی استعدادها و ویژگی‌های ذهنی، اجتماعی و
@@ -60,6 +67,7 @@ const timelineItems = [
     id: "collapseEight",
     title: "نقشه آینه خانواده (شناخت و پرورش روابط خانوادگی)",
     image: "/assets/Images/part-7.jpeg",
+    link: "/tests/family-mirror",
     text: `آیا می‌خواهید روابط خانوادگی‌تان را بهبود دهید؟ «آینه خانواده» با استفاده از هوش مصنوعی و روان‌شناسی ۲۵۰ ساله، به شما کمک می‌کند تا ویژگی‌های منحصر‌به‌فرد خانواده‌تان را شناسایی کرده و الگوهای فرزندپروری و ارتباطات عاطفی را تقویت کنید، تا به یک خانواده همدل و موفق برسید.`,
   },
   {
@@ -67,6 +75,7 @@ const timelineItems = [
     id: "collapseNine",
     title: " کشف استعدادها در انتخاب:  رشته (پکیج دهم تا دوازدهم)نقشه آینده ساز",
     image: "/assets/Images/55.png",
+    link: "/tests/golden-path",
     text: "آیا به دنبال بهترین مسیر تحصیلی برای آینده‌ خود هستید؟ با «آینده‌ساز»، می‌توانید استعدادها و علایق واقعی‌تان را شناسایی کرده و از طریق آزمون‌های روانشناسی معتبر، شناخت دقیقی از توانایی‌هایتان پیدا کنید. این پلتفرم با استفاده از هوش مصنوعی و روش‌های یادگیری عمیق، شما را فراتر از انتخاب رشته هدایت کرده و به سمت آینده‌ای روشن و موفق می‌برد.",
   },
   {
@@ -74,6 +83,7 @@ const timelineItems = [
     id: "collapseTen",
     title: "نقشه سفر به دنیای عشق: کشف رازهای روابط عاطفی",
     image: "/assets/Images/part-2.jpeg",
+    link: "/tests/love-journey",
     text: `                                        «سفر به دنیای عشق» نخستین تجربه آموزشی و عاطفی در ایران است که با استفاده از هوش
                                         مصنوعی و
                                         روش‌های یادگیری عمیق طراحی شده است. این پکیج با آزمون‌ها و فعالیت‌های روانشناختی
@@ -90,6 +100,7 @@ const timelineItems = [
     id: "collapseEleven",
     title: "نقشه سفر به دنیای والدین: شناخت فرزندان",
     image: "/assets/Images/33.png",
+    link: "/tests/parents-world",
     text: `                                        آیا می‌خواهید روابط خانوادگی‌تان را تقویت کنید؟ «شناخت والدین» نخستین پکیج در ایران
                                         است که
                                         با
@@ -105,6 +116,7 @@ const timelineItems = [
     id: "collapseTwelve",
     title: "نقشه شروع آگاهانه: آمادگی برای فرزندآوری",
     image: "/assets/Images/44.png",
+    link: "/tests/conscious",
     text: `                                        آیا آماده ورود به دنیای فرزندآوری هستید؟ «شروع آگاهانه» با استفاده از هوش مصنوعی و
                                         ۲۵۰ سال
                                         علم
@@ -121,6 +133,7 @@ const timelineItems = [
     id: "collapseThirteen",
     title: "نقشه راز فرزندان (تعامل والدین و فرزند) - بیش از 16 سال",
     image: "/assets/Images/part-4.jpeg",
+    link: "/tests/parent-child-16plus",
     text: `                                        «راز فرزندان» با بهره‌گیری از هوش مصنوعی، به والدین کمک می‌کند تا از طریق آزمون‌های
                                         روانشناختی،
                                         شناختی عمیق از شخصیت و هیجانات فرزند خود پیدا کنند. این پکیج بومی‌شده و دقیق،
@@ -135,6 +148,7 @@ const timelineItems = [
     id: "collapseFourteen",
     title: `                                    نقشه گام‌های مشترک (تعامل معلم و دانش‌آموز) - کوچکتر از ۱۳ سال`,
     image: "/assets/Images/part-1.jpeg",
+    link: "/tests/teacher-student-under13",
     text: `                                        این نقشه شناختی با استفاده از آزمون‌های شخصیت و پرسشنامه‌های اختصاصی، راهکارهایی
                                         برای بهبود
                                         تعامل معلم با دانش‌آموز ارائه می‌دهد و به تقویت رابطه و رشد تحصیلی او کمک می‌کند.
@@ -151,6 +165,7 @@ const timelineItems = [
     title: `                                    نقشه گام‌های مشترک (تعامل معلم و دانش‌آموز) - بزرگتر از ۱۳ سال
 `,
     image: "/assets/Images/part-5.jpeg",
+    link: "/tests/teacher-student-13plus",
     text: `                                        این نقشه شناختی با استفاده از آزمون‌های شخصیت و پرسشنامه‌های اختصاصی، راهکارهایی
                                         برای بهبود
                                         تعامل معلم با دانش‌آموز و تقویت رابطه و رشد تحصیلی او ارائه می‌دهد. این پکیج برای
@@ -199,44 +214,67 @@ const TimeLine = () => {
                     aria-labelledby={`heading-${item.number}`}
                   >
                     <div className="accordion-body d-flex align-items-start justify-content-between gap-3 flex-nowrap timeline-content">
-                      {item.number % 2 !== 0 ? (
-                        <>
-                          {/* فرد - عکس سمت راست */}
-                          <div className="timeline-image">
-                            <img  loading="lazy"
-                              src={item.image}
-                              alt=""
-                              className="rounded-circle"
-                              style={{
-                                width: "100px",
-                                height: "100px",
-                                objectFit: "cover",
-                                flexShrink: 0,
-                              }}
-                            />
-                          </div>
-                          <p className="mb-0 timeline-text" style={{fontSize:"16px"}}>{item.text}</p>
-                        </>
-                      ) : (
-                        <>
-                          {/* زوج - عکس سمت چپ */}
-                          <p className="mb-0 timeline-text" style={{fontSize:"16px"}}>{item.text}</p>
-                          <div className="timeline-image">
-                            <img  loading="lazy"
-                              src={item.image}
-                              alt=""
-                              className="rounded-circle"
-                              style={{
-                                width: "100px",
-                                height: "100px",
-                                objectFit: "cover",
-                                flexShrink: 0,
-                              }}
-                            />
-                          </div>
-                        </>
-                      )}
-                    </div>
+  {item.number % 2 !== 0 ? (
+    <>
+      {/* فرد - عکس سمت راست */}
+      <div className="timeline-image">
+        <img
+          loading="lazy"
+          src={item.image}
+          alt=""
+          className="rounded-circle"
+          style={{
+            width: "100px",
+            height: "100px",
+            objectFit: "cover",
+            flexShrink: 0,
+          }}
+        />
+      </div>
+      <div>
+        <p className="mb-2 timeline-text" style={{ fontSize: "16px" }}>
+          {item.text}
+        </p>
+        <button
+          className="btn btn-sm info-btn mt-2"
+          onClick={() => (window.location.href = item.link)}
+        >
+          اطلاعات بیشتر
+        </button>
+      </div>
+    </>
+  ) : (
+    <>
+      {/* زوج - عکس سمت چپ */}
+      <div>
+        <p className="mb-2 timeline-text" style={{ fontSize: "16px" }}>
+          {item.text}
+        </p>
+        <button
+          className="btn btn-sm info-btn mt-2"
+          onClick={() => (window.location.href = item.link)}
+        >
+          اطلاعات بیشتر
+        </button>
+      </div>
+      <div className="timeline-image">
+        <img
+          loading="lazy"
+          src={item.image}
+          alt=""
+          className="rounded-circle"
+          style={{
+            width: "100px",
+            height: "100px",
+            objectFit: "cover",
+            flexShrink: 0,
+          }}
+        />
+      </div>
+    </>
+  )}
+</div>
+
                   </div>
                 </div>
                 <span className="number">{item.number}</span>

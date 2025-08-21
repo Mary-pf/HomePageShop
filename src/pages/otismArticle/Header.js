@@ -34,7 +34,8 @@ function Header() {
         </Link>
 
         <div>
-          <img  loading="lazy"
+          <img
+            loading="lazy"
             src="/assets/Images/logo (2).png"
             alt="logo"
             className="header-logo"
@@ -45,7 +46,7 @@ function Header() {
       </div>
 
       <div className="bg-light py-2 my-2 px-3">
-        <h6 className="display-4 fw-bold typewriter py-5">
+        <h6 className="typewriter-text fw-bold py-4">
           {fullText.slice(0, visibleChars)}
         </h6>
       </div>
@@ -54,14 +55,16 @@ function Header() {
         .header-logo {
           width: 90px;
         }
-        @media (max-width: 576px) {
-          .typewriter {
-            font-size: 22px !important;
-            white-space: normal !important;
-            overflow-wrap: break-word !important;
-            word-break: break-word !important;
-            line-height: 1.3 !important;
-          }
+
+        .typewriter-text {
+          font-size: clamp(18px, 4vw, 32px); /* ریسپانسیو */
+          line-height: 1.5;
+          white-space: normal;
+          overflow-wrap: break-word;
+          word-break: break-word;
+          text-align: center;
+          margin: 0 auto;
+          max-width: 95%;
         }
       `}</style>
     </div>

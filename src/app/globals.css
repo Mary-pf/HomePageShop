@@ -927,6 +927,24 @@ body.dark .timeline-item:nth-child(odd) {
   border-bottom-left-radius: 0;
 }
 
+.info-btn {
+  border: 2px solid #354f52;
+  color: #354f52;
+  background: transparent;
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.info-btn:hover {
+  background: #354f52;
+  color: #fff;
+}
+
+
 .number {
   position: absolute;
   top: 50%;
@@ -2364,6 +2382,36 @@ aside ul li a.active {
 @media (max-width: 767.98px) {
   .text-columns {
     column-count: 1 !important;
+  }
+}
+
+
+
+.main-image-container {
+  width: 100%;
+  max-height: 30rem;
+  position: relative;
+}
+
+.main-img {
+  width: 100rem;
+  max-height: 30rem;
+  display: block;
+  margin-right: auto;
+}
+
+@media (max-width: 768px) {
+  .main-img {
+    display: none; /* در موبایل عکس مخفی میشه */
+  }
+
+  .main-image-container {
+    background-color: #f4ead8; /* رنگ کرم */
+    min-height: 15rem; /* ارتفاع جایگزین */
+  }
+
+  .text-overlay {
+    right: 1rem; /* کمی نزدیک‌تر در موبایل */
   }
 }
 

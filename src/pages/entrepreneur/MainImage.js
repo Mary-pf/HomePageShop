@@ -3,18 +3,18 @@ import Link from "next/link";
 function MainImage() {
   return (
     <>
-      <div className="position-relative">
+      <div className="main-image-container position-relative">
       <img  loading="lazy"
           src="/images/WhatsApp Image 2025-08-07 at 12.26.23 PM.jpeg"
           alt="..."
-          className="img-fluid"
-          style={{
-            width: "100rem",
-            maxHeight: "30rem",
-            // opacity: 0.8,
-            display: "block",
-            marginRight: "auto",
-          }}
+          className="img-fluid main-img"
+          // style={{
+          //   width: "100rem",
+          //   maxHeight: "30rem",
+          //   // opacity: 0.8,
+          //   display: "block",
+          //   marginRight: "auto",
+          // }}
         />
 
         {/* تایتل‌ها روی عکس - سمت راست */}
