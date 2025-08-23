@@ -13,8 +13,8 @@ function MainImage() {
             width: "100rem",
             maxHeight: "30rem",
             // opacity: 0.8,
-            display: "block",
-            marginRight: "auto",
+            // display: "block",
+            // marginRight: "auto",
           }}
         />
 

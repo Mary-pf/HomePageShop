@@ -11,8 +11,8 @@ function MainImage() {
           style={{
             width: "100rem",
             maxHeight: "30rem",
-            display: "block",
-            marginRight: "auto",
+            // display: "block",
+            // marginRight: "auto",
           }}
         />
 

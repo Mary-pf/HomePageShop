@@ -9,9 +9,9 @@ function MainImage() {
             width: "100%",
             maxHeight: "30rem",
             height: "30rem",
-            backgroundColor: "#f5f1e9", // رنگ کرم روشن
-            display: "block",
-            marginRight: "auto",
+            backgroundColor: "#f5f1e9",
+            // display: "block",
+            // marginRight: "auto",
           }}
         />
 

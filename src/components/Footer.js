@@ -113,13 +113,14 @@ const Footer = () => {
             {/* آیکون‌های شبکه‌های اجتماعی */}
             <div className="d-flex gap-3 mt-3">
               <a
-                href="https://t.me/braintest.ir"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="social-icon"
-              >
-                <i className="fab fa-telegram-plane text-white"></i>
-              </a>
+  href="https://t.me/+989038995220"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="social-icon"
+>
+  <i className="fab fa-telegram-plane text-white"></i>
+</a>
+
               <a
                 href="https://instagram.com/braintest.ir_official"
                 target="_blank"
@@ -128,6 +129,17 @@ const Footer = () => {
               >
                 <i className="fab fa-instagram text-white"></i>
               </a>
+
+              <a
+    href="https://www.linkedin.com/company/braintestir"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="social-icon"
+  >
+    <i className="fab fa-linkedin text-white"></i>
+  </a>
+
+
               <a
                 href="https://wa.me/989038995220"
                 target="_blank"

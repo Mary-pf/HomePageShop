@@ -11,8 +11,8 @@ function MainImage() {
           style={{
             maxHeight: "30rem",
             // opacity: 0.8,
-            display: "block",
-            marginLeft: "auto",
+            // display: "block",
+            // marginLeft: "auto",
           }}
         />
         {/* تایتل‌ها روی عکس - سمت راست */}
