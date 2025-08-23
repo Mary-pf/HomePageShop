@@ -22,7 +22,18 @@ function Header() {
       <HeaderJournal />
 
       <div className="bg-light py-2 my-2 px-3">
-        <h6 className="display-4 fw-bold typewriter py-5">
+        <h6 
+className="display-4 fw-bold py-5"
+  style={{
+    fontSize: "30px",
+    whiteSpace: "pre-wrap", // 👈 خط‌شکن همراه با تایپ درست
+    overflowWrap: "break-word",
+    wordBreak: "break-word",
+    direction: "rtl",
+    textAlign: "center",
+    lineHeight: 1.5,
+  }}
+        >
           {fullText.slice(0, visibleChars)}
         </h6>
       </div>

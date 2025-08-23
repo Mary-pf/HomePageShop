@@ -3,16 +3,16 @@ import Link from "next/link";
 function MainImage() {
   return (
     <>
-      <div className="position-relative">
+      <div className="main-image-container position-relative">
         <img  loading="lazy"
           src="/assets/Images/journal5.jpeg"
           alt="..."
-          className="img-fluid"
+          className="img-fluid main-img"
           style={{
             maxHeight: "30rem",
             // opacity: 0.8,
-            display: "block",
-            marginLeft: "auto",
+            // display: "block",
+            // marginLeft: "auto",
           }}
         />
 

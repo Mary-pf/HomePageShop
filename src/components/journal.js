@@ -165,7 +165,7 @@ const Journal = () => {
                       >
                         <i className="bi bi-clock me-1 mt-2 ps-1"></i>۴ دقیقه
                       </span>
-                      <Link href="/4" className="btn btn-primary btn-sm">
+                      <Link href="/4" className="btn btn-primary btn-sm mt-4">
                         مشاهده مقاله
                       </Link>
                     </div>

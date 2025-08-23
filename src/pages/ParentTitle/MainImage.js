@@ -1,11 +1,11 @@
 function MainImage() {
   return (
     <>
-      <div className="position-relative">
+      <div className="main-image-container position-relative">
         <img  loading="lazy"
           src="/assets/Images/journal2.jpeg"
           alt="..."
-          className="img-fluid w-100"
+          className="img-fluid w-100 main-img"
           style={{ maxHeight: "28rem", 
             // opacity: 0.8
            }}

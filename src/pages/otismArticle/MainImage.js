@@ -3,11 +3,11 @@ import React from "react";
 function MainImage({ onScrollTo }) {
   return (
     <>
-      <div className="position-relative">
+      <div className="main-image-container position-relative">
         <img  loading="lazy"
           src="/assets/Images/journal7.jpeg"
           alt="..."
-          className="img-fluid"
+          className="img-fluid main-img"
           style={{
             width: "100%",
             maxHeight: "30rem",

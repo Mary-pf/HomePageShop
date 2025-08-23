@@ -46,16 +46,16 @@ function Header() {
 
       <div className="bg-light py-2 my-2 px-3">
         <h1
-          className="display-4 fw-bold typewriter py-5"
-          style={{
-            whiteSpace: "normal",
-            overflowWrap: "break-word",
-            wordBreak: "break-word",
-            direction: "rtl",
-            textAlign: "center",
-            fontSize: "40px",
-            lineHeight: 1.3,
-          }}
+className="display-4 fw-bold py-5"
+  style={{
+    fontSize: "30px",
+    whiteSpace: "pre-wrap", // 👈 خط‌شکن همراه با تایپ درست
+    overflowWrap: "break-word",
+    wordBreak: "break-word",
+    direction: "rtl",
+    textAlign: "center",
+    lineHeight: 1.5,
+  }}
         >
           {fullText.slice(0, visibleChars)}
         </h1>

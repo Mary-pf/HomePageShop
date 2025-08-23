@@ -3,11 +3,11 @@ import Link from "next/link";
 function MainImage() {
   return (
     <>
-      <div className="position-relative">
+      <div className="main-image-container position-relative">
         <img  loading="lazy"
           src="/images/WhatsApp Image 2025-08-07 at 9.03.56 AM.jpeg"
           alt="..."
-          className="img-fluid"
+          className="img-fluid main-img"
           style={{
             width: "100rem",
             maxHeight: "30rem",

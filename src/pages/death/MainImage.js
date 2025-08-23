@@ -3,12 +3,12 @@ import Link from "next/link";
 function MainImage() {
   return (
     <>
-      <div className="position-relative">
+      <div className="main-image-container position-relative">
         {/* پس‌زمینه کرم به جای عکس */}
         <img  loading="lazy"
           src="/images/WhatsApp Image 2025-08-07 at 8.56.50 AM.jpeg"
           alt="..."
-          className="img-fluid"
+          className="img-fluid main-img"
           style={{
             width: "100rem",
             maxHeight: "30rem",
