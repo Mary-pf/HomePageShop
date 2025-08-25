@@ -2249,6 +2249,13 @@ body.dark .bg-custom{
   }
 }
 
+@media (max-width: 767.98px) { /* موبایل xs و sm */
+  .row.custom-mobile-margin {
+    margin-right: calc(-2.2 * var(--bs-gutter-x)) !important;
+  }
+}
+
+
 /*  */
 .typewriter {
   /* حذف no-wrap */

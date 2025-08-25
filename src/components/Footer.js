@@ -8,7 +8,7 @@ const Footer = () => {
           {/* درباره ما */}
           <div className="about col-12 col-md-6 col-lg-3 text-light text-center text-md-end mb-4 mb-md-0">
             <h4 className="mb-2 footer-header">درباره ما</h4>
-            <p className="mb-4 ms-4" style={{ textAlign: "justify" }}>
+            <p className="mb-4 ms-md-4" style={{ textAlign: "justify" }}>
               مجموعه تست مغز ارائه‌دهنده تست‌های روانشناسی و شناختی به صورت
               آنلاین در بستر وب است. ما با گسترش و توسعه مداوم این تست‌ها، امکان
               ارزیابی هرچه دقیق‌تر شاخصه‌های شناختی را فراهم می‌کنیم. هدف ما

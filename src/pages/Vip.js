@@ -238,14 +238,14 @@ const VIP = () => {
         از تخفیف استثنائی محصولات ما بهره‌مند خواهید شد!
       </p>
 
-      <div className="row justify-content-center">
+      <div className="row justify-content-center custom-mobile-margin">
         {plans.map((plan, index) => {
           const isFlipped = flippedCards[index] || false;
 
           return (
             <div className="col-md-4 mb-4" key={index}>
               <div className="flip-card-container">
-                <div className={`flip-card ${isFlipped ? "flipped" : ""}`}>
+                <div className={`flip-card ml-md-4 ${isFlipped ? "flipped" : ""}`}>
                   
                   {/* جلو کارت */}
                   <div className={`card h-100 shadow-sm ${plan.highlight ? "border-custom border-2" : "bg-custom"}`}>
@@ -303,9 +303,9 @@ const VIP = () => {
   style={{
     width: "100%",       // عرض کل کارت
     height: "auto",      // ارتفاع متناسب با عرض (نسبت تصویر حفظ می‌شود)
-    objectFit: "cover",  // تصویر کاملاً پر می‌شود و نسبت حفظ می‌شود
+    objectFit: "cover",
     backgroundColor: "#fff",
-    borderRadius: "8px", // یا 0 برای بدون گرد شدن
+    borderRadius: "8px",
   }}
 />
 
@@ -315,7 +315,7 @@ const VIP = () => {
   className="btn btn-sm mt-2 d-block mx-auto"
   onClick={() => toggleFlip(index)}
   style={{
-    backgroundColor: "#6c757d", // رنگ توسی متوسط (Bootstrap secondary)
+    backgroundColor: "#6c757d",
     borderRadius: "8px",
     color: "white",
     border: "none",
