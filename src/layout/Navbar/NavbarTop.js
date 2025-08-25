@@ -134,7 +134,6 @@ const NavbarTop = () => {
         </div>
       </nav>
 
-      {/* منوی کالپس زیر نوبار */}
       <div
         className="collapse"
         id="navbarSupportedContent"
@@ -155,7 +154,7 @@ const NavbarTop = () => {
               خانه
             </Link>
           </li>
-          {/* <li className="nav-item dropdown pe-4">
+          <li className="nav-item dropdown pe-4">
             <Link
               className="nav-link dropdown-toggle"
               href="#"
@@ -207,7 +206,7 @@ const NavbarTop = () => {
                 </Link>
               </li>
             </ul>
-          </li> */}
+          </li>
           <li className="nav-item pe-4">
             <Link className="nav-link" href="/CognitiveMap">
               نقشه شناخت

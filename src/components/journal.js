@@ -252,7 +252,7 @@ const Journal = () => {
                         <i className="card-i bi bi-clock pt-1"></i> ۴ دقیقه
                       </span>
                       <Link
-                        href="/7"
+                        href="/6"
                         className="btn btn-primary bg-light btn-sm btn-white"
                         style={{ color: "#84a98c" }}
                       >
