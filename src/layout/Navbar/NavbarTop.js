@@ -78,7 +78,7 @@ const NavbarTop = () => {
           />
 
           <button
-            className="custom-toggler d-lg-none"
+            className="custom-toggler d-lg-none navbar-collapse-transparent"
             type="button"
             data-bs-toggle="collapse"
             data-bs-target="#navbarSupportedContent"
@@ -87,6 +87,7 @@ const NavbarTop = () => {
             aria-label="تغییر منو"
             style={{
               position: "fixed",
+               backgroundColor: "transparent",
               top: "28px",
               right: "120px",
               zIndex: 1150,

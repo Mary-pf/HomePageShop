@@ -1248,6 +1248,8 @@ body.dark .dropdown-item:hover {
   /* background-color: var(--clr-primary-4); */
 }
 
+
+
 .accordion-button:not(.collapsed)::after {
   filter: brightness(0) saturate(100%) invert(18%) sepia(52%) saturate(512%)
     hue-rotate(136deg) brightness(94%) contrast(91%);
@@ -2434,8 +2436,9 @@ aside ul li a.active {
 
 
 /* Navbar Response */
-
-
+.navbar-collapse-transparent {
+  background-color: transparent !important;
+}
 
 
 
