@@ -188,7 +188,7 @@ export default function Home() {
 
       <Container className="mt-5 mb-5" dir="rtl">
         <Tab.Container activeKey={activeTab} onSelect={(k) => { setActiveTab(k); setActiveBanner(0); }}>
-          <Nav variant="tabs" className="custom-tabs mb-4 justify-content-center">
+          <Nav variant="tabs" className="custom-tabs mb-4 justify-content-start">
             {Object.keys(cardsData).map((key) => (
               <Nav.Item key={key}>
                 <Nav.Link eventKey={key} className="fw-bold px-4 py-2">

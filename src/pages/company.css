@@ -1,6 +1,5 @@
-/* تب‌ها */
 .custom-tabs .nav-link {
-  font-size: 1rem; /* فقط سایز */
+  font-size: 1rem;
   padding: 12px 24px;
   border-radius: 12px 12px 0 0;
   color: #555;
@@ -78,10 +77,10 @@
 }
 
 .accordion-button:not(.collapsed) .accordion-icon {
-  transform: rotate(45deg); /* + به × تبدیل می‌شود */
+  transform: rotate(45deg);
 }
 
-/* کمی سایه و استایل جذاب */
+
 .custom-accordion {
   border: 1px solid #dcdcdc;
   border-radius: 0.5rem;
@@ -135,7 +134,7 @@
 }
 
 .custom-btn {
-  background: linear-gradient(90deg,#4caf50,#81c784);
+  background: linear-gradient(90deg,#84a98c,#52796f);
   color: white;
   font-weight: 600;
 }
@@ -161,10 +160,12 @@
   cursor: pointer;
   padding: 1rem;
 }
+
 .banner-tab:hover {
   background-color: #e8f5e9;
   transform: translateY(-5px);
 }
+
 .banner-tab.active {
   background-color: #c8e6c9;
   font-weight: bold;
