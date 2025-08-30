@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const Footer = () => {
   return (
-    <footer>
+    <footer dir="rtl">
       <div className="container pt-4">
         <div className="row">
           {/* درباره ما */}

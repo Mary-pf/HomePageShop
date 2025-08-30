@@ -1,25 +1,61 @@
-.custom-tabs .nav-link {
-  font-size: 1rem;
-  padding: 12px 24px;
-  border-radius: 12px 12px 0 0;
-  color: #555;
-  background: #f8f9fa;
-  margin: 0 4px;
-  transition: all 0.3s ease;
+body {
+  font-family: 'Vazir', sans-serif;
 }
 
-.custom-tabs .nav-link.active {
-  background: #84a98c !important;
-  color: #fff !important;
-  box-shadow: 0px -2px 10px rgba(0, 0, 0, 0.1);
+
+/* ---------------- Tabs ---------------- */
+.custom-tabs .nav-link {
+  font-family: inherit; /* پیروی از فونت گلوبال */
+  font-size: 1.1rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 12px 12px 0 0;
+  color: #cfd8dc; /* متن روشن حالت غیر فعال */
+  background: linear-gradient(145deg, #1e2a38, #1a2230); /* سورمه‌ای تیره با gradient */
+  margin: 0 8px;
+  position: relative;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
 }
 
 .custom-tabs .nav-link:hover {
-  background: #e9ecef;
-  color: #000;
+  background: linear-gradient(145deg, #2c3e50, #1e2c3c);
+  color: #fff;
+  transform: translateY(-2px);
 }
 
-/* کارت */
+.custom-tabs .nav-link.active {
+  background: linear-gradient(145deg, #0d3b66, #1b6ca8); /* سورمه‌ای تیره‌تر */
+  color: #fff !important;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  border-bottom: 3px solid #03a9f4; /* رنگ زیر خط */
+}
+
+/* underline animation */
+.custom-tabs .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  bottom: 0;
+  left: 50%;
+  background: #03a9f4; /* رنگ خط */
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.custom-tabs .nav-link.active::after {
+  width: 80%;
+}
+
+/* optional: small shadow for hover */
+.custom-tabs .nav-link:hover::after {
+  width: 50%;
+}
+
+
+
+/* ---------------- Cards ---------------- */
 .custom-card {
   border: none;
   border-radius: 16px;
@@ -28,10 +64,19 @@
   box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.08);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-
 .custom-card:hover {
   transform: translateY(-4px);
   box-shadow: 0px 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.custom-card-hover:hover {
+  transform: translateY(-8px) rotate3d(1, 1, 0, 3deg);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.15);
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+  transition: all 0.3s ease-in-out;
 }
 
 .custom-card ul li {
@@ -40,151 +85,102 @@
   color: #333;
 }
 
-.custom-card-hover {
-  transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.custom-card-hover:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-}
-
-.img-fluid {
-  height: 100%;
-  object-fit: cover;
-}
-
-.custom-btn {
-  background-color: #84a98c !important;
-  border: none !important;
-  transition: background-color 0.3s;
-}
-
-.custom-btn:hover {
-  background-color: #6b8f75;
-}
-
-.custom-tabs .nav-link {
-  font-size: 1.1rem;
-  margin: 0 0.5rem;
-}
-
-
-/* آیکون + / – برای Accordion */
-.accordion-button .accordion-icon {
-  font-size: 1.5rem;
-  transition: transform 0.3s ease;
-}
-
-.accordion-button:not(.collapsed) .accordion-icon {
-  transform: rotate(45deg);
-}
-
-
-.custom-accordion {
-  border: 1px solid #dcdcdc;
-  border-radius: 0.5rem;
-  margin-bottom: 1rem;
-  overflow: hidden;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-}
-
-.accordion-body {
-  background-color: #f9f9f9;
-  font-size: 1rem;
-  line-height: 1.6;
-}
-
-.faq-icon {
-  transition: transform 0.3s ease;
-}
-
-.accordion-button:not(.collapsed) .faq-icon {
-  transform: rotate(45deg);
-}
-
-.custom-accordion {
-  border: 1px solid #dcdcdc;
-  border-radius: 0.5rem;
-  margin-bottom: 1rem;
-  overflow: hidden;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-}
-
-.accordion-body {
-  background-color: #f9f9f9;
-  font-size: 1rem;
-  line-height: 1.6;
-  transition: all 0.3s ease;
-}
-
-.custom-card-hover:hover {
-  transform: translateY(-10px);
-  transition: 0.3s;
-  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
-}
-
-.hover-scale:hover {
-  transform: scale(1.05);
-  transition: all 0.3s ease-in-out;
-}
-
 .gradient-bg {
-  background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+  background: linear-gradient(135deg, #e0e7ef, #cdd6e5); /* طیف آبی روشن */
 }
 
+/* ---------------- Buttons ---------------- */
 .custom-btn {
-  background: linear-gradient(90deg,#84a98c,#52796f);
+  background: linear-gradient(90deg,#0d3b66,#1b6ca8); /* سورمه‌ای → آبی */
   color: white;
   font-weight: 600;
-}
-
-.custom-tabs .nav-link.active {
-  border-bottom: 3px solid #4caf50;
+  border: none !important;
+  border-radius: 50px;
+  padding: 10px 24px;
+  position: relative;
+  overflow: hidden;
   transition: 0.3s;
 }
-
-.custom-accordion .accordion-button:not(.collapsed) {
-  background-color: #e8f5e9;
-  color: #2e7d32;
-  font-weight: 600;
+.custom-btn:hover {
+  background-color: #144e8c; /* آبی تیره‌تر */
+}
+.custom-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: rgba(255,255,255,0.3);
+  transform: skewX(-25deg);
+  transition: 0.5s;
+}
+.custom-btn:hover::before {
+  left: 125%;
 }
 
-.hover-scale:hover {
-  transform: scale(1.05);
-  transition: all 0.3s ease-in-out;
-}
-
+/* ---------------- Banner Tabs ---------------- */
 .banner-tab {
   transition: 0.3s;
   cursor: pointer;
   padding: 1rem;
+  border-radius: 12px;
 }
-
 .banner-tab:hover {
-  background-color: #e8f5e9;
+  background-color: #e3f2fd; /* آبی خیلی روشن */
   transform: translateY(-5px);
 }
-
 .banner-tab.active {
-  background-color: #c8e6c9;
+  background: #bbdefb; /* آبی ملایم */
   font-weight: bold;
+  border-left: 4px solid #1b6ca8;
 }
 
-.banner-content-wrapper {
-  position: relative;
-  overflow: hidden;
+/* ---------------- FAQ (Accordion) ---------------- */
+.custom-accordion .accordion-button {
+  background-color: #0d3b66 !important; /* رنگ مورد نظر شما */
+  color: #fff !important; /* رنگ متن سفید */
 }
 
-.banner-content {
-  display: flex;
+.accordion-button::after {
+  content: "▼" !important;
+  font-size: 0.8rem !important;
+  color: #fff !important;
+  transform: rotate(0deg) !important;
+  transition: transform 0.2s ease !important;
+}
+
+.accordion-button.collapsed::after {
+  transform: rotate(-90deg) !important;
+}
+
+
+.custom-accordion .accordion-button:not(.collapsed) {
+  background-color: #0d3b66 !important; 
+  color: #fff !important;
+}
+
+/* بدنه پاسخ‌ها */
+.custom-accordion .accordion-body {
+  background-color: #e6f0fa !important;
+  color: #000 !important;
+}
+
+
+/* ---------------- Animation ---------------- */
+.fade-up {
   opacity: 0;
-  transform: translateY(10px);
-  transition: all 0.5s ease-in-out;
+  transform: translateY(20px);
+  animation: fadeUp 0.6s ease forwards;
 }
-.banner-content.fade-in {
-  opacity: 1;
-  transform: translateY(0);
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-
+/* ---------------- Body Background ---------------- */
+body {
+  background: linear-gradient(135deg, #f4f7fb, #e3eaf4) !important; /* طیف آبی روشن */
+}

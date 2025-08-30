@@ -33,7 +33,7 @@ function AppWrapper({ children }) {
     showLoader("در حال بارگذاری صفحه...");
     const timeout = setTimeout(() => {
       hideLoader();
-    }, 400); // قابل تنظیم
+    }, 400);
     
     return () => clearTimeout(timeout);
   }, [pathname]);
@@ -45,7 +45,7 @@ function AppWrapper({ children }) {
 
 //   const timeout = setTimeout(() => {
 //     hideLoader();
-//   }, 500); // ⬅️ می‌تونی این زمان رو تنظیم کنی
+//   }, 500); //
 
 //   return () => clearTimeout(timeout);
 // }, [pathname]);

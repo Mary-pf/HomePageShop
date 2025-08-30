@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Home from "@/components/Home";
 import Footer from "@/components/Footer";
 import 'vazir-font/dist/font-face.css';
+import MainLayout from "@/layout/MainLayout";
 
 
 export default function HomePage() {
@@ -15,9 +16,10 @@ export default function HomePage() {
 
   return (
     <>
-      <Header />
+      <MainLayout>
       <Home />
-      <Footer />
+      </MainLayout>
+      
     </>
   );
 }
