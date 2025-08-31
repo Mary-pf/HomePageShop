@@ -16,12 +16,37 @@
   --clr-grey-2: #617d98;
   --clr-grey-3: rgb(241, 245, 248);
   --clr-white: #fff;
-  --ff-primary: "vazir", sans-serif;
+  --ff-title: "Lalezar";
+  --ff-body: "Gandom";
+  --bs-body-font-family: var(--ff-body), sans-serif !important;
   --transition: all 0.3s linear;
   --radius: 0.5rem;
   --light-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
   --dark-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
   --max-width: 1170px;
+}
+
+@font-face {
+  font-family: "Lalezar";
+  src: 
+    url("/fonts/Lalezar-Regular.ttf") format("truetype"),
+    url("/fonts/Lalezar-Regular.woff") format("woff"),
+    url("/fonts/Lalezar-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* فونت Gandom */
+@font-face {
+  font-family: "Gandom";
+  src: 
+    url("/fonts/Gandom.ttf") format("truetype"),
+    url("/fonts/Gandom.woff") format("woff"),
+    url("/fonts/Gandom.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
 }
 
 * {
@@ -35,7 +60,7 @@ body {
   background: #fef8f6 !important;
   font-family: sans-serif;
   text-align: center;
-  font-family: "Vazir", sans-serif;
+  font-family: var(--ff-body), sans-serif;
 }
 
 #__next {
@@ -49,15 +74,22 @@ html, body {
   overflow-x: hidden;
 }
 
+h1, h2, h3, h4, h5, h6,
+strong, b, .title {
+  font-family: var(--ff-title), sans-serif;
+}
+
+h5, p {
+  font-family: var(--ff-body), sans-serif;
+}
+
+
 .navbar {
   background: var(--clr-primary-2);
-
   width: calc(100vw - 40px) !important;
-
   max-width: 100%;
   margin-left: auto;
   margin-right: auto;
-
   border-radius: 10px;
   padding: 10px 20px;
   box-sizing: border-box;

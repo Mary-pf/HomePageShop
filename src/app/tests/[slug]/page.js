@@ -302,7 +302,7 @@ const TestPage = () => {
                 dir="rtl"
                 style={{
                   textAlign: "justify",
-                  fontFamily: "'Vazirmatn', sans-serif",
+                  // fontFamily: "'Vazirmatn', sans-serif",
                   fontSize: "1rem",
                   lineHeight: "1.6",
                 }}

@@ -18,7 +18,7 @@ const ReportPage = () => {
       <h1 className="mb-4">{test.title} - نمونه گزارش</h1>
       
       {/* فرض کن گزارش در test.reportContent ذخیره شده */}
-      <div style={{ fontFamily: "'Vazirmatn', sans-serif", lineHeight: 1.6 }}>
+      <div style={{lineHeight: 1.6 }}>
         {test.reportContent ? (
           <div dangerouslySetInnerHTML={{ __html: test.reportContent }} />
         ) : (

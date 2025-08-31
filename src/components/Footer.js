@@ -189,7 +189,7 @@ const Footer = () => {
       <style jsx>{`
         footer {
           padding: 2rem 1rem;
-          font-family: Vazir, sans-serif;
+          // font-family: Vazir, sans-serif;
           color: #ccc;
         }
 

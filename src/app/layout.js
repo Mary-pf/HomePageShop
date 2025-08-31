@@ -12,7 +12,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import "@fortawesome/fontawesome-free/css/all.min.css";
 import "animate.css";
-import "@fontsource/vazir";
+// import "@fontsource/vazir";
 import "./globals.css";
 
 // ✅ کنترل لودینگ بوت‌استرپ و تغییر مسیر
@@ -60,7 +60,7 @@ export default function RootLayout({ children }) {
         <link rel="stylesheet" href="/auth/css/main.css" />
         <link rel="stylesheet" href="/auth/css/util.css" />
       </head>
-      <body style={{ fontFamily: "Vazir, sans-serif" }}>
+      <body>
         <Provider store={store}>
           <CartProvider>
             <LoadingProvider>

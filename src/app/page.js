@@ -5,7 +5,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import Header from "@/components/Header";
 import Home from "@/components/Home";
 import Footer from "@/components/Footer";
-import 'vazir-font/dist/font-face.css';
+// import 'vazir-font/dist/font-face.css';
 import MainLayout from "@/layout/MainLayout";
 
 

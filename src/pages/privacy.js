@@ -137,17 +137,17 @@ export default function Privacy() {
           href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css"
           rel="stylesheet"
         />
-        <link
+        {/* <link
           href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css"
           rel="stylesheet"
-        />
+        /> */}
       </Head>
 
       <main
         dir="rtl"
         className="container my-5 px-3 px-md-5"
         style={{
-          fontFamily: "'Vazir', Tahoma, sans-serif",
+          // fontFamily: "'Vazir', Tahoma, sans-serif",
           color: "#333",
           background: "#f9fbfd",
           minHeight: "100vh",

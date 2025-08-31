@@ -135,10 +135,10 @@ export default function Rules() {
           href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css"
           rel="stylesheet"
         />
-        <link
+        {/* <link
           href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css"
           rel="stylesheet"
-        />
+        /> */}
       </Head>
 
       <main
@@ -155,7 +155,7 @@ export default function Rules() {
 
         <p
           className="text-center lead mb-5 text-secondary mx-auto"
-          style={{ maxWidth: 720, lineHeight: 1.7, fontFamily: "Vazir, Tahoma, sans-serif" }}
+          style={{ maxWidth: 720, lineHeight: 1.7 }}
         >
           مراجع گرامی،
           <br />
@@ -181,14 +181,14 @@ export default function Rules() {
                   </div>
                   <h5
                     className="mb-0 fw-bold"
-                    style={{ letterSpacing: "0.02em", color: "#0B3D91", fontFamily: "Vazir, Tahoma, sans-serif" }}
+                    style={{ letterSpacing: "0.02em", color: "#0B3D91"}}
                   >
                     {title}
                   </h5>
                 </div>
                 <div
                   className="text-dark"
-                  style={{ lineHeight: 1.6, fontSize: "1rem", fontFamily: "Vazir, Tahoma, sans-serif" }}
+                  style={{ lineHeight: 1.6, fontSize: "1rem"}}
                 >
                   {content}
                 </div>
@@ -239,7 +239,7 @@ export default function Rules() {
 
       <style jsx>{`
         .font-vazir {
-          font-family: "Vazir", Tahoma, sans-serif;
+          // font-family: "Vazir", Tahoma, sans-serif;
         }
         .glass-card {
           background: rgba(255 255 255 / 0.6);
