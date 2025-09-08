@@ -223,8 +223,8 @@ export default function Home() {
           {testimonials.map((t, idx) => (
             <Col md={6} key={idx}>
               <div className="custom-card text-center">
-                <img src={t.img} className="rounded-circle mb-3" width="80" />
-                <p className="text-muted">"{t.text}"</p>
+                <img src={t.img} className="rounded-circle mb-3" width="80" alt="..."/>
+                <p className="text-muted">{t.text}</p>
                 <h6 className="fw-bold">{t.name}</h6>
               </div>
             </Col>
