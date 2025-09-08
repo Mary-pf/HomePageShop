@@ -59,7 +59,7 @@ function Article() {
     <p className="border-end border-3 pe-4">
         
        <strong>استنفورد-بینه:</strong> بررسی جامع حافظه، استدلال و درک کلامی<br />
-<strong>کوپ (KABC):</strong> تمرکز بر تفکر منطقی، حافظه و مشکلات یادگیری<br />
+<strong>(KABC):</strong> تمرکز بر تفکر منطقی، حافظه و مشکلات یادگیری<br />
 <strong>کاکس (CFIT):</strong> سنجش هوش بدون وابستگی فرهنگی یا زبانی<br />
       </p>
 
