@@ -50,7 +50,7 @@ function Header() {
 className="display-4 fw-bold py-5"
   style={{
     fontSize: "30px",
-    whiteSpace: "pre-wrap", // 👈 خط‌شکن همراه با تایپ درست
+    whiteSpace: "pre-wrap",
     overflowWrap: "break-word",
     wordBreak: "break-word",
     direction: "rtl",
@@ -68,7 +68,7 @@ className="display-4 fw-bold py-5"
         }
 
         .typewriter-text {
-          font-size: clamp(18px, 4vw, 32px); /* ریسپانسیو */
+          font-size: clamp(18px, 4vw, 32px);
           line-height: 1.5;
           white-space: normal;
           overflow-wrap: break-word;
