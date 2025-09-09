@@ -125,7 +125,7 @@ export default function Courses() {
                           <h5 className="card-title fs-6 mb-1">{exam.title}</h5>
                           <p className="card-text small mb-2">{exam.description}</p>
                         </div>
-                        <button className="btn btn-sm btn-light ms-1 mt-1" onClick={() => toggleFlip(exam.id)} style={{ borderRadius:12, color:'#f39c12', fontWeight:'bold' }}>راهنما</button>
+                        <button className="btn btn-sm btn-light ms-1 mt-1" onClick={() => toggleFlip(exam.id)} style={{ borderRadius:12, color:'#f39c12', fontWeight:'bold', whiteSpace: "nowrap" }}>راهنما</button>
                       </div>
 
                       <p className="card-text fw-bold small">قیمت: {toPersianDigits((exam.price||0).toLocaleString())} تومان</p>
