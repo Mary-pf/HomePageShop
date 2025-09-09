@@ -286,8 +286,8 @@ const CognitiveMap = () => {
             key={category}
             className={`btn btn-sm rounded-pill px-3 py-2 fw-semibold shadow-sm flex-shrink-0 ${
               selectedCategory === category
-                ? "btn-primary text-white p-x"
-                : "btn-outline-secondary"
+                ? "btn-primary btn-outline-light text-dark p-x"
+                : "btn-light text-secondary"
             }`}
             onClick={() => setSelectedCategory(category)}
             style={{

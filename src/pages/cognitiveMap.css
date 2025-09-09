@@ -51,6 +51,10 @@ body, * {
   font-family: var(--ff-body), sans-serif;
 }
 
+h2{
+  font-family: var(--ff-title) !important;
+}
+
 .cognitive-background {
   background-image: url('/images/download (11).jpeg') !important;
   background-repeat: no-repeat;
@@ -570,4 +574,17 @@ body.dark .cognitive-background {
     padding-left: 20px !important;
     padding-right: 20px !important;
 }
+
+.categories-container {
+  flex-wrap: wrap; /* اجازه میده دکمه‌ها وقتی جا نیستن به خط بعد برن */
+  justify-content: center;
+  gap: 0.5rem; /* فاصله بین دکمه‌ها */
+  overflow-x: auto; /* اگر بخوای اسکرول افقی باشه */
+}
+
+.categories-container button {
+  min-width: 100px; /* حداقل عرض دکمه */
+  white-space: nowrap; /* جلوگیری از شکستن متن دکمه */
+}
+
 

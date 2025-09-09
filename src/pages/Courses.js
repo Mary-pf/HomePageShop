@@ -97,11 +97,18 @@ export default function Courses() {
 
         <h2 className="mb-4 text-center pt-4">آزمون‌های روانشناختی</h2>
 
-        <div className="d-flex justify-content-center overflow-auto gap-2 mb-4 px-2 py-1" style={{ scrollbarWidth: 'none' }}>
-          {categories.map(c => (
-            <button key={c} className={`btn btn-sm rounded-pill px-3 py-2 fw-semibold shadow-sm flex-shrink-0 ${selectedCategory===c? 'btn-primary text-white':'btn-outline-secondary'}`} onClick={() => setSelectedCategory(c)} style={{ minWidth: 80 }}>{c}</button>
-          ))}
-        </div>
+        <div className="d-flex justify-content-center overflow-auto gap-2 mb-4 px-2 py-1 categories-container">
+  {categories.map(c => (
+    <button
+      key={c}
+      className={`btn btn-sm rounded-pill px-3 py-2 fw-semibold shadow-sm flex-shrink-0 ${selectedCategory===c? 'btn-primary text-white':'btn-light text-secondary'}`}
+      onClick={() => setSelectedCategory(c)}
+    >
+      {c}
+    </button>
+  ))}
+</div>
+
 
         <div className="row g-3">
           {filteredExams.map(exam => (
