@@ -48,10 +48,26 @@ const TestPage = () => {
   }, []);
 
   const formatText = (text) => {
-  return text.split("\n").map((line, i) => {
-    if (!line.trim()) return null; // خالی نگذار
-    return <p key={i}>{line}</p>;
-  });
+  if (!text) return null;
+
+  // اگر آرایه است، هر آیتم را جداگانه تبدیل به <p> کن
+  if (Array.isArray(text)) {
+    return text.map((line, i) => {
+      if (!line || !line.trim()) return null;
+      return <p key={i}>{line}</p>;
+    });
+  }
+
+  // اگر رشته است، split کن
+  if (typeof text === "string") {
+    return text.split("\n").map((line, i) => {
+      if (!line.trim()) return null;
+      return <p key={i}>{line}</p>;
+    });
+  }
+
+  return null;
+
 };
 
 
@@ -307,10 +323,11 @@ const TestPage = () => {
                   lineHeight: "1.6",
                 }}
               >
-                <div className="avoid-break" id="section1">
+      <div className="avoid-break" id="section1">
   <h5 className="fw-bold border-bottom pb-1 mb-3">معرفی آزمون</h5>
   {formatText(test.description)}
 </div>
+
 
 
                 {test.features?.length > 0 && (

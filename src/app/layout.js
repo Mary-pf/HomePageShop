@@ -62,11 +62,11 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         <Provider store={store}>
-          <CartProvider>
             <LoadingProvider>
+          <CartProvider>
               <AppWrapper>{children}</AppWrapper>
-            </LoadingProvider>
           </CartProvider>
+            </LoadingProvider>
         </Provider>
         <InitScripts />
       </body>

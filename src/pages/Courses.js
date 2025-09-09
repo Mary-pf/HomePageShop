@@ -1,16 +1,16 @@
 "use client";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+import axios from "axios";
 import { useCart } from "@/context/CartContext";
-import { FaPlus, FaMinus, FaLightbulb } from "react-icons/fa";
+import { useLoading } from "@/context/LoadingContext";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { TbArrowBackUpDouble } from "react-icons/tb";
-import "./cognitiveMap.css"
+import "./cognitiveMap.css";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { AiFillHome } from "react-icons/ai";
 
-
-
+// لیست اولیه‌ی آزمون‌ها (قابل جایگزینی از API)
 const initialExams = [
   { id: 1,  slug: "iva2", title: "IVA2", description: "ارزیابی دامنه توجه دیداری و شنیداری", price: 500000, image: "/assets/dash/IVA2.png", category: ["تخصصی", "ویژه کلینیک‌ها"], desc: "آزمون کامپیوتری IVA-2، روشی حرفه‌ای برای سنجش تمرکز و تشخیص دقیق ADHD بر پایه معیارهای DSM-5" },
   { id: 2, slug:"yemsq", title: "YEMSQ", description: "طرحواره ناسازگار", price: 210000, image: "/assets/dash/YEMSQ.png", category: ["تخصصی", "ویژه کلینیک‌ها"], desc: "پرسش‌نامه طرحواره‌های یانگ (YEMSQ)، راهی علمی و دقیق برای شناسایی ریشه‌های فکری و احساسی ناسازگار، کلیک کنید و یک قدم به خودشناسی عمیق‌تر و تغییر پایدار نزدیک‌تر شوید!" },
@@ -32,319 +32,120 @@ const initialExams = [
   { id: 18,  slug: "moci", title: "MOCI", description: "وسواس فکری-عملی مادزلی", price: 80000, image: "/assets/dash/MOCI.png", category: ["بزرگسالان 16 سال و بزرگتر", ",ویژه کلینیک‌ها"], desc: "آزمون MOCI، ابزار تخصصی سنجش وسواس فکری-عملی، کلیک کنید و وسواس خود را ارزیابی کنید!" },
 ];
 
-const categories = [
-  "همه",
-  "کودک و نوجوان",
-  "بزرگسالان 16 سال و بزرگتر",
-  "تخصصی",
-  "ویژه مدارس",
-  "ویژه کلینیک‌ها",
-];
+const categories = ["همه","کودک و نوجوان","بزرگسالان 16 سال و بزرگتر","تخصصی","ویژه مدارس","ویژه کلینیک‌ها"];
 
-const toPersianDigits = (num) =>
-  num.toString().replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]);
+const toPersianDigits = (num) => num.toString().replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]);
 
-const Courses = () => {
+export default function Courses() {
   const { cartItems, addToCart, removeFromCart, updateQuantity } = useCart();
-  const [showControls, setShowControls] = useState({});
-  const [customAmounts, setCustomAmounts] = useState({});
+  const { showLoader, hideLoader } = useLoading();
+  const [exams, setExams] = useState(initialExams);
   const [selectedCategory, setSelectedCategory] = useState("همه");
+  const [flippedCards, setFlippedCards] = useState({});
 
   const router = useRouter();
-  
 
-   / ⬇️ کنترل چرخش کارت‌ها /
-  const [flippedCards, setFlippedCards] = useState({}); // { id: true/false }
-  const toggleFlip = (id) =>
-    setFlippedCards((prev) => ({ ...prev, [id]: !prev[id] }));
+  useEffect(() => {
+    let cancelled = false;
 
+    async function fetchPrices() {
+      try {
+        showLoader("در حال بارگذاری آزمون‌ها...");
+        const res = await axios.get("https://api.braintest.ir/v1/public/products/");
+        const apiTests = res?.data?.tests || [];
 
- const filteredExams =
-  selectedCategory === "همه"
-    ? initialExams
-    : initialExams.filter((exam) =>
-        Array.isArray(exam.category)
-          ? exam.category.includes(selectedCategory)
-          : exam.category === selectedCategory
-      );
+        const priceMap = {};
+        apiTests.forEach((p) => {
+          const code = (p?.handler_data?.id || (typeof p.id === 'string' ? p.id.split('/').pop() : '')).toString().toLowerCase();
+          const price = p?.price != null ? Number(p.price) : undefined;
+          if (code) priceMap[code] = price;
+        });
 
-
-  const getQuantity = (id) => {
-    const item = cartItems.find((i) => i.id === id);
-    return item ? item.quantity : 0;
-  };
-
-  const handleAddClick = (id, exam) => {
-    addToCart(exam);
-    setShowControls((prev) => ({ ...prev, [id]: true }));
-    setCustomAmounts((prev) => ({ ...prev, [id]: getQuantity(id) + 1 }));
-  };
-
-  const handleRemoveClick = (id) => {
-    removeFromCart(id);
-    const quantityAfterRemove = getQuantity(id) - 1;
-    if (quantityAfterRemove <= 0) {
-      setShowControls((prev) => {
-        const newState = { ...prev };
-        delete newState[id];
-        return newState;
-      });
-      setCustomAmounts((prev) => {
-        const newState = { ...prev };
-        delete newState[id];
-        return newState;
-      });
-    } else {
-      setCustomAmounts((prev) => ({ ...prev, [id]: quantityAfterRemove }));
+        if (!cancelled) {
+          setExams((prev) => prev.map((e) => {
+            const key = (e.slug || '').toString().toLowerCase();
+            if (priceMap[key] != null && !Number.isNaN(priceMap[key])) return { ...e, price: priceMap[key] };
+            return e;
+          }));
+        }
+      } catch (err) {
+        console.error('خطا در دریافت قیمت‌ها', err);
+      } finally {
+        hideLoader();
+      }
     }
-  };
 
-  const handleCustomAmountChange = (e, id) => {
-    const val = e.target.value.replace(/\D/g, "");
-    const quantity = val === "" ? 0 : Number(val);
-    updateQuantity(id, quantity);
+    fetchPrices();
+    return () => { cancelled = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
-    if (quantity === 0) {
-      setShowControls((prev) => {
-        const newState = { ...prev };
-        delete newState[id];
-        return newState;
-      });
-      setCustomAmounts((prev) => {
-        const newState = { ...prev };
-        delete newState[id];
-        return newState;
-      });
-    } else {
-      setShowControls((prev) => ({ ...prev, [id]: true }));
-      setCustomAmounts((prev) => ({ ...prev, [id]: quantity }));
-    }
-  };
+  const toggleFlip = (id) => setFlippedCards((s) => ({ ...s, [id]: !s[id] }));
+
+  const filteredExams = selectedCategory === 'همه' ? exams : exams.filter(exam => Array.isArray(exam.category) ? exam.category.includes(selectedCategory) : exam.category === selectedCategory);
+
+  const getQuantity = (id) => { const it = cartItems.find(i => i.id === id); return it ? it.quantity : 0; };
+
+  const handleAddClick = (id, exam) => { addToCart(exam); };
 
   return (
-        <div className="cognitive-background">
+    <div className="cognitive-background">
+      <div className="container pb-4" dir="rtl">
+        <button onClick={() => router.push('/')} className="position-fixed d-flex justify-content-center align-items-center" style={{ top: 50, right: 20, width: 55, height: 55, borderRadius: '50%', border: '2px solid #666', backgroundColor: '#fff', zIndex: 1050 }} aria-label="خانه">
+          <AiFillHome size={24} />
+        </button>
 
-    <div className="container pb-4" dir="rtl">
-      {/* دکمه خانه شناور */}
-            <button
-              onClick={() => router.push("/")}
-              className="position-fixed d-flex justify-content-center align-items-center"
-              style={{
-                top: "50px",
-                right: "20px",
-                width: "55px",
-                height: "55px",
-                borderRadius: "50%",
-                border: "2px solid #666",
-                backgroundColor: "#fff",
-                zIndex: 1050,
-                boxShadow: "0 0 10px rgba(0,0,0,0.1)",
-                cursor: "pointer",
-              }}
-              aria-label="خانه"
-            >
-                    <AiFillHome size={24} />
-            </button>
-      <h2 className="mb-4 text-center pt-4">آزمون‌های روانشناختی</h2>
-      {/* دسته‌بندی‌ها */}
-   <div
-        className="d-flex justify-content-center overflow-auto gap-2 mb-4 px-2 py-1"
-        style={{ scrollbarWidth: "none" }}
-      >
-{categories.map((category) => (
-          <button
-            key={category}
-            className={`btn btn-sm rounded-pill px-3 py-2 fw-semibold shadow-sm flex-shrink-0 ${
-              selectedCategory === category
-                ? "btn-primary text-white p-x"
-                : "btn-outline-secondary"
-            }`}
-            onClick={() => setSelectedCategory(category)}
-            style={{
-              whiteSpace: "nowrap",
-              minWidth: "80px",
-              transition: "all 0.3s ease",
-            }}
-          >
-            {category}
-          </button>
-        ))}
-      </div>
+        <h2 className="mb-4 text-center pt-4">آزمون‌های روانشناختی</h2>
 
+        <div className="d-flex justify-content-center overflow-auto gap-2 mb-4 px-2 py-1" style={{ scrollbarWidth: 'none' }}>
+          {categories.map(c => (
+            <button key={c} className={`btn btn-sm rounded-pill px-3 py-2 fw-semibold shadow-sm flex-shrink-0 ${selectedCategory===c? 'btn-primary text-white':'btn-outline-secondary'}`} onClick={() => setSelectedCategory(c)} style={{ minWidth: 80 }}>{c}</button>
+          ))}
+        </div>
 
-      {/* لیست آزمون‌ها */}
-      <div className="row g-3">
-        {filteredExams.map((exam) => {
-          const quantity = getQuantity(exam.id);
-          const controlsVisible = showControls[exam.id] || quantity > 0;
-          const isFlipped = flippedCards[exam.id] || false;
-
-         
-
-
-          return (
+        <div className="row g-3">
+          {filteredExams.map(exam => (
             <div key={exam.id} className="col-12 col-md-6 col-lg-4">
-                  {/* ⬇️ ظرف چرخش */}
               <div className="flip-card-container">
-                <div className={`flip-card ${isFlipped ? "flipped" : ""}`}>
-                  {/* --- جلو --- */}
+                <div className={`flip-card ${flippedCards[exam.id] ? 'flipped' : ''}`}>
 
+                  <div className="card card-e h-100 shadow-sm d-flex flex-row" style={{ minHeight: 180 }}>
+                    {exam.image && <img loading="lazy" src={exam.image} alt={exam.title} className="img-fluid rounded-circle me-3 align-self-center" style={{ width:100, height:100, objectFit:'cover' }} />}
 
-
-              <div
-                className="card card-e h-100 shadow-sm d-flex flex-row"
-                style={{ minHeight: "180px" }}
-              >
-                {exam.image && (
-                  <img  loading="lazy"
-                    src={exam.image}
-                    alt={exam.title}
-                    className="img-fluid rounded-circle me-3 align-self-center"
-                    style={{
-                      width: "100px",
-                      height: "100px",
-                      objectFit: "cover",
-                    }}
-                  />
-                )}
-
-                <div
-                  className="card-body card-w d-flex flex-column justify-content-between"
-                  style={{ flex: "1" }}
-                >
-                     <div className="d-flex justify-content-between align-items-start">
-                          <div>
-                            <h5 className="card-title fs-6 mb-1">{exam.title}</h5>
-                            <p className="card-text small mb-2">{exam.description}</p>
-                          </div>
-                          <button
-  className="btn btn-sm btn-light ms-1 mt-1 d-flex align-items-center gap-1"
-  onClick={() => toggleFlip(exam.id)}
-  style={{ borderRadius: "12px", color: "#f39c12", fontWeight: "bold" }}
->
-  {/* <FaLightbulb style={{ fontSize: "16px" }} /> */}
-  راهنما
-</button>
+                    <div className="card-body card-w d-flex flex-column justify-content-between" style={{ flex: 1 }}>
+                      <div className="d-flex justify-content-between align-items-start">
+                        <div>
+                          <h5 className="card-title fs-6 mb-1">{exam.title}</h5>
+                          <p className="card-text small mb-2">{exam.description}</p>
+                        </div>
+                        <button className="btn btn-sm btn-light ms-1 mt-1" onClick={() => toggleFlip(exam.id)} style={{ borderRadius:12, color:'#f39c12', fontWeight:'bold' }}>راهنما</button>
                       </div>
-          
-                  <p className="card-text fw-bold small">
-                    قیمت: {toPersianDigits(exam.price.toLocaleString())} تومان
-                  </p>
 
-                  <div
-                    className="d-flex align-items-center gap-2 mt-2 justify-content-end"
-                    style={{ minHeight: "32px" }}
-                  >
-                    <button
-                      className="btn btn-primary btn-sm"
-                      style={{ width: "100px" }}
-                      onClick={() => handleAddClick(exam.id, exam)}
-                    >
-      <a
-  href="https://braintest.ir/authentication/"
-  className="txt2"
-  target="_blank"
-  rel="noopener noreferrer"
-  style={{ color: "white", textDecoration: "none" }}
->
-  ورود به پنل
-</a>
+                      <p className="card-text fw-bold small">قیمت: {toPersianDigits((exam.price||0).toLocaleString())} تومان</p>
 
-                    </button>
-                    {/* <button
-                      className="btn btn-outline-danger btn-sm d-flex align-items-center justify-content-center"
-                      onClick={() => handleRemoveClick(exam.id)}
-                      disabled={quantity === 0}
-                      style={{
-                        width: "20px",
-                        height: "25px",
-                        borderRadius: "6px",
-                      }}
-                      aria-label="کاهش تعداد"
-                    >
-                      <FaMinus />
-                    </button> */}
-
-                    {/* <input
-                      type="text"
-                      dir="rtl"
-                      min={0}
-                      value={customAmounts[exam.id] ?? 0}
-                      onChange={(e) => handleCustomAmountChange(e, exam.id)}
-                      className="form-control"
-                      style={{
-                        width: "44px",
-                        height: "25px",
-                        textAlign: "center",
-                        fontSize: "1rem",
-                        borderRadius: "6px",
-                        borderColor: "#ced4da",
-                      }}
-                      aria-label="تعداد"
-                    /> */}
-
-                    {/* <button
-                      className="btn btn-outline-primary btn-sm d-flex align-items-center justify-content-center"
-                      onClick={() => handleAddClick(exam.id, exam)}
-                      style={{
-                        width: "25px",
-                        height: "25px",
-                        borderRadius: "6px",
-                      }}
-                      aria-label="افزایش تعداد"
-                    >
-                      <FaPlus />
-                    </button> */}
+                      <div className="d-flex align-items-center gap-2 mt-2 justify-content-end">
+                        <button className="btn btn-primary btn-sm" style={{ width:100 }} onClick={() => handleAddClick(exam.id, exam)}>
+                          <a href="https://braintest.ir/authentication/" target="_blank" rel="noopener noreferrer" style={{ color:'white', textDecoration:'none' }}>ورود به پنل</a>
+                        </button>
+                      </div>
+                    </div>
                   </div>
-                  {/* <div
-                    className="d-flex align-items-center gap-2 mt-2 justify-content-end"
-                    style={{ minHeight: "32px" }}
-                    >
-                    <button
-                      className="btn btn-outline-md btn-sm"
-                      style={{ width: "300px" }}
-                      // onClick={}
-                      >
-                      معرفی آزمون
-                    </button> */}
-                    {/* <button
-                      className="btn btn-outline btn-sm"
-                      style={{ width: "100px" }}
-                      // onClick={}
-                      >
-                      گزارش
-                    </button> */}
-                  {/* </div> */}
+
+                  <div className="flip-card-back bg-back text-white p-4 rounded">
+                    <p className="mb-3" style={{ fontSize:13 }}><strong>{exam.desc}</strong></p>
+                    <Link href={`/tests/${exam.slug}`} className="btn btn-light btn-sm">معرفی آزمون</Link>
+                    <button className="btn btn-sm mt-2" onClick={() => toggleFlip(exam.id)} style={{ transform: 'rotateX(180deg)', transition: 'transform 0.6s ease' }}>
+                      <TbArrowBackUpDouble size={32} color="#fff" />
+                    </button>
+                  </div>
+
                 </div>
               </div>
-              
-              <div className="flip-card-back bg-back text-white p-4 rounded">
-  <p className="mb-3" style={{ fontSize: "13px" }}>
-    <strong>{exam.desc}</strong>
-  </p>
-
-  <Link href={`/tests/${exam.slug}`} className="btn btn-light btn-sm">
-    معرفی آزمون
-  </Link>
-
-  <button
-    className="btn btn-sm mt-2"
-    onClick={() => toggleFlip(exam.id)}
-    style={{ transform: "rotateX(180deg)", transition: "transform 0.6s ease" }}
-  >
-    <TbArrowBackUpDouble size={32} color="#fff" />
-  </button>
-</div>
-
             </div>
-            </div>
-            </div>
-          );
-        })}
+          ))}
+        </div>
+
       </div>
     </div>
-    </div>
   );
-};
-
-export default Courses;
+}
