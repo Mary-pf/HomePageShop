@@ -132,7 +132,7 @@ export default function Courses() {
 
                       <div className="d-flex align-items-center gap-2 mt-2 justify-content-end">
                         <button className="btn btn-primary btn-sm" style={{ width:100 }} onClick={() => handleAddClick(exam.id, exam)}>
-                          <a href="https://braintest.ir/authentication/" target="_blank" rel="noopener noreferrer" style={{ color:'white', textDecoration:'none' }}>ورود به پنل</a>
+                          <a href="https://app.braintest.ir/" target="_blank" rel="noopener noreferrer" style={{ color:'white', textDecoration:'none' }}>ورود به پنل</a>
                         </button>
                       </div>
                     </div>

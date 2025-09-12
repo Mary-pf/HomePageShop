@@ -44,43 +44,43 @@ const NavbarBottom = () => {
               </Link>
               <ul className="dropdown-menu">
                 <li>
-                  <Link className="dropdown-item"                 href="https://braintest.ir/authentication/">
+                  <Link className="dropdown-item"                 href="https://app.braintest.ir/">
                     <i className="bi bi-book"></i> مدرسه
                   </Link>
                 </li>
                 <li>
-                  <Link className="dropdown-item"                 href="https://braintest.ir/authentication/">
+                  <Link className="dropdown-item"                 href="https://app.braintest.ir/">
                     <i className="bi bi-hospital"></i> کلینیک روانشناسی
                   </Link>
                 </li>
                 <li>
-                  <Link className="dropdown-item"                 href="https://braintest.ir/authentication/">
+                  <Link className="dropdown-item"                 href="https://app.braintest.ir/">
                     <i className="fas fa-user-md"></i> روانشناس
                   </Link>
                 </li>
 
                 <li>
-                  <Link className="dropdown-item"                 href="https://braintest.ir/authentication/">
+                  <Link className="dropdown-item"                 href="https://app.braintest.ir/">
                     <i className="bi bi-activity"></i> روانپزشک
                   </Link>
                 </li>
                 <li>
-                  <Link className="dropdown-item"                 href="https://braintest.ir/authentication/">
+                  <Link className="dropdown-item"                 href="https://app.braintest.ir/">
                     <i className="bi bi-search"></i> پژوهشگر
                   </Link>
                 </li>
                 <li>
-                  <Link className="dropdown-item"                 href="https://braintest.ir/authentication/">
+                  <Link className="dropdown-item"                 href="https://app.braintest.ir/">
                     <i className="bi bi-people"></i> پدر و مادر
                   </Link>
                 </li>
                 <li>
-                  <Link className="dropdown-item"                 href="https://braintest.ir/authentication/">
+                  <Link className="dropdown-item"                 href="https://app.braintest.ir/">
                     <i className="bi bi-person-check"></i> آزمون‌دهنده
                   </Link>
                 </li>
                 <li>
-                  <Link className="dropdown-item"                 href="https://braintest.ir/authentication/">
+                  <Link className="dropdown-item"                 href="https://app.braintest.ir/">
                     <i className="bi bi-graph-up-arrow"></i> پایگاه سنجش
                   </Link>
                 </li>

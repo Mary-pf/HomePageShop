@@ -280,7 +280,7 @@ const TestPage = () => {
       className="px-4 py-2 rounded-pill d-flex align-items-center gap-2 border-0 pastel-btn pastel-green"
       onClick={() =>
         !test.comingSoon &&
-        (window.location.href = "https://braintest.ir/authentication/")
+        (window.location.href = "https://app.braintest.ir/")
       }
       disabled={test.comingSoon}
     >
