@@ -1,4 +1,3 @@
-// pages/rules.js
 import React, { useEffect, useState } from "react";
 import Head from "next/head";
 import {
@@ -135,10 +134,6 @@ export default function Rules() {
           href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css"
           rel="stylesheet"
         />
-        {/* <link
-          href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css"
-          rel="stylesheet"
-        /> */}
       </Head>
 
       <main
@@ -148,7 +143,7 @@ export default function Rules() {
       >
         <h1
           className="text-center mb-5 fw-bold text-primary display-5 pt-4"
-          style={{ letterSpacing: "0.04em", fontFamily: "Vazir, Tahoma, sans-serif" }}
+          style={{ letterSpacing: "0.04em"}}
         >
           قرارداد درمانی ویژه مراجعین پلتفرم تست مغز
         </h1>
@@ -220,14 +215,14 @@ export default function Rules() {
                   </div>
                   <h5
                     className="mb-0 fw-bold"
-                    style={{ letterSpacing: "0.02em", color: "#0B3D91", fontFamily: "Vazir, Tahoma, sans-serif" }}
+                    style={{ letterSpacing: "0.02em", color: "#0B3D91"}}
                   >
                     {title}
                   </h5>
                 </div>
                 <div
                   className="text-dark"
-                  style={{ lineHeight: 1.6, fontSize: "1rem", fontFamily: "Vazir, Tahoma, sans-serif" }}
+                  style={{ lineHeight: 1.6, fontSize: "1rem"}}
                 >
                   {content}
                 </div>
@@ -237,55 +232,90 @@ export default function Rules() {
         </div>
       </main>
 
-      <style jsx>{`
-        .font-vazir {
-          // font-family: "Vazir", Tahoma, sans-serif;
-        }
-        .glass-card {
-          background: rgba(255 255 255 / 0.6);
-          backdrop-filter: saturate(180%) blur(10px);
-          border-radius: 15px !important;
-          transition: transform 0.3s ease, box-shadow 0.3s ease;
-          cursor: default;
-        }
-        .glass-card:hover {
-          transform: translateY(-8px);
-          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
-        }
-        .icon-bg {
-          width: 42px;
-          height: 42px;
-          background: rgba(11, 61, 145, 0.15);
-          font-size: 1.4rem;
-          color: #0b3d91;
-        }
-        ul {
-          padding-inline-start: 1.3rem;
-          margin-top: 0.5rem;
-        }
-        table {
-          direction: rtl;
-          text-align: center;
-          border-radius: 12px;
-          overflow: hidden;
-        }
-        @media (max-width: 991.98px) {
-          main {
-            padding-left: 1rem !important;
-            padding-right: 1rem !important;
-          }
-        }
-        @media (max-width: 575.98px) {
-          h1 {
-            font-size: 1.8rem !important;
-          }
-          .icon-bg {
-            width: 36px;
-            height: 36px;
-            font-size: 1.2rem;
-          }
-        }
-      `}</style>
+    <style jsx>{`
+  @font-face {
+    font-family: "Lalezar";
+    src: 
+      url("/fonts/Lalezar-Regular.ttf") format("truetype"),
+      url("/fonts/Lalezar-Regular.woff") format("woff"),
+      url("/fonts/Lalezar-Regular.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "Gandom";
+    src: 
+      url("/fonts/Gandom.ttf") format("truetype"),
+      url("/fonts/Gandom.woff") format("woff"),
+      url("/fonts/Gandom.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  main {
+    font-family: "Gandom", sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6, strong, b, .title {
+    font-family: "Lalezar", sans-serif;
+  }
+
+  /* بقیه استایل‌ها */
+  .glass-card {
+    background: rgba(255 255 255 / 0.6);
+    backdrop-filter: saturate(180%) blur(10px);
+    border-radius: 15px !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: default;
+  }
+
+  .glass-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  }
+
+  .icon-bg {
+    width: 42px;
+    height: 42px;
+    background: rgba(11, 61, 145, 0.15);
+    font-size: 1.4rem;
+    color: #0b3d91;
+  }
+
+  ul {
+    padding-inline-start: 1.3rem;
+    margin-top: 0.5rem;
+  }
+
+  table {
+    direction: rtl;
+    text-align: center;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  @media (max-width: 991.98px) {
+    main {
+      padding-left: 1rem !important;
+      padding-right: 1rem !important;
+    }
+  }
+
+  @media (max-width: 575.98px) {
+    h1 {
+      font-size: 1.8rem !important;
+    }
+    .icon-bg {
+      width: 36px;
+      height: 36px;
+      font-size: 1.2rem;
+    }
+  }
+`}</style>
+
     </>
   );
 }

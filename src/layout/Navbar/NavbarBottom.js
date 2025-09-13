@@ -107,7 +107,7 @@ const NavbarBottom = () => {
                 وبلاگ
               </Link>
             </li>
-         <li className="nav-item pe-4">
+         {/* <li className="nav-item pe-4">
   <Link
     className="nav-link ms-2 d-flex align-items-center gap-2"
     href="#"
@@ -125,7 +125,7 @@ const NavbarBottom = () => {
       به زودی
     </span>
   </Link>
-</li>
+</li> */}
           </ul>
         </div>
       </div>

@@ -100,7 +100,7 @@ const Carousel = () => {
                 onClick={handleClick}
               />
             </div>
-            <div className="carousel-item active wow animate__animated animate__fadeIn" data-wow-duration="1s">
+            {/* <div className="carousel-item active wow animate__animated animate__fadeIn" data-wow-duration="1s">
               <a href="https://rah.braintest.ir/" target="_blank" rel="noopener noreferrer">
 
               <img  loading="lazy"
@@ -110,7 +110,7 @@ const Carousel = () => {
                 style={{ borderRadius: "15px", cursor: "pointer" }}
               />
                 </a>
-            </div>
+            </div> */}
             <div className="carousel-item wow animate__animated animate__fadeIn" data-wow-duration="1s">
               <img  loading="lazy"
                 src="/assets/Images/bnr2.png"
