@@ -1,10 +1,9 @@
 import { NextResponse } from 'next/server'
 
-export function middleware(req) {
-  // Get Request Url
-  const url = req.nextUrl
-  const pathname = url.pathname
+export function middleware(request) {
   console.log("8888");
+  // Get Request Url
+  const { pathname } = request.nextUrl;
   
 
   // Case 1: /customer/*
@@ -54,5 +53,5 @@ export function middleware(req) {
 
 // Config To Run Middleware On All Paths
 export const config = {
-  matcher: ['/customer','/customer/:path*', '/record/:path*'],
+  matcher: ['/cu'],
 }
