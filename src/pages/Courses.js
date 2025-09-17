@@ -9,6 +9,7 @@ import "./cognitiveMap.css";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { AiFillHome } from "react-icons/ai";
+// import
 
 // لیست اولیه‌ی آزمون‌ها (قابل جایگزینی از API)
 const initialExams = [
