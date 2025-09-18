@@ -42,19 +42,19 @@ const Footer = () => {
                   src: "/assets/Images/logoSharif.png",
                   alt: "لوگوی دانشگاه صنعتی شریف",
                   text: "دانشگاه صنعتی شریف",
-                  href: "#",
+                  href: "https://www.sharif.ir/",
                 },
                 {
                   src: "/assets/Images/logoAmirKabir.png",
                   alt: "لوگوی دانشگاه صنعتی امیرکبیر",
                   text: "دانشگاه صنعتی امیرکبیر",
-                  href: "#",
+                  href: "https://aut.ac.ir/",
                 },
                 {
                   src: "/assets/Images/logo1.png",
                   alt: "لوگوی کلینیک مغز و شناخت",
                   text: "کلینیک مغز و شناخت",
-                  href: "#",
+                  href: "https://bcclinic.ir/",
                 },
               ].map(({ src, alt, text, href }, i) => (
                 <li key={i} className="d-flex align-items-center mt-3">
@@ -68,7 +68,7 @@ const Footer = () => {
                       marginLeft: "8px",
                     }}
                   />
-                  <Link className="footer-link" href={href}>
+                  <Link className="footer-link" href={href} target="_blank">
                     {text}
                   </Link>
                 </li>
