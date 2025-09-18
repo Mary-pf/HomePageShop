@@ -25,7 +25,7 @@ const initialExams = [
   },
   {
     id: 2,
-    slug: "teacher-student-13plus",
+    slug: "teacher_student_t",
     title: "گام‌های مشترک (تعامل معلم و دانش‌آموز)",
     description: "۱۳ سال و بزرگتر",
     price: 2500000,
@@ -75,7 +75,7 @@ const initialExams = [
   },
   {
     id: 7,
-    slug: "school-entrance-high",
+    slug: "school_entrance_exam_9_to_10",
     title: "نخبگان فردا ",
     description: "(گزینش مدارس - متوسطه دوم)",
     price: 2500000,
@@ -118,7 +118,7 @@ const initialExams = [
   },
   {
     id: 11,
-    slug:"golden-path",
+    slug:"job-personality",
     title: "مسیر شناخت",
     description: "مسیر طلایی کنکور",
     price: 2500000,

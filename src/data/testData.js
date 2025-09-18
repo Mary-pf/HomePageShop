@@ -1025,7 +1025,7 @@ price: 500000,
 },
 
 {
-  slug: "teacher-student-13plus",
+  slug: "teacher_student_t",
   title: `گام‌های مشترک (تعامل معلم و دانش‌آموز)
 ۱۳ سال و بزرگتر`,
   image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.02.51 PM (1).jpeg",
@@ -1339,7 +1339,7 @@ price: 500000,
 },
 
 {
-  slug: "school-entrance-high",
+  slug: "school_entrance_exam_9_to_10",
   title: `نخبگان فردا
 (گزینش مدارس - متوسطه دوم)`,
   image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.03.11 PM.jpeg",
@@ -1549,7 +1549,7 @@ targetGroups: [
 },
 
 {
-  slug: "golden-path",
+  slug: "job-personality",
   title: `مسیر شناخت
 مسیر طلایی کنکور`,
   image: "/assets/dash/WhatsApp Image 2025-07-03 at 12.03.12 PM.jpeg",
