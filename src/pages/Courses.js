@@ -11,7 +11,6 @@ import { useRouter } from "next/navigation";
 import { AiFillHome } from "react-icons/ai";
 
 
-// لیست اولیه‌ی آزمون‌ها (قابل جایگزینی از API)
 const initialExams = [
   { id: 1,  slug: "iva2", title: "IVA2", description: "ارزیابی دامنه توجه دیداری و شنیداری", price: 500000, image: "/assets/dash/IVA2.png", category: ["تخصصی", "ویژه کلینیک‌ها"], desc: "آزمون کامپیوتری IVA-2، روشی حرفه‌ای برای سنجش تمرکز و تشخیص دقیق ADHD بر پایه معیارهای DSM-5" },
   { id: 2, slug:"yemsq", title: "YEMSQ", description: "طرحواره ناسازگار", price: 210000, image: "/assets/dash/YEMSQ.png", category: ["تخصصی", "ویژه کلینیک‌ها"], desc: "پرسش‌نامه طرحواره‌های یانگ (YEMSQ)، راهی علمی و دقیق برای شناسایی ریشه‌های فکری و احساسی ناسازگار، کلیک کنید و یک قدم به خودشناسی عمیق‌تر و تغییر پایدار نزدیک‌تر شوید!" },
@@ -46,40 +45,121 @@ export default function Courses() {
 
   const router = useRouter();
 
-  useEffect(() => {
-    let cancelled = false;
-
-    async function fetchPrices() {
-      try {
-        showLoader("در حال بارگذاری آزمون‌ها...");
-        const res = await axios.get("https://api.braintest.ir/v1/public/products/");
-        const apiTests = res?.data?.tests || [];
-
-        const priceMap = {};
-        apiTests.forEach((p) => {
-          const code = (p?.handler_data?.id || (typeof p.id === 'string' ? p.id.split('/').pop() : '')).toString().toLowerCase();
-          const price = p?.price != null ? Number(p.price) : undefined;
-          if (code) priceMap[code] = price;
-        });
-
-        if (!cancelled) {
-          setExams((prev) => prev.map((e) => {
-            const key = (e.slug || '').toString().toLowerCase();
-            if (priceMap[key] != null && !Number.isNaN(priceMap[key])) return { ...e, price: priceMap[key] };
-            return e;
-          }));
-        }
-      } catch (err) {
-        console.error('خطا در دریافت قیمت‌ها', err);
-      } finally {
-        hideLoader();
+ useEffect(() => {
+  async function fetchPrices() {
+    try {
+      showLoader("در حال بارگذاری آزمون‌ها...");
+      const res = await axios.get("https://api.braintest.ir/v1/public/products/");
+      
+      // لاگ کل response
+      console.log("🔴 کل Response:", res);
+      console.log("🔴 res.data:", res.data);
+      console.log("🔴 res.data.products:", res.data?.products);
+      console.log("🔴 res.data.tests:", res.data?.tests);
+      console.log("🔴 res.data.products?.tests:", res.data?.products?.tests);
+      
+      // بررسی مسیرهای مختلف
+      let apiTests = [];
+      
+      // احتمال اول: res.data.products.tests (مثل کد اول شما)
+      if (res.data?.products?.tests) {
+        apiTests = res.data.products.tests;
+        console.log("✅ داده از res.data.products.tests گرفته شد");
       }
-    }
+      // احتمال دوم: res.data.tests (مثل کد دوم)
+      else if (res.data?.tests) {
+        apiTests = res.data.tests;
+        console.log("✅ داده از res.data.tests گرفته شد");
+      }
+      // احتمال سوم: res.data مستقیماً آرایه است
+      else if (Array.isArray(res.data)) {
+        apiTests = res.data;
+        console.log("✅ داده از res.data مستقیم گرفته شد");
+      }
+      // احتمال چهارم: res.data.data
+      else if (res.data?.data) {
+        apiTests = res.data.data;
+        console.log("✅ داده از res.data.data گرفته شد");
+      }
 
-    fetchPrices();
-    return () => { cancelled = true; };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+      console.log("🔹 apiTests نهایی:", apiTests);
+      console.log("🔹 تعداد آیتم‌ها:", apiTests.length);
+      
+      if (apiTests.length === 0) {
+        console.error("⚠️ هیچ آزمونی از API دریافت نشد!");
+        return;
+      }
+
+      // ادامه کد mapping...
+      const priceMap = {};
+      apiTests.forEach((p, index) => {
+        console.log(`آیتم ${index}:`, p);
+        
+        // استخراج قیمت
+        const price = p?.price != null ? Number(p.price) : undefined;
+        
+        // تلاش برای یافتن کلیدهای مختلف
+        const possibleKeys = [
+          p?.handler_data?.id,
+          p?.slug,
+          p?.title,
+          p?.name,
+          p?.code,
+          p?.id
+        ].filter(Boolean).map(k => k.toString().toLowerCase());
+        
+        console.log(`کلیدهای ممکن برای آیتم ${index}:`, possibleKeys);
+        
+        // ذخیره قیمت با تمام کلیدهای ممکن
+        possibleKeys.forEach(key => {
+          priceMap[key] = price;
+          // اگر کلید شامل "تست" است، بدون "تست" هم ذخیره کن
+          if (key.includes("تست")) {
+            const withoutTest = key.replace(/تست\s*/g, "");
+            priceMap[withoutTest] = price;
+          }
+        });
+      });
+
+      console.log("📌 priceMap نهایی:", priceMap);
+
+      setExams((prev) =>
+        prev.map((e) => {
+          const possibleKeys = [
+            e.slug,
+            e.title,
+            e.id?.toString(),
+            `تست ${e.title}`,
+            `test ${e.slug}`
+          ].filter(Boolean).map(k => k.toLowerCase());
+          
+          let apiPrice;
+          for (const key of possibleKeys) {
+            if (priceMap[key] !== undefined) {
+              apiPrice = priceMap[key];
+              console.log(`✅ قیمت پیدا شد برای ${e.title} با کلید ${key}: ${apiPrice}`);
+              break;
+            }
+          }
+
+          if (apiPrice !== undefined && !Number.isNaN(apiPrice)) {
+            return { ...e, price: apiPrice };
+          }
+          
+          console.log(`❌ قیمت پیدا نشد برای ${e.title}`);
+          return e;
+        })
+      );
+    } catch (err) {
+      console.error("❌ خطا در دریافت قیمت‌ها:", err);
+      console.error("جزئیات خطا:", err.response);
+    } finally {
+      hideLoader();
+    }
+  }
+
+  fetchPrices();
+}, [showLoader, hideLoader]);
 
   const toggleFlip = (id) => setFlippedCards((s) => ({ ...s, [id]: !s[id] }));
 
