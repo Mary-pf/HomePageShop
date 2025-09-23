@@ -7,6 +7,7 @@ import TimeLine from "@/layout/main/TimeLine";
 import MindTest from "@/layout/main/MindTest";
 import Journal from "@/components/journal";
 import { useRef } from "react";
+import VideoSwiper from "@/layout/main/VideoSection";
 
 const Home = () => {
   const targetRef = useRef(null);
@@ -19,6 +20,7 @@ const Home = () => {
     <main>
       <TopMain onScrollClick={handleScroll} />
       <Carousel />
+      <VideoSwiper />
       <ExamSection ref={targetRef} />
       <Test />
       <MindMap />
