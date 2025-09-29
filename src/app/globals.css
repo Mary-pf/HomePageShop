@@ -2226,6 +2226,7 @@ body.dark .bg-custom{
 /* globals.css یا flip.css */
 .flip-card-container {
   perspective: 1000px;
+      height: 600px !important;
 }
 
 .flip-card {

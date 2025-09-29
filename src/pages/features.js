@@ -31,12 +31,12 @@ const featuresData = [
     // description: "داده‌ها را بهتر تحلیل کن و تصمیم‌های هوشمندانه بگیر.",
     videoUrl: "/videos/drroksana-bahramnezhad.mp4",
   },
-  {
-    id: 5,
-    title: "دکتر لیلا رضاقلی‌پور",
-    // description: "با سیستم مدیریت پروژه، کارهایت را سریع‌تر انجام بده.",
-    videoUrl: "/videos/DrleilaRezagholipour.mov",
-  },
+  // {
+  //   id: 5,
+  //   title: "دکتر لیلا رضاقلی‌پور",
+  //   // description: "با سیستم مدیریت پروژه، کارهایت را سریع‌تر انجام بده.",
+  //   videoUrl: "/videos/DrleilaRezagholipour.mov",
+  // },
   {
     id: 6,
     title: "دکتر سیما میرلو",
