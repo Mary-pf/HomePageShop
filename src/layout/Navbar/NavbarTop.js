@@ -116,7 +116,7 @@ const NavbarTop = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <button className="ms-1 px-3 py-2">ثبت نام / ورود</button>
+                <button className="ms-5 ms-lg-4 px-3 py-2">ثبت نام / ورود</button>
               </a>
             </div>
 

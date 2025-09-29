@@ -24,7 +24,7 @@ const TopMain = ({ onScrollClick }) => {
             
 
             <button
-  className="etc btn mt-3"
+  className="etc btn mt-5 mb-4"
   style={{
     position: "relative",
     zIndex: 999,

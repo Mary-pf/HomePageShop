@@ -29,7 +29,7 @@ export default function ImageSwiper() {
         navigation={true}
         modules={[Pagination, Navigation]}
         className="mySwiper"
-        style={{ padding: "40px" }}
+        style={{ padding: "40px", height: "800px" }}
       >
         {items.map(({ id, imgUrl }) => (
           <SwiperSlide key={id}>
