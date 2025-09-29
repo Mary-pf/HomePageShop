@@ -11,55 +11,56 @@ const featuresData = [
     id: 1,
     title: "دکتر فاطمه ثمنی",
     // description: "با سیستم مدیریت پروژه، کارهایت را سریع‌تر انجام بده.",
-    videoUrl: "/videos/Drfateme-samani.mp4",
+    videoUrl: "https://braintest.ir/videos/Drfateme-samani.mp4",
   },
   {
     id: 2,
     title: "دکتر فاطمه فراست کیش",
     // description: "داده‌ها را بهتر تحلیل کن و تصمیم‌های هوشمندانه بگیر.",
-    videoUrl: "/videos/DrFateme-farasatKish.mp4",
+    videoUrl: "https://braintest.ir/videos/DrFateme-farasatKish.mp4",
   },
   {
     id: 3,
     title: "دکتر حسین روزبهانی",
     // description: "با سیستم مدیریت پروژه، کارهایت را سریع‌تر انجام بده.",
-    videoUrl: "/videos/DrHosseinRozbahani.mp4",
+    videoUrl: "https://braintest.ir/videos/DrHosseinRozbahani.mp4",
   },
   {
     id: 4,
     title: "دکتر رکسانا بهرام‌نژاد",
     // description: "داده‌ها را بهتر تحلیل کن و تصمیم‌های هوشمندانه بگیر.",
-    videoUrl: "/videos/drroksana-bahramnezhad.mp4",
+    videoUrl: "https://braintest.ir/videos/drroksana-bahramnezhad.mp4",
+    
   },
   {
     id: 5,
     title: "دکتر لیلا رضاقلی‌پور",
     // description: "با سیستم مدیریت پروژه، کارهایت را سریع‌تر انجام بده.",
-    videoUrl: "/videos/DrleilaRezagholipour.mov",
+    videoUrl: "https://braintest.ir/videos/DrleilaRezagholipour.mov",
   },
   {
     id: 6,
     title: "دکتر سیما میرلو",
     // description: "داده‌ها را بهتر تحلیل کن و تصمیم‌های هوشمندانه بگیر.",
-    videoUrl: "/videos/drsima-mirlo.mov",
+    videoUrl: "https://braintest.ir/videos/drsima-mirlo.mov",
   },
   {
     id: 7,
     title: "دکتر زینب میرجمالی",
     // description: "با سیستم مدیریت پروژه، کارهایت را سریع‌تر انجام بده.",
-    videoUrl: "/videos/mojatama faranab-mirjamali.mp4",
+    videoUrl: "https://braintest.ir/videos/mojatama faranab-mirjamali.mp4",
   },
   // {
   //   id: 8,
   //   title: "تحلیل داده پیشرفته",
   //   description: "داده‌ها را بهتر تحلیل کن و تصمیم‌های هوشمندانه بگیر.",
-  //   videoUrl: "/videos/feature8.mp4",
+  //   videoUrl: "https://braintest.ir/videos/feature8.mp4",
   // },
   // {
   //   id: 9,
   //   title: "مدیریت آسان پروژه",
   //   description: "با سیستم مدیریت پروژه، کارهایت را سریع‌تر انجام بده.",
-  //   videoUrl: "/videos/feature9.mp4",
+  //   videoUrl: "https://braintest.ir/videos/feature9.mp4",
   // },
 ];
 
@@ -169,7 +170,7 @@ const Features = () => {
       </div>
 
       {/* Modal برای نمایش ویدیو کامل */}
-      <Modal show={!!modalVideo} onHide={handleCloseModal} centered size="lg">
+      <Modal show={!!modalVideo} onHide={handleCloseModal} centered size="lg" className="custom-modal">
         <Modal.Body style={{ padding: 0 }}>
           {modalVideo && (
             <video
@@ -280,6 +281,27 @@ const Features = () => {
         .expanded-video {
           padding: 15px 20px 20px;
         }
+
+         .custom-modal .modal-dialog {
+    max-width: 800px; /* عرض محدود */
+    max-height: 450px; /* ارتفاع محدود */
+  }
+
+  .custom-modal .modal-body {
+    padding: 0;
+    height: 100%;
+    max-height: 450px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .custom-modal video {
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 12px;
+  }
       `}</style>
     </div>
   );
