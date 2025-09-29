@@ -9,7 +9,7 @@
     "disks": [
         {
             "name": "video",
-            "mountTo": "/public/videos"
+            "mountTo": "public/videos"
         }
     ]
 }
