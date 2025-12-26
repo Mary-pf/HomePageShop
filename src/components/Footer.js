@@ -75,7 +75,7 @@ const Footer = () => {
               ))}
             </ul>
           </div>
-
+{/* call */}
           <div className="col-12 col-md-6 col-lg-3 mb-4">
             <h6 className="fw-bold footer-header mb-3">ارتباط با ما</h6>
             <ul className="list-unstyled text-light">
